@@ -394,6 +394,17 @@ static long open_proc(struct shim_call *c, const char *path, long flags) {
     else if(attr_of(p.rest)>=0) kind=APPOS_PROC_ATTR+attr_of(p.rest);
     else return -ENOTTY;
     long args[6]={p.pid,p.tid,kind,0,0,0};
+    /* The caller's own status: the service reads the host's text while this thread still
+     * holds the handler's mask (before the wait opens the guest's), so it is told the
+     * guest's mask for SigBlk. */
+    if(kind==APPOS_PROC_STATUS && p.pid==s0(getpid)) {
+        long me=s0(gettid);
+        if(p.tid==me || (!p.tid && me==p.pid)) {
+            args[3]=1;
+            args[4]=(long)((SIGSET_WORD(c->uc->uc_sigmask)|shim_current()->guest_sigsys)
+                           &~(SHIM_SIG_BIT(SIGKILL)|SHIM_SIG_BIT(SIGSTOP)));
+        }
+    }
     struct shim_reply reply={.send_fd=-1,.recv_fd=-2};
     long r=shim_service_request(c,APPOS_NR_ID_PROC,args,&reply);
     /* The mount tables come as a node: they must be pollable. */

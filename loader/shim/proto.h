@@ -117,6 +117,8 @@
  *              answers, and a socket has no offset for the rest of the world. Except
  *              PROC_MOUNTS and PROC_MOUNTINFO: those must poll (init's MountHandler puts
  *              one in its epoll set), so RESULT args[0] is a one-open SYNC node, no fd.
+ *              PROC_STATUS of the calling thread: args[3] 1 and args[4] the guest's
+ *              signal mask, which SigBlk shows (the host's is the handler's then).
  *
  * Exec: the control socket closes with the old image, the process record stays by host
  * pid, and the new image's REG_PROCESS with no parent picks it up: args[4] is the

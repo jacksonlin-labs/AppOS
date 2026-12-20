@@ -8,8 +8,9 @@
 [![Release](https://img.shields.io/github/v/release/jacksonlin-labs/AppOS?include_prereleases&sort=semver)](https://github.com/jacksonlin-labs/AppOS/releases)
 ![Host](https://img.shields.io/badge/host-Android%2014%2B%20arm64%20·%204%20KB%20pages-3ddc84)
 ![Guest](https://img.shields.io/badge/guest-Android%2014%20verified-3ddc84)
+[![Website](https://img.shields.io/badge/website-jacksonlin--labs.github.io%2Fappos-2B57C9)](https://jacksonlin-labs.github.io/appos/)
 
-English · [简体中文](README.zh-CN.md)
+**[Website &amp; interactive demo](https://jacksonlin-labs.github.io/appos/)** · English · [简体中文](README.zh-CN.md)
 
 </div>
 

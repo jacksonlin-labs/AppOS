@@ -29,7 +29,9 @@ jobs:
           test -n "$ndk" && test -n "$build_tools"
           # Keep discovery independent of newer packages in the runner SDK.
           sdk="$RUNNER_TEMP/appos-android-sdk"
-          sdkmanager --sdk_root="$sdk" \
+          # The runner image ships cmdline-tools but does not put sdkmanager on PATH.
+          sdkmanager="${ANDROID_HOME:-$ANDROID_SDK_ROOT}/cmdline-tools/latest/bin/sdkmanager"
+          "$sdkmanager" --sdk_root="$sdk" \
             "ndk;$ndk" "build-tools;$build_tools" \
             'platforms;android-36.1' 'cmake;3.22.1' < <(yes)
           printf 'ANDROID_HOME=%s\nANDROID_SDK_ROOT=%s\n' "$sdk" "$sdk" >> "$GITHUB_ENV"

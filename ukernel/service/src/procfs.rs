@@ -74,6 +74,9 @@ pub struct View<'a> {
     /// Host pid to guest pid.
     pub map: &'a dyn Fn(i64) -> i64,
     pub is_init: bool,
+    /// The caller's own guest mask, for its own status: the host's SigBlk is then the
+    /// shim handler's mask, not the guest's (`ID_PROC` args[3], args[4]).
+    pub blocked: Option<u64>,
 }
 
 impl View<'_> {
@@ -122,6 +125,7 @@ pub fn status_text(host: &str, view: &View) -> String {
             "Tgid" | "Pid" | "TracerPid" => mapped_line(&mut out, key, value, view.map),
             "PPid" => mapped_line(&mut out, key, value, |id| view.parent(id)),
             "NStgid" | "NSpid" | "NSpgid" | "NSsid" => ns_line(&mut out, key, value, view.map),
+            "SigBlk" if view.blocked.is_some() => cap(&mut out, key, view.blocked.unwrap_or(0)),
             "Uid" => {
                 let _ = writeln!(
                     out,
@@ -235,7 +239,8 @@ fn render(call: &Call, pid: u32, tid: u32, kind: i64) -> Result<Vec<u8>, i64> {
     let identity = &call.inst().identity;
     let cred = identity.proc_cred(pid, tid).ok_or(err(libc::ENOENT))?;
     let map = |host: i64| identity.h2g(host);
-    let view = View { cred: &cred, map: &map, is_init: pid == identity.init_host() };
+    let blocked = (kind == PROC_STATUS && call.args[3] == 1).then_some(call.args[4] as u64);
+    let view = View { cred: &cred, map: &map, is_init: pid == identity.init_host(), blocked };
     let leaf = if kind == PROC_STATUS { "status" } else { "stat" };
     let path = match tid {
         0 => format!("/proc/{pid}/{leaf}"),
@@ -520,7 +525,7 @@ mod tests {
         cred.groups = vec![3, 1004];
         cred.seccomp_mode = 2;
         cred.seccomp_filters = 3;
-        let view = View { cred: &cred, map: &map, is_init: true };
+        let view = View { cred: &cred, map: &map, is_init: true, blocked: None };
         let text = status_text(STATUS_419, &view);
         assert_eq!(lookup(&text, "Tgid"), "1");
         assert_eq!(lookup(&text, "Pid"), "1");
@@ -541,9 +546,21 @@ mod tests {
     }
 
     #[test]
+    fn own_status_shows_the_guest_mask() {
+        let cred = Cred::init();
+        let host = "SigPnd:\t0000000000000000\nSigBlk:\tffffffffbffbfa27\nSigIgn:\t0000000000000004\n";
+        let view = View { cred: &cred, map: &map, is_init: false, blocked: Some(0x200) };
+        let text = status_text(host, &view);
+        assert_eq!(lookup(&text, "SigBlk"), "0000000000000200");
+        assert_eq!(lookup(&text, "SigIgn"), "0000000000000004");
+        let view = View { cred: &cred, map: &map, is_init: false, blocked: None };
+        assert_eq!(lookup(&status_text(host, &view), "SigBlk"), "ffffffffbffbfa27");
+    }
+
+    #[test]
     fn child_of_init_sees_parent_one() {
         let cred = Cred::init();
-        let view = View { cred: &cred, map: &map, is_init: false };
+        let view = View { cred: &cred, map: &map, is_init: false, blocked: None };
         let text = status_text("Pid:\t600\nPPid:\t500\n", &view);
         assert_eq!(lookup(&text, "Pid"), "600");
         assert_eq!(lookup(&text, "PPid"), "1");
@@ -552,13 +569,13 @@ mod tests {
     #[test]
     fn stat_rewrites_only_ids() {
         let cred = Cred::init();
-        let view = View { cred: &cred, map: &map, is_init: false };
+        let view = View { cred: &cred, map: &map, is_init: false, blocked: None };
         let host = "600 (a) (b) c) S 500 500 500 34816 500 4194304 1 2\n";
         assert_eq!(
             stat_text(host, &view).unwrap(),
             "600 (a) (b) c) S 1 1 1 34816 1 4194304 1 2\n"
         );
-        let view = View { cred: &cred, map: &map, is_init: true };
+        let view = View { cred: &cred, map: &map, is_init: true, blocked: None };
         let host = "500 (init) S 400 500 500 0 -1 4194304\n";
         assert_eq!(stat_text(host, &view).unwrap(), "1 (init) S 0 1 1 0 -1 4194304\n");
     }

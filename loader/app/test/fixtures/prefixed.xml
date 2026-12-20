@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sys-img:sdk-sys-img xmlns:sys-img="urn:appos:test:sys-img">
+  <sys-img:license id="android-sdk-license" type="text">Test license only</sys-img:license>
+  <sys-img:remotePackage path="wrong-package">
+    <sys-img:uses-license ref="wrong-license"/>
+    <sys-img:archives><sys-img:archive><sys-img:complete>
+      <sys-img:size>1</sys-img:size><sys-img:url>other.zip</sys-img:url>
+    </sys-img:complete></sys-img:archive></sys-img:archives>
+  </sys-img:remotePackage>
+  <remotePackage path="system-images;android-34;default;arm64-v8a">
+    <uses-license ref="android-sdk-license"/>
+    <archives>
+      <archive><complete><size>2</size><checksum type="sha1">BAD</checksum><url>x86.zip</url></complete></archive>
+      <archive><complete>
+        <size>705115396</size>
+        <checksum type="sha256">not-sha1</checksum>
+        <checksum type="sha1"> ABCDEF0123456789ABCDEF0123456789ABCDEF01 </checksum>
+        <url> arm64-v8a-34_r04.zip </url>
+      </complete></archive>
+      <archive><complete><size>999</size><url>arm64-v8a-34_r04.zip</url></complete></archive>
+    </archives>
+  </remotePackage>
+  <sys-img:remotePackage path="later-duplicate">
+    <sys-img:archives><sys-img:archive><sys-img:complete>
+      <sys-img:size>999</sys-img:size><sys-img:url>arm64-v8a-34_r04.zip</sys-img:url>
+    </sys-img:complete></sys-img:archive></sys-img:archives>
+  </sys-img:remotePackage>
+</sys-img:sdk-sys-img>

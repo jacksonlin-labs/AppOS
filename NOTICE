@@ -1,0 +1,13 @@
+AppOS
+Copyright 2026 AppOS contributors
+
+本项目按 Apache License, Version 2.0（Apache-2.0）授权，许可全文见 LICENSE。
+第三方组件及其许可见 THIRD_PARTY_LICENSES.txt。
+
+AppOS 不分发 Android 系统镜像；该镜像由 Google 以 Android SDK License 发布，用户自行阅读并决定是否同意。
+
+客户机代理（assets/appos-agent.apk，源码在 agent/）用 Android 开源项目（AOSP）公开的平台测试密钥签名：
+build/target/product/security/platform.pk8 与 platform.x509.pem，
+来源 https://android.googlesource.com/platform/build ，Copyright The Android Open Source Project，
+按 Apache License, Version 2.0 授权。该密钥是公开的测试密钥，不提供任何安全保证；
+本仓库不收录密钥文件，构建时由 agent/fetch-key.sh 下载并按 agent/platform-cert.sha256 校验证书指纹。

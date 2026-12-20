@@ -1,0 +1,33 @@
+name: Adaptation report
+description: How an unverified Android version behaves on your phone (see docs/adaptation.md).
+labels: [adaptation]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: AppOS version
+    validations:
+      required: true
+  - type: input
+    id: image
+    attributes:
+      label: Guest image id and API level
+      placeholder: aosp35-arm64-r01 · API 35
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Phone model and Android version
+    validations:
+      required: true
+  - type: input
+    id: stage
+    attributes:
+      label: Stage and reason code where it stopped
+      placeholder: "system services · <reason code shown in the error details>"
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What happened, the last console lines, and anything you tried. Review a diagnostics ZIP before attaching it.

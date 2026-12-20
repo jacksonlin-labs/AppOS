@@ -1,0 +1,18 @@
+<sdk-sys-img>
+  <remotePackage path="plain-package">
+    <uses-license ref="android-sdk-license"/>
+    <archives><archive><complete>
+      <size>12345</size><checksum type="sha1">ABCDEF</checksum><url>plain.zip</url>
+    </complete></archive></archives>
+  </remotePackage>
+  <remotePackage>
+    <archives>
+      <archive><complete><size>not-a-number</size><url>invalid-size.zip</url></complete></archive>
+      <archive><complete><size>9223372036854775808</size><url>overflow.zip</url></complete></archive>
+      <archive><complete><url>missing.zip</url></complete></archive>
+      <archive><complete><url>https://example.invalid/segment.zip</url></complete></archive>
+      <archive><complete><url>prefix-segment.zip</url></complete></archive>
+      <archive><complete><url>segment.zip?query=1</url></complete></archive>
+    </archives>
+  </remotePackage>
+</sdk-sys-img>

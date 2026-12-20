@@ -1,0 +1,28 @@
+# Shared by Rust battery.rs and Java Battery.java (docs/12 §6.2 / §11.2).
+# Format: <verdict> <json>; verdict is ok or Bad::name().
+# Everything after the first space is one JSON value, with no extra whitespace.
+# Canonical field order: id,event,level,status,health,plugged,temp,voltage,technology.
+# Invalid samples omit a field or append an extra field where needed.
+# Units: temp = tenths of °C; voltage = mV (sysfs voltage_now = µV).
+ok {"id":0,"event":"battery","level":50,"status":"charging","health":"good","plugged":"ac","temp":250,"voltage":4400,"technology":"Li-ion"}
+ok {"id":0,"event":"battery","level":75,"status":"discharging","health":"good","plugged":"none","temp":300,"voltage":3800,"technology":"Li-ion"}
+ok {"id":0,"event":"battery","level":0,"status":"not-charging","health":"cold","plugged":"usb","temp":-52,"voltage":3500,"technology":"Li-ion"}
+ok {"id":0,"event":"battery","level":100,"status":"full","health":"unknown","plugged":"wireless","temp":1000,"voltage":20000,"technology":"aZ09-12345678901"}
+ok {"id":0,"event":"battery","level":50,"status":"unknown","health":"failure","plugged":"dock","temp":-400,"voltage":0,"technology":"-"}
+not-battery {"id":0,"event":"other","level":50,"status":"charging","health":"good","plugged":"ac","temp":250,"voltage":4400,"technology":"Li-ion"}
+fields {"id":0,"event":"battery","level":50,"status":"charging","health":"good","plugged":"ac","temp":250,"voltage":4400,"technology":"Li-ion","extra":1}
+fields {"id":0,"event":"battery","level":50,"status":"charging","health":"good","plugged":"ac","temp":250,"voltage":4400}
+fields {"id":0,"event":"battery","level":50,"status":"charging","health":"good","plugged":"ac","temp":250,"voltage":4400,"technology":"Li-ion","fd":false}
+level {"id":0,"event":"battery","level":101,"status":"charging","health":"good","plugged":"ac","temp":250,"voltage":4400,"technology":"Li-ion"}
+level {"id":0,"event":"battery","level":"50","status":"charging","health":"good","plugged":"ac","temp":250,"voltage":4400,"technology":"Li-ion"}
+level {"id":0,"event":"battery","level":50.0,"status":"charging","health":"good","plugged":"ac","temp":250,"voltage":4400,"technology":"Li-ion"}
+status {"id":0,"event":"battery","level":50,"status":"Charging","health":"good","plugged":"ac","temp":250,"voltage":4400,"technology":"Li-ion"}
+health {"id":0,"event":"battery","level":50,"status":"charging","health":"healthy","plugged":"ac","temp":250,"voltage":4400,"technology":"Li-ion"}
+plugged {"id":0,"event":"battery","level":50,"status":"charging","health":"good","plugged":"otg","temp":250,"voltage":4400,"technology":"Li-ion"}
+temp {"id":0,"event":"battery","level":50,"status":"charging","health":"good","plugged":"ac","temp":1001,"voltage":4400,"technology":"Li-ion"}
+temp {"id":0,"event":"battery","level":50,"status":"charging","health":"good","plugged":"ac","temp":-401,"voltage":4400,"technology":"Li-ion"}
+voltage {"id":0,"event":"battery","level":50,"status":"charging","health":"good","plugged":"ac","temp":250,"voltage":-1,"technology":"Li-ion"}
+voltage {"id":0,"event":"battery","level":50,"status":"charging","health":"good","plugged":"ac","temp":250,"voltage":20001,"technology":"Li-ion"}
+technology {"id":0,"event":"battery","level":50,"status":"charging","health":"good","plugged":"ac","temp":250,"voltage":4400,"technology":""}
+technology {"id":0,"event":"battery","level":50,"status":"charging","health":"good","plugged":"ac","temp":250,"voltage":4400,"technology":"12345678901234567"}
+technology {"id":0,"event":"battery","level":50,"status":"charging","health":"good","plugged":"ac","temp":250,"voltage":4400,"technology":"Li ion"}

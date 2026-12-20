@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- M7-04 (docs/12 §5.2, §5.3): the guest agent. Shipped inside the shell App as an asset,
+     installed into the guest's /data/app over the internal adb channel, signed with AOSP's
+     public platform test key (agent/fetch-key.sh) so that it holds the signature permissions
+     below. versionCode is the shell App's (agent/build.sh passes it to aapt2).
+     android:persistent is not set: it has no effect in /data (M7-01); the service is a
+     foreground service with START_STICKY, started explicitly by the App after each install
+     and on every boot, and by BootReceiver. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.jacksonlin.labs.appos.agent">
+    <uses-sdk android:minSdkVersion="34" android:targetSdkVersion="33" />
+    <uses-permission android:name="android.permission.NETWORK_FACTORY" />
+    <uses-permission android:name="android.permission.NETWORK_SETTINGS" />
+    <uses-permission android:name="android.permission.NETWORK_STACK" />
+    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <application android:label="AppOS agent" android:directBootAware="true"
+        android:allowBackup="false" android:hasCode="true">
+        <!-- exported: the App starts it as the guest's shell user (am start-foreground-service).
+             Starting it is harmless (idempotent); what it does is driven by the host. -->
+        <service android:name=".AgentService" android:exported="true"
+            android:directBootAware="true" />
+        <receiver android:name=".BootReceiver" android:exported="true" android:directBootAware="true">
+            <intent-filter>
+                <action android:name="android.intent.action.LOCKED_BOOT_COMPLETED" />
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

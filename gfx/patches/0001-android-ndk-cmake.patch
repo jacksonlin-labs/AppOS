@@ -1,0 +1,180 @@
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+index 639baeb..1f753e7 100644
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -69,7 +69,7 @@ option(USE_ANGLE_SHADER_PARSER "Build with ANGLE shader parser." OFF)
+ 
+ option(WITH_BENCHMARK "Builds benchmarking code" OFF)
+ 
+-if(UNIX AND NOT APPLE AND NOT QNX)
++if(UNIX AND NOT APPLE AND NOT QNX AND NOT ANDROID)
+     set(LINUX TRUE)
+ endif()
+ 
+@@ -104,6 +104,19 @@ if (APPLE)
+ elseif(QNX)
+     # TODO(jsimonot): fix build error
+     # add_compile_definitions(VK_USE_PLATFORM_SCREEN_QNX)
++elseif(ANDROID)
++    # Mirrors gfxstream_host_cc_defaults target.android in Android.bp.
++    add_compile_definitions(VK_USE_PLATFORM_ANDROID_KHR)
++    add_compile_definitions(GFXSTREAM_UNSTABLE_VULKAN_BLOB_COLOR_BUFFER)
++    add_compile_definitions(GFXSTREAM_BUILD_WITH_SNAPSHOT_SUPPORT=1)
++    add_compile_definitions(ANDROID_API_LEVEL=${ANDROID_NATIVE_API_LEVEL})
++    add_compile_definitions(HAVE_MEMFD_CREATE)
++    # libbuildversion replacement: upstream's own custom-string switch.
++    add_compile_definitions(GFXSTREAM_BUILD_INFO_USE_CUSTOM_STRING=1)
++    add_compile_definitions("GFXSTREAM_BUILD_INFO_CUSTOM_STRING_VALUE=\"appos-m3-b09afb6\"")
++    # libcutils_headers replacement: in-tree Apache-2.0 copy, searched after
++    # the NDK sysroot so its android/*.h never shadow the NDK's.
++    add_compile_options(-idirafter ${CMAKE_CURRENT_SOURCE_DIR}/third_party/android/include)
+ elseif(UNIX)
+     # Use X11 version of EGL platform specific definitions.
+     add_compile_definitions(USE_X11)
+diff --git a/common/base/CMakeLists.txt b/common/base/CMakeLists.txt
+index 064684b..d792770 100644
+--- a/common/base/CMakeLists.txt
++++ b/common/base/CMakeLists.txt
+@@ -65,6 +65,12 @@ set(gfxstream_common_base_windows_srcs
+     Thread_win32.cpp
+     Win32UnicodeString.cpp)
+ 
++if(ANDROID)
++    # Mirrors common/base/Android.bp target.android.
++    list(REMOVE_ITEM gfxstream_common_base_srcs UdmabufCreator_stub.cpp)
++    list(APPEND gfxstream_common_base_srcs UdmabufCreator_linux.cpp)
++endif()
++
+ if(GFXSTREAM_USE_LZ4)
+     list(APPEND gfxstream_common_base_srcs
+             CompressingStream.cpp
+@@ -105,6 +111,10 @@ if (WIN32)
+ elseif (QNX)
+     set(gfxstream_common_base_platform_deps
+         dl)
++elseif(ANDROID)
++    set(gfxstream_common_base_platform_deps
++        dl
++        log)
+ elseif(LINUX)
+     set(gfxstream_common_base_platform_deps
+         dl
+diff --git a/host/CMakeLists.txt b/host/CMakeLists.txt
+index 116e744..afb5579 100644
+--- a/host/CMakeLists.txt
++++ b/host/CMakeLists.txt
+@@ -199,6 +199,16 @@ if (APPLE)
+         LINK_FLAGS  "-undefined dynamic_lookup -flat_namespace")
+ endif()
+ 
++if (ANDROID)
++    target_link_libraries(gfxstream_backend PRIVATE log nativewindow)
++    # AppOS: C entry points compiled into the backend so callers never cross
++    # a C++ ABI boundary.
++    if (DEFINED APPOS_GFX_ENTRY_SOURCE)
++        target_sources(gfxstream_backend PRIVATE ${APPOS_GFX_ENTRY_SOURCE})
++        target_include_directories(gfxstream_backend PRIVATE . vulkan)
++    endif()
++endif()
++
+ if (LINUX)
+     # Make sure we embed an build-id that can be used by crashpad.
+     target_link_options(gfxstream_backend PRIVATE "LINKER:--build-id=sha1")
+diff --git a/host/decoder_common/CMakeLists.txt b/host/decoder_common/CMakeLists.txt
+index d43e233..0165ce6 100644
+--- a/host/decoder_common/CMakeLists.txt
++++ b/host/decoder_common/CMakeLists.txt
+@@ -16,7 +16,7 @@ if (APPLE)
+     set(gfxstream_host_decoder_common-platform-sources)
+ elseif (WIN32)
+     set(gfxstream_host_decoder_common-platform-sources)
+-elseif (QNX)
++elseif (QNX OR ANDROID)
+     set(gfxstream_host_decoder_common-platform-sources)
+ else()
+     set(gfxstream_host_decoder_common-platform-sources X11Support.cpp)
+diff --git a/host/gl/OpenGLESDispatch/CMakeLists.txt b/host/gl/OpenGLESDispatch/CMakeLists.txt
+index 5c3a299..b24446a 100644
+--- a/host/gl/OpenGLESDispatch/CMakeLists.txt
++++ b/host/gl/OpenGLESDispatch/CMakeLists.txt
+@@ -15,7 +15,7 @@
+ # Use EGL platform specific definitions.
+ if (APPLE)
+     add_compile_definitions(__APPLE__)
+-elseif(UNIX)
++elseif(UNIX AND NOT ANDROID)
+     add_compile_definitions(USE_X11)
+ endif()
+ 
+diff --git a/host/gl/glestranslator/egl/CMakeLists.txt b/host/gl/glestranslator/egl/CMakeLists.txt
+index 103b18e..51cd4bb 100644
+--- a/host/gl/glestranslator/egl/CMakeLists.txt
++++ b/host/gl/glestranslator/egl/CMakeLists.txt
+@@ -15,7 +15,7 @@
+ # Use EGL platform specific definitions.
+ if (APPLE)
+     add_compile_definitions(__APPLE__)
+-elseif(UNIX)
++elseif(UNIX AND NOT ANDROID)
+     add_compile_definitions(USE_X11)
+ endif()
+ 
+@@ -47,6 +47,11 @@ set(egl-translator-linux-sources
+     egl_os_api_egl.cpp
+     egl_os_api_glx.cpp
+     x11_error_handler.cpp)
++if (ANDROID)
++    set(egl-translator-linux-sources
++        core_profile_configs_linux.cpp
++        egl_os_api_egl.cpp)
++endif()
+ set(egl-translator-qnx-sources
+     egl_os_api_egl.cpp)
+ if (WIN32)
+@@ -99,5 +104,5 @@ elseif (APPLE)
+ elseif (QNX)
+     target_link_libraries(EGL_translator_static PUBLIC "-lscreen -lregex -lEGL -lGLESv2")
+ else()
+-    target_link_libraries(EGL_translator_static PUBLIC "-ldl -lpthread")
++    target_link_libraries(EGL_translator_static PUBLIC "-ldl")
+ endif()
+diff --git a/host/native_window/CMakeLists.txt b/host/native_window/CMakeLists.txt
+index 6e7b71e..9e612eb 100644
+--- a/host/native_window/CMakeLists.txt
++++ b/host/native_window/CMakeLists.txt
+@@ -9,6 +9,9 @@ elseif (WIN32)
+ elseif (QNX)
+     set(gfxstream_host_native_window_platform_sources
+         native_sub_window_qnx.cpp)
++elseif (ANDROID)
++    set(gfxstream_host_native_window_platform_sources
++        native_sub_window_android.cpp)
+ elseif (LINUX)
+     set(gfxstream_host_native_window_platform_sources
+         native_sub_window_x11.cpp)
+diff --git a/host/vulkan/CMakeLists.txt b/host/vulkan/CMakeLists.txt
+index 149c4e7..569af90 100644
+--- a/host/vulkan/CMakeLists.txt
++++ b/host/vulkan/CMakeLists.txt
+@@ -83,7 +83,7 @@ elseif (APPLE)
+ target_compile_definitions(gfxstream-vulkan-server PRIVATE -DVK_USE_PLATFORM_METAL_EXT -DVK_USE_PLATFORM_MACOS_MVK)
+ elseif (QNX)
+ target_compile_definitions(gfxstream-vulkan-server PRIVATE -DVK_USE_PLATFORM_SCREEN_QNX)
+-elseif (UNIX)
++elseif(UNIX AND NOT ANDROID)
+ target_compile_definitions(gfxstream-vulkan-server PRIVATE -DVK_USE_PLATFORM_XCB_KHR)
+ endif()
+ 
+diff --git a/host/vulkan/cereal/CMakeLists.txt b/host/vulkan/cereal/CMakeLists.txt
+index 136076a..147f8e6 100644
+--- a/host/vulkan/cereal/CMakeLists.txt
++++ b/host/vulkan/cereal/CMakeLists.txt
+@@ -25,7 +25,7 @@ if (WIN32)
+     target_compile_definitions(OpenglRender_vulkan_cereal PRIVATE -DVK_USE_PLATFORM_WIN32_KHR)
+ elseif (APPLE)
+     target_compile_definitions(OpenglRender_vulkan_cereal PRIVATE -DVK_USE_PLATFORM_MACOS_MVK -DVK_USE_PLATFORM_METAL_EXT)
+-elseif(UNIX)
++elseif(UNIX AND NOT ANDROID)
+     target_compile_definitions(OpenglRender_vulkan_cereal PRIVATE -DVK_USE_PLATFORM_XCB_KHR)
+ endif()
+ target_link_libraries(

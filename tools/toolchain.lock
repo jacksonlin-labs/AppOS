@@ -1,0 +1,4 @@
+rust=1.96.0
+ndk=28.2.13676358
+build-tools=37.0.0
+gfxstream=b09afb626f0c336eb2b239564e72ba659c57b794

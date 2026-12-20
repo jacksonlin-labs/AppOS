@@ -1,0 +1,21 @@
+[package]
+name = "appos-kernel"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "appos-kernel"
+path = "src/main.rs"
+
+[features]
+default = ["debug-switches"]
+debug-switches = []
+
+[dependencies]
+appos-binder = { path = "../binder" }
+appos-proto = { path = "../proto" }
+# M5-07: the image descriptor the App ships, for the store version check.
+appos-unpack = { path = "../unpack" }
+libc = "0.2"
+sha2 = { version = "0.10", default-features = false, features = ["std"] }

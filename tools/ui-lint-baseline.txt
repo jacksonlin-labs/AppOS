@@ -1,0 +1,7 @@
+loader/app/src/com/jacksonlin/labs/appos/ConsentActivity.java 0
+loader/app/src/com/jacksonlin/labs/appos/ImageActivity.java 4
+loader/app/src/com/jacksonlin/labs/appos/LicenseTextActivity.java 0
+loader/app/src/com/jacksonlin/labs/appos/Main.java 12
+loader/app/src/com/jacksonlin/labs/appos/SettingsActivity.java 0
+loader/app/src/com/jacksonlin/labs/appos/UnpackActivity.java 1
+loader/app/src/com/jacksonlin/labs/appos/WizardActivity.java 5

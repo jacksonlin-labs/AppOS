@@ -1,0 +1,38 @@
+# scenario pile
+@main
+calls=1578 bad=0 oneway=226
+@S
+open private -> ok
+mmap size=1040384 prot=1 -> ok
+ioctl BINDER_SET_MAX_THREADS -> 0
+ioctl BINDER_SET_CONTEXT_MGR_EXT -> 0
+bwr w=[BC_ENTER_LOOPER] r=0 -> 0 wc=4 rc=0
+@t0
+@t1
+@t2
+@t3
+@noise
+@C0
+open private -> ok
+mmap size=1040384 prot=1 -> ok
+ioctl BINDER_SET_MAX_THREADS -> 0
+bwr w=[BC_ENTER_LOOPER] r=0 -> 0 wc=4 rc=0
+@t0
+@t1
+@t2
+@noise
+@C1
+open private -> ok
+mmap size=1040384 prot=1 -> ok
+ioctl BINDER_SET_MAX_THREADS -> 0
+bwr w=[BC_ENTER_LOOPER] r=0 -> 0 wc=4 rc=0
+@t3
+@t4
+@t5
+@noise
+@stop
+open private -> ok
+mmap size=1040384 prot=1 -> ok
+ioctl BINDER_SET_MAX_THREADS -> 0
+bwr w=[BC_ENTER_LOOPER] r=0 -> 0 wc=4 rc=0
+# end

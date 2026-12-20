@@ -1,0 +1,23 @@
+# scenario fdgone
+@main
+@S
+open private -> ok
+mmap size=1040384 prot=1 -> ok
+ioctl BINDER_SET_MAX_THREADS -> 0
+ioctl BINDER_SET_CONTEXT_MGR_EXT -> 0
+bwr w=[BC_ENTER_LOOPER] r=0 -> 0 wc=4 rc=0
+exits with it unread
+@C
+open private -> ok
+mmap size=1040384 prot=1 -> ok
+ioctl BINDER_SET_MAX_THREADS -> 0
+bwr w=[BC_ENTER_LOOPER] r=0 -> 0 wc=4 rc=0
+bwr w=[BC_TRANSACTION(h=0 code=1 flags=11 data=32 offsets=8)] r=0 -> 0 wc=68 rc=0
+queued read -> -EAGAIN text=
+receiver gone read -> ok text=
+receiver gone eof
+bwr w=[] r=256 -> 0 wc=0 rc=8
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+bwr w=[] r=256 -> -EAGAIN wc=0 rc=0
+# end

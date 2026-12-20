@@ -1,0 +1,145 @@
+# scenario freeze
+@main
+@S
+open private -> ok
+mmap size=1040384 prot=1 -> ok
+ioctl BINDER_SET_MAX_THREADS -> 0
+ioctl BINDER_SET_CONTEXT_MGR_EXT -> 0
+bwr w=[BC_ENTER_LOOPER] r=0 -> 0 wc=4 rc=0
+phase 4: drain after thaw
+bwr w=[] r=256 -> 0 wc=0 rc=72
+  BR_NOOP
+  BR_TRANSACTION target.ptr=0 cookie=0 code=2 flags=11 pid=0 euid=0 data_size=8 offsets_size=0 buf=b#1 off=+inline
+    data=1122334455667788
+bwr w=[BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=12 rc=0
+bwr w=[] r=256 -> -EAGAIN wc=0 rc=0
+phase 5: reply after thaw
+bwr w=[] r=256 -> 0 wc=0 rc=72
+  BR_NOOP
+  BR_TRANSACTION target.ptr=0 cookie=0 code=3 flags=10 pid=C euid=0 data_size=8 offsets_size=0 buf=b#1 off=+inline
+    data=1122334455667788
+bwr w=[BC_REPLY(h=0 code=0 flags=10 data=8 offsets=0) BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=80 rc=0
+phase 6: hold unfinished transaction
+bwr w=[] r=256 -> 0 wc=0 rc=8
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+bwr w=[] r=256 -> 0 wc=0 rc=72
+  BR_NOOP
+  BR_TRANSACTION target.ptr=0 cookie=0 code=4 flags=10 pid=C euid=0 data_size=8 offsets_size=0 buf=b#1 off=+inline
+    data=1122334455667788
+phase 6: reply after freeze attempts
+bwr w=[BC_REPLY(h=0 code=0 flags=10 data=8 offsets=0) BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=80 rc=0
+phase 7: complete during freeze wait
+bwr w=[] r=256 -> 0 wc=0 rc=8
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+bwr w=[] r=256 -> 0 wc=0 rc=72
+  BR_NOOP
+  BR_TRANSACTION target.ptr=0 cookie=0 code=5 flags=10 pid=C euid=0 data_size=8 offsets_size=0 buf=b#1 off=+inline
+    data=1122334455667788
+bwr w=[BC_REPLY(h=0 code=0 flags=10 data=8 offsets=0) BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=80 rc=0
+phase 8: reply to frozen caller
+bwr w=[] r=256 -> 0 wc=0 rc=8
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+bwr w=[] r=256 -> 0 wc=0 rc=72
+  BR_NOOP
+  BR_TRANSACTION target.ptr=0 cookie=0 code=6 flags=10 pid=C euid=0 data_size=8 offsets_size=0 buf=b#1 off=+inline
+    data=1122334455667788
+bwr w=[BC_REPLY(h=0 code=0 flags=10 data=8 offsets=0) BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=80 rc=0
+cleanup
+bwr w=[] r=256 -> 0 wc=0 rc=8
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+bwr w=[] r=256 -> -EAGAIN wc=0 rc=0
+@C
+open private -> ok
+mmap size=1040384 prot=1 -> ok
+ioctl BINDER_SET_MAX_THREADS -> 0
+bwr w=[BC_ENTER_LOOPER] r=0 -> 0 wc=4 rc=0
+phase 2: sync to frozen server
+bwr w=[BC_TRANSACTION(h=0 code=1 flags=10 data=8 offsets=0)] r=0 -> 0 wc=68 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=8
+  BR_NOOP
+  BR_FROZEN_REPLY
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#1 command=BR_FROZEN_REPLY param=0
+phase 3: oneway to frozen server
+bwr w=[BC_TRANSACTION(h=0 code=2 flags=11 data=8 offsets=0)] r=0 -> 0 wc=68 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=8
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+phase 5: sync after thaw
+bwr w=[BC_TRANSACTION(h=0 code=3 flags=10 data=8 offsets=0)] r=0 -> 0 wc=68 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=76
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+  BR_REPLY target.ptr=0 cookie=0 code=0 flags=10 pid=0 euid=0 data_size=8 offsets_size=0 buf=b#1 off=+inline
+    data=0300000000000000
+bwr w=[BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=12 rc=0
+phase 6: sync held without reply
+bwr w=[BC_TRANSACTION(h=0 code=4 flags=10 data=8 offsets=0)] r=0 -> 0 wc=68 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=76
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+  BR_REPLY target.ptr=0 cookie=0 code=0 flags=10 pid=0 euid=0 data_size=8 offsets_size=0 buf=b#1 off=+inline
+    data=0400000000000000
+bwr w=[BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=12 rc=0
+phase 7: sync completed during freeze wait
+bwr w=[BC_TRANSACTION(h=0 code=5 flags=10 data=8 offsets=0)] r=0 -> 0 wc=68 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=76
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+  BR_REPLY target.ptr=0 cookie=0 code=0 flags=10 pid=0 euid=0 data_size=8 offsets_size=0 buf=b#1 off=+inline
+    data=0500000000000000
+bwr w=[BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=12 rc=0
+phase 8: frozen caller sends sync
+bwr w=[BC_TRANSACTION(h=0 code=6 flags=10 data=8 offsets=0)] r=0 -> 0 wc=68 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=76
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+  BR_REPLY target.ptr=0 cookie=0 code=0 flags=10 pid=0 euid=0 data_size=8 offsets_size=0 buf=b#1 off=+inline
+    data=0600000000000000
+bwr w=[BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=12 rc=0
+cleanup
+bwr w=[] r=256 -> -EAGAIN wc=0 rc=0
+@N
+@F
+open private -> ok
+mmap size=1040384 prot=1 -> ok
+ioctl BINDER_SET_MAX_THREADS -> 0
+bwr w=[BC_ENTER_LOOPER] r=0 -> 0 wc=4 rc=0
+phase 0: pid without binder and initial server status
+ioctl BINDER_GET_FROZEN_INFO -> -EINVAL pid=N sync_recv=0 async_recv=0
+ioctl BINDER_FREEZE -> -EINVAL pid=N enable=1 timeout_ms=0
+ioctl BINDER_GET_FROZEN_INFO -> 0 pid=S sync_recv=0 async_recv=0
+phase 1: idle freeze
+ioctl BINDER_FREEZE -> 0 pid=S enable=1 timeout_ms=0
+ioctl BINDER_GET_FROZEN_INFO -> 0 pid=S sync_recv=0 async_recv=0
+ioctl BINDER_FREEZE -> 0 pid=S enable=1 timeout_ms=0
+phase 2: status after sync
+ioctl BINDER_GET_FROZEN_INFO -> 0 pid=S sync_recv=1 async_recv=0
+phase 3: status after oneway
+ioctl BINDER_GET_FROZEN_INFO -> 0 pid=S sync_recv=3 async_recv=1
+phase 4: thaw server
+ioctl BINDER_FREEZE -> 0 pid=S enable=0 timeout_ms=0
+ioctl BINDER_GET_FROZEN_INFO -> 0 pid=S sync_recv=2 async_recv=0
+phase 6: freeze with unfinished transaction
+ioctl BINDER_GET_FROZEN_INFO -> 0 pid=S sync_recv=2 async_recv=0
+ioctl BINDER_FREEZE -> -EAGAIN pid=S enable=1 timeout_ms=100
+ioctl BINDER_GET_FROZEN_INFO -> 0 pid=S sync_recv=2 async_recv=0
+ioctl BINDER_FREEZE -> -EAGAIN pid=S enable=1 timeout_ms=0
+ioctl BINDER_GET_FROZEN_INFO -> 0 pid=S sync_recv=2 async_recv=0
+phase 7: freeze while reply completes
+ioctl BINDER_FREEZE -> 0 pid=S enable=1 timeout_ms=2000
+ioctl BINDER_GET_FROZEN_INFO -> 0 pid=S sync_recv=0 async_recv=0
+phase 7: thaw server
+ioctl BINDER_FREEZE -> 0 pid=S enable=0 timeout_ms=0
+ioctl BINDER_GET_FROZEN_INFO -> 0 pid=S sync_recv=0 async_recv=0
+phase 8: freeze caller
+ioctl BINDER_FREEZE -> 0 pid=C enable=1 timeout_ms=0
+ioctl BINDER_GET_FROZEN_INFO -> 0 pid=C sync_recv=0 async_recv=0
+phase 8: thaw caller
+ioctl BINDER_FREEZE -> 0 pid=C enable=0 timeout_ms=0
+cleanup
+bwr w=[] r=256 -> -EAGAIN wc=0 rc=0
+# end

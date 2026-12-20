@@ -1,0 +1,14 @@
+# scenario spam
+@main
+@S
+open private -> ok
+mmap size=65536 prot=1 -> ok
+ioctl BINDER_SET_CONTEXT_MGR_EXT -> 0
+@C
+open private -> ok
+mmap size=1040384 prot=1 -> ok
+ioctl BINDER_SET_MAX_THREADS -> 0
+bwr w=[BC_ENTER_LOOPER] r=0 -> 0 wc=4 rc=0
+ioctl BINDER_ENABLE_ONEWAY_SPAM_DETECTION -> 0
+first=235 event=BR_ONEWAY_SPAM_SUSPECT ret=0 total=235
+# end

@@ -1,0 +1,16 @@
+[
+  {
+    "id": "aosp21-arm64-r04",
+    "api": 21,
+    "release": "5.0",
+    "abi": "arm64-v8a",
+    "url": "https://dl.google.com/android/repository/sys-img/android/arm64-v8a-21_r04.zip",
+    "size": 211426314,
+    "sha1": "c4375f1b4b4cd21a8617660e25f621cedcbd8332",
+    "license": "android-sdk-license",
+    "manifest": "https://dl.google.com/android/repository/sys-img/android/sys-img2-5.xml",
+    "status": "untested",
+    "storeFormat": 3,
+    "surprise": 1
+  }
+]

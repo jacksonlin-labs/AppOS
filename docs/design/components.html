@@ -1,0 +1,509 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<title>AppOS 组件页</title>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<style>
+  /* 组件页自己的排版（不进产品）：每节左浅右深，深色栏由脚本从浅色栏复制 */
+  body { width: 1440px; margin: 0 auto; }
+  .ds-top { padding: var(--space-8) var(--space-8) var(--space-4); display: flex; flex-direction: column; gap: var(--space-2); }
+  .ds { padding: var(--space-4) var(--space-8) var(--space-6); }
+  .ds > h2 { font-size: var(--font-size-lg); line-height: var(--line-height-lg); font-weight: var(--font-weight-bold); }
+  .ds > p { color: var(--color-text-muted); max-width: 1100px; margin-top: var(--space-1); }
+  .ds__panels { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-6); margin-top: var(--space-3); }
+  .ds__panel { border-radius: var(--radius-lg); padding: var(--space-6); display: flex; flex-wrap: wrap; gap: var(--space-6); align-items: flex-start;
+    border: var(--stroke-hairline) solid var(--color-border); }
+  .ds__panel::before { content: attr(data-label); width: 100%; font-size: var(--font-size-xs); line-height: var(--line-height-xs); color: var(--color-text-muted); }
+  .spec { width: 358px; display: flex; flex-direction: column; gap: var(--space-2); }
+  .spec--auto { width: auto; }
+  .spec--wide { width: 100%; }
+  .spec__cap { font-size: var(--font-size-xs); line-height: var(--line-height-xs); color: var(--color-text-muted); font-family: var(--font-family-mono); }
+  .row { display: flex; flex-wrap: wrap; gap: var(--space-3); align-items: center; }
+  .hit { outline: var(--stroke-hairline) dashed var(--color-danger); outline-offset: 0; }
+  .sw { width: 148px; display: flex; flex-direction: column; gap: var(--space-1); }
+  .sw__chip { height: var(--size-touch); border-radius: var(--radius-sm); border: var(--stroke-hairline) solid var(--color-border); }
+  .sw__name { font-family: var(--font-family-mono); font-size: var(--font-size-xs); line-height: var(--line-height-xs); }
+  .sw__val { font-family: var(--font-family-mono); font-size: var(--font-size-xs); line-height: var(--line-height-xs); color: var(--color-text-muted); }
+  .bar-demo { background: var(--color-accent); height: var(--space-4); }
+  .rad-demo { width: 72px; height: 72px; background: var(--color-surface); border: var(--stroke-hairline) solid var(--color-border-strong); }
+  /* 弹层与对话框在组件页里静态摆放 */
+  .stage-box { position: relative; width: 358px; height: 420px; overflow: hidden; border-radius: var(--radius-lg); background: var(--color-bg); }
+  .stage-box .scrim { position: absolute; }
+  .stage-box .sheet { position: absolute; width: 100%; padding-bottom: var(--space-4); }
+  .stage-box .dialog-wrap { position: absolute; padding: var(--space-4); }
+  .stage-box .sysbar { position: absolute; width: 100%; }
+  .stage-box--tall { height: 600px; }
+  .stage-box--guest { height: 640px; }
+  .stage-box .guest { position: absolute; width: 100%; }
+  .stage-box .panel-btn { position: absolute; }
+  .stage-box .panel-wrap { position: absolute; }
+</style>
+</head>
+<body>
+<div class="ds-top">
+  <h1 class="t-xl t-bold">AppOS 组件页</h1>
+  <p class="t-sm t-muted">选定方向：交互稿（2026-12-16 用户认可）。每个组件的全部变体与状态；左浅色、右深色（同一份标记，只换 data-theme）。红色虚线框 = 48 dp 点击区。类名 ↔ Ui.java 构建函数 ↔ R.id 见 DESIGN.md §7。</p>
+</div>
+
+<section class="ds" id="color">
+  <h2>颜色</h2>
+  <p>按角色命名；状态色与操作蓝、危险色分开。值由脚本从当前栏读出。</p>
+  <div class="ds__panels"><div class="ds__panel" data-theme="light" data-label="浅色" id="swatches"></div></div>
+</section>
+
+<section class="ds" id="type">
+  <h2>字号阶梯（5 级）</h2>
+  <p>字重只用 400 / 500 / 700。</p>
+  <div class="ds__panels"><div class="ds__panel" data-theme="light" data-label="浅色">
+    <div class="spec spec--wide">
+      <span class="t-xl t-bold">xl 24/32 · AppOS 顶栏标题、开机页标题、下载百分比</span>
+      <span class="t-lg t-bold">lg 20/28 · 弹层 / 对话框标题</span>
+      <span class="t-lg t-medium">lg 20/28 · 卡片标题、子页顶栏标题</span>
+      <span class="t-md t-bold">md 16/24 · 分组标题</span>
+      <span class="t-md t-medium">md 16/24 · 列表行标题、按钮</span>
+      <span class="t-sm">sm 14/22 · 正文、说明、信息表、紧凑按钮</span>
+      <span class="t-xs t-muted">xs 12/18 · 状态行、摘要、标签、指标名、脚注</span>
+      <span class="t-xs t-mono">mono 12/18 · sha256、日志</span>
+    </div>
+  </div></div>
+</section>
+
+<section class="ds" id="space">
+  <h2>间距 · 圆角 · 阴影</h2>
+  <div class="ds__panels"><div class="ds__panel" data-theme="light" data-label="浅色">
+    <div class="spec">
+      <span class="spec__cap">--space-1 … --space-8（4 / 8 / 12 / 16 / 20 / 24 / 32）</span>
+      <div class="bar-demo" style="width:var(--space-1)"></div><div class="bar-demo" style="width:var(--space-2)"></div>
+      <div class="bar-demo" style="width:var(--space-3)"></div><div class="bar-demo" style="width:var(--space-4)"></div>
+      <div class="bar-demo" style="width:var(--space-5)"></div><div class="bar-demo" style="width:var(--space-6)"></div>
+      <div class="bar-demo" style="width:var(--space-8)"></div>
+    </div>
+    <div class="spec spec--auto">
+      <span class="spec__cap">--radius-sm 8 · md 12 · lg 16 · xl 28 · full</span>
+      <div class="row">
+        <div class="rad-demo" style="border-radius:var(--radius-sm)"></div><div class="rad-demo" style="border-radius:var(--radius-md)"></div>
+        <div class="rad-demo" style="border-radius:var(--radius-lg)"></div><div class="rad-demo" style="border-radius:var(--radius-xl)"></div>
+        <div class="rad-demo" style="border-radius:var(--radius-full)"></div>
+      </div>
+      <span class="spec__cap">--shadow-1（只给底部弹层、对话框）</span>
+      <div class="rad-demo" style="border-radius:var(--radius-lg);box-shadow:var(--shadow-1);border-color:var(--color-surface)"></div>
+    </div>
+  </div></div>
+</section>
+
+<section class="ds" id="topbar">
+  <h2>顶栏 .topbar · 图标按钮 .icon-btn</h2>
+  <p>主界面：标题 + 副标题 + 两个图标按钮；子页：返回 + 标题。图标按钮 48×48，图标 24，描边 1.8。</p>
+  <div class="ds__panels"><div class="ds__panel" data-theme="light" data-label="浅色">
+    <div class="spec">
+      <span class="spec__cap">.topbar（主界面）</span>
+      <header class="topbar">
+        <div class="topbar__titles"><span class="topbar__title">AppOS</span><span class="topbar__subtitle">Pixel 7 · 可用存储 36.4 GB</span></div>
+        <button class="icon-btn hit" aria-label="参与适配"><svg class="icon" viewBox="0 0 24 24"><path d="M17 20v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9.5" cy="7" r="4"/><path d="M22 20v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></button>
+        <button class="icon-btn hit" aria-label="设置"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
+      </header>
+      <span class="spec__cap">.topbar--sub（子页）</span>
+      <header class="topbar topbar--sub">
+        <button class="icon-btn hit" aria-label="返回"><svg class="icon" viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></svg></button>
+        <div class="topbar__titles"><span class="topbar__title">Android 14</span></div>
+      </header>
+    </div>
+    <div class="spec spec--auto">
+      <span class="spec__cap">.icon-btn 默认 / .is-pressed / :disabled</span>
+      <div class="row">
+        <button class="icon-btn hit" aria-label="更多"><svg class="icon icon--fill" viewBox="0 0 24 24"><circle cx="12" cy="5" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="12" cy="19" r="1.8"/></svg></button>
+        <button class="icon-btn hit is-pressed" aria-label="更多"><svg class="icon icon--fill" viewBox="0 0 24 24"><circle cx="12" cy="5" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="12" cy="19" r="1.8"/></svg></button>
+        <button class="icon-btn hit" disabled aria-label="更多"><svg class="icon icon--fill" viewBox="0 0 24 24"><circle cx="12" cy="5" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="12" cy="19" r="1.8"/></svg></button>
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<section class="ds" id="button">
+  <h2>胶囊按钮 .btn</h2>
+  <p>高 48、全圆角、md 16/500。一屏只有一个 .btn--primary。并排两个用 .btn-row（等宽）。紧凑按钮只用于列表行尾：可视 36、点击区 48。危险操作用 .btn--danger（描边）或 .btn--text-danger，不做实心红。</p>
+  <div class="ds__panels"><div class="ds__panel" data-theme="light" data-label="浅色">
+    <div class="spec spec--wide">
+      <span class="spec__cap">默认 / .is-pressed / :disabled</span>
+      <div class="row"><button class="btn btn--primary">启动</button><button class="btn btn--primary is-pressed">启动</button><button class="btn btn--primary" disabled>启动</button><span class="spec__cap">.btn--primary</span></div>
+      <div class="row"><button class="btn btn--secondary">试着启动</button><button class="btn btn--secondary is-pressed">试着启动</button><button class="btn btn--secondary" disabled>试着启动</button><span class="spec__cap">.btn--secondary</span></div>
+      <div class="row"><button class="btn btn--danger">取消</button><button class="btn btn--danger is-pressed">取消</button><button class="btn btn--danger" disabled>取消</button><span class="spec__cap">.btn--danger</span></div>
+      <div class="row"><button class="btn btn--text hit">重试</button><button class="btn btn--text hit is-pressed">重试</button><button class="btn btn--text hit" disabled>重试</button><button class="btn btn--text-danger hit">删除</button><span class="spec__cap">.btn--text / --text-danger</span></div>
+      <div class="row"><button class="btn btn--tonal">回到主界面</button><button class="btn btn--danger-tonal">关机</button><span class="spec__cap">.btn--tonal / --danger-tonal（仅客户机面板）</span></div>
+      <div class="row"><button class="btn btn--tonal btn--lg">回到主界面</button><button class="btn btn--tonal btn--lg is-pressed">回到主界面</button><button class="btn btn--tonal btn--lg" disabled>回到主界面</button><button class="btn btn--danger-tonal btn--lg">关机</button><button class="btn btn--danger-tonal btn--lg is-pressed">关机</button><span class="spec__cap">.btn--lg（56 高，只配 tonal）默认 / .is-pressed / :disabled</span></div>
+      <div class="row"><button class="btn btn--compact btn--primary hit">下载</button><button class="btn btn--compact btn--secondary hit">下载</button><button class="btn btn--compact btn--secondary hit is-pressed">下载</button><button class="btn btn--compact btn--secondary hit" disabled>下载</button><span class="spec__cap">.btn--compact（36 可视 / 48 点击）</span></div>
+    </div>
+    <div class="spec">
+      <span class="spec__cap">.btn--block · .btn-row</span>
+      <a class="btn btn--primary btn--block"><svg class="icon icon--sm icon--fill" viewBox="0 0 24 24"><path d="M7 5v14l11-7z"/></svg>启动</a>
+      <div class="btn-row"><button class="btn btn--secondary"><svg class="icon icon--sm" viewBox="0 0 24 24"><path d="M9 5v14M15 5v14"/></svg>暂停</button><button class="btn btn--danger">取消</button></div>
+      <span class="spec__cap">.btn-row + .btn--tonal.btn--lg（客户机面板）</span>
+      <div class="btn-row"><button class="btn btn--tonal btn--lg"><svg class="icon icon--sm" viewBox="0 0 24 24"><path d="M4 10.5 12 4l8 6.5V20h-5v-5H9v5H4z"/></svg>回到主界面</button><button class="btn btn--danger-tonal btn--lg"><svg class="icon icon--sm" viewBox="0 0 24 24"><path d="M12 3v9M6.3 6.3a8 8 0 1 0 11.4 0"/></svg>关机</button></div>
+    </div>
+  </div></div>
+</section>
+
+<section class="ds" id="tag">
+  <h2>状态标签 .tag（三档）· 版本方块 .tile</h2>
+  <p>标签文字本身就是状态，颜色只是辅助（色弱也能读）。方块按同一档着色；sm 40（列表）、md 48（卡片）、lg 72（开机页）。</p>
+  <div class="ds__panels"><div class="ds__panel" data-theme="light" data-label="浅色">
+    <div class="spec">
+      <div class="row"><span class="tag tag--verified">已验证</span><span class="tag tag--wip">适配中</span><span class="tag tag--untested">未验证</span></div>
+      <div class="row"><span class="tag tag--verified">已验证 · 稳定可用</span><span class="tag tag--wip">适配中 · 部分可用</span><span class="tag tag--untested">未验证 · 可能开不了机</span></div>
+    </div>
+    <div class="spec spec--auto">
+      <div class="row"><span class="tile tile--sm tile--verified">14</span><span class="tile tile--sm tile--wip">16</span><span class="tile tile--sm tile--untested">12L</span>
+        <span class="tile tile--verified">14</span><span class="tile tile--wip">16</span><span class="tile tile--untested">15</span>
+        <span class="tile tile--lg tile--verified">14</span><span class="tile tile--lg tile--wip">16</span><span class="tile tile--lg tile--untested">15</span></div>
+    </div>
+  </div></div>
+</section>
+
+<section class="ds" id="card">
+  <h2>卡片 .card</h2>
+  <p>只用 1 dp 描边，不投影；圆角 16，内边距 16，内部各块间距 16。入口卡用 .card--tinted（操作色浅底、无描边色差）。系统卡 = .card__head + 内容 + 一个按钮。</p>
+  <div class="ds__panels"><div class="ds__panel" data-theme="light" data-label="浅色">
+    <div class="spec">
+      <span class="spec__cap">系统卡 · 已关机</span>
+      <section class="card">
+        <div class="card__head"><div class="tile tile--verified">14</div>
+          <div class="card__titles"><div class="card__title-line"><span class="card__title">Android 14</span><span class="tag tag--verified">已验证</span></div><span class="card__status">已关机 · 上次使用 今天 09:12</span></div>
+          <button class="icon-btn hit"><svg class="icon icon--fill" viewBox="0 0 24 24"><circle cx="12" cy="5" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="12" cy="19" r="1.8"/></svg></button></div>
+        <div class="metrics"><div class="metric"><span class="metric__label">系统</span><span class="metric__value">2.2 GB</span></div><div class="metric"><span class="metric__label">数据</span><span class="metric__value">1.4 GB</span></div><div class="metric"><span class="metric__label">已装应用</span><span class="metric__value">6 个</span></div></div>
+        <a class="btn btn--primary btn--block"><svg class="icon icon--sm icon--fill" viewBox="0 0 24 24"><path d="M7 5v14l11-7z"/></svg>启动</a>
+      </section>
+      <span class="spec__cap">系统卡 · 运行中（状态行用操作色 + 圆点）</span>
+      <section class="card">
+        <div class="card__head"><div class="tile tile--verified">14</div>
+          <div class="card__titles"><div class="card__title-line"><span class="card__title">Android 14</span><span class="tag tag--verified">已验证</span></div><span class="card__status card__status--running"><span class="status-dot"></span>运行中 · 已运行 12 分钟</span></div></div>
+      </section>
+    </div>
+    <div class="spec">
+      <span class="spec__cap">.card · .card.is-pressed（整卡可点时）</span>
+      <section class="card"><span class="t-sm">默认：surface + 1 dp border</span></section>
+      <section class="card is-pressed"><span class="t-sm">按下：surface-muted</span></section>
+      <span class="spec__cap">.card--tinted.card--flush（入口卡）</span>
+      <a class="card card--tinted card--flush"><div class="list-row">
+        <span class="list-row__lead"><svg class="icon" viewBox="0 0 24 24"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></span>
+        <div class="list-row__body"><span class="list-row__title">帮更多版本跑起来</span><span class="list-row__summary">AppOS 是开源项目，适配靠社区一起推进</span></div>
+        <span class="list-row__trail"><svg class="icon icon--sm" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></span></div></a>
+      <a class="card card--tinted card--flush is-pressed"><div class="list-row"><div class="list-row__body"><span class="list-row__title">按下态（描边变操作色）</span></div></div></a>
+      <span class="spec__cap">.callout（入口卡的卡内版：对话框 / 卡片里的「参与适配」邀请）</span>
+      <div class="callout"><span class="callout__title">一起把 Android 15 跑起来？</span><span>AppOS 是开源项目，新版本靠社区适配。交一份运行报告，或者直接参与适配，都能让它更快变成「已验证」。</span></div>
+    </div>
+    <div class="spec">
+      <span class="spec__cap">.card--device（本机卡：标题 md，勾用 .icon--verified）</span>
+      <section class="card card--device">
+        <div class="card__head"><svg class="icon icon--verified" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>
+          <div class="card__titles"><span class="card__title">Pixel 7 · Android 17</span></div><span class="tag tag--verified">官方支持机型</span></div>
+        <div class="metrics"><div class="metric"><span class="metric__label">内存</span><span class="metric__value">7.3 GB</span></div><div class="metric"><span class="metric__label">可用存储</span><span class="metric__value">41.2 GB</span></div><div class="metric"><span class="metric__label">设备自检</span><span class="metric__value">已通过</span></div></div>
+      </section>
+    </div>
+    <div class="spec">
+      <span class="spec__cap">.card--status + .card__body + .link--more（48 点击区）</span>
+      <section class="card card--status">
+        <div class="card__head"><div class="tile tile--verified">14</div>
+          <div class="card__titles"><div class="card__title-line"><span class="card__title">适配状态</span><span class="tag tag--verified">已验证</span></div><span class="card__status">在 Pixel 5、Pixel 7 上全量回归通过</span></div></div>
+        <div class="card__body"><p>声音、旋转、多点触控、联网、文件互通都可用。</p>
+          <a class="link link--more t-sm hit">查看已知问题与适配记录<svg class="icon icon--sm" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></a></div>
+      </section>
+      <section class="card card--status">
+        <div class="card__head"><div class="tile tile--untested">15</div>
+          <div class="card__titles"><div class="card__title-line"><span class="card__title">适配状态</span><span class="tag tag--untested">未验证</span></div><span class="card__status">还没有人在 AppOS 上把它跑通过</span></div></div>
+        <div class="card__body"><p>可能开不了机、停在开机画面或中途出错；不会影响你的手机和其他系统。</p>
+          <a class="link link--more t-sm">参与适配 Android 15<svg class="icon icon--sm" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></a></div>
+      </section>
+    </div>
+  </div></div>
+</section>
+
+<section class="ds" id="progress">
+  <h2>进度条 .progress · 三段步骤条 .steps3</h2>
+  <p>进度条高 8、全圆角，轨道 accent-container；暂停时条变灰，完成变绿。步骤条：已完成 = 操作色条 + 勾；当前 = 操作色条 + 粗体；未到 = 描边色条 + 灰字。</p>
+  <div class="ds__panels"><div class="ds__panel" data-theme="light" data-label="浅色">
+    <div class="spec">
+      <span class="spec__cap">0% / 42% / .progress--paused / .progress--done</span>
+      <div class="progress"><div class="progress__bar" style="width:0%"></div></div>
+      <div class="progress"><div class="progress__bar" style="width:42%"></div></div>
+      <div class="progress progress--paused"><div class="progress__bar" style="width:42%"></div></div>
+      <div class="progress progress--done"><div class="progress__bar" style="width:100%"></div></div>
+      <span class="spec__cap">.progress-block</span>
+      <div class="progress-block">
+        <div class="progress-block__head"><span class="progress-block__pct">42%</span><span class="progress-block__phase">正在下载</span></div>
+        <div class="progress"><div class="progress__bar" style="width:42%"></div></div>
+        <span class="progress-block__detail">283 / 672 MB · 6.8 MB/s · 约 57 秒</span>
+      </div>
+      <div class="progress-block">
+        <div class="progress-block__head"><span class="progress-block__pct">42%</span><span class="progress-block__phase">已暂停</span></div>
+        <div class="progress progress--paused"><div class="progress__bar" style="width:42%"></div></div>
+        <span class="progress-block__detail">283 / 672 MB · 点「继续」从断点接着下</span>
+      </div>
+    </div>
+    <div class="spec">
+      <span class="spec__cap">下载中</span>
+      <ol class="steps3"><li class="steps3__item is-current"><span class="steps3__bar"></span><span class="steps3__label">① 下载</span></li><li class="steps3__item"><span class="steps3__bar"></span><span class="steps3__label">② 校验</span></li><li class="steps3__item"><span class="steps3__bar"></span><span class="steps3__label">③ 解包</span></li></ol>
+      <span class="spec__cap">校验中</span>
+      <ol class="steps3"><li class="steps3__item is-done"><span class="steps3__bar"></span><span class="steps3__label">① 下载<svg class="icon" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span></li><li class="steps3__item is-current"><span class="steps3__bar"></span><span class="steps3__label">② 校验</span></li><li class="steps3__item"><span class="steps3__bar"></span><span class="steps3__label">③ 解包</span></li></ol>
+      <span class="spec__cap">解包中</span>
+      <ol class="steps3"><li class="steps3__item is-done"><span class="steps3__bar"></span><span class="steps3__label">① 下载<svg class="icon" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span></li><li class="steps3__item is-done"><span class="steps3__bar"></span><span class="steps3__label">② 校验<svg class="icon" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span></li><li class="steps3__item is-current"><span class="steps3__bar"></span><span class="steps3__label">③ 解包</span></li></ol>
+      <span class="spec__cap">全部完成</span>
+      <ol class="steps3"><li class="steps3__item is-done"><span class="steps3__bar"></span><span class="steps3__label">① 下载<svg class="icon" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span></li><li class="steps3__item is-done"><span class="steps3__bar"></span><span class="steps3__label">② 校验<svg class="icon" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span></li><li class="steps3__item is-done"><span class="steps3__bar"></span><span class="steps3__label">③ 解包<svg class="icon" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span></li></ol>
+    </div>
+  </div></div>
+</section>
+
+<section class="ds" id="stages">
+  <h2>四段开机步骤 .stages</h2>
+  <p>完成 = 实心操作色圆 + 勾；当前 = 操作色圈 + 中心点 + 粗体；卡住（.is-stalled）= 琥珀圈 + 琥珀中心点 + 琥珀说明；未到 = 灰圈 + 灰字。每行高 ≥ 48。日志 .log--boot 固定 8 行高。</p>
+  <div class="ds__panels"><div class="ds__panel" data-theme="light" data-label="浅色">
+    <div class="spec">
+      <ol class="stages">
+        <li class="stage is-done"><span class="stage__dot"><svg class="icon" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span><span class="stage__body"><span class="stage__label">加载系统镜像</span><span class="stage__note">映射 system / vendor，检查镜像版本</span></span></li>
+        <li class="stage is-done"><span class="stage__dot"><svg class="icon" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span><span class="stage__body"><span class="stage__label">启动内核与 init</span><span class="stage__note">用户态内核接管系统调用</span></span></li>
+        <li class="stage is-current"><span class="stage__dot"></span><span class="stage__body"><span class="stage__label">启动系统服务</span><span class="stage__note">system_server、SurfaceFlinger 等</span></span></li>
+        <li class="stage"><span class="stage__dot"></span><span class="stage__body"><span class="stage__label">进入桌面</span><span class="stage__note">第一次开机较慢，约 1–2 分钟</span></span></li>
+      </ol>
+      <span class="spec__cap">.stage.is-stalled（当前段超过时限没有推进：琥珀圈 + 琥珀说明）</span>
+      <ol class="stages">
+        <li class="stage is-done"><span class="stage__dot"><svg class="icon" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span><span class="stage__body"><span class="stage__label">启动内核与 init</span><span class="stage__note">用户态内核接管系统调用</span></span></li>
+        <li class="stage is-stalled"><span class="stage__dot"></span><span class="stage__body"><span class="stage__label">启动系统服务</span><span class="stage__note t-num">从 1 分 05 秒起没有新进展</span></span></li>
+        <li class="stage"><span class="stage__dot"></span><span class="stage__body"><span class="stage__label">进入桌面</span><span class="stage__note">第一次开机较慢，约 1–2 分钟</span></span></li>
+      </ol>
+    </div>
+    <div class="spec">
+      <span class="spec__cap">.log（展开的日志区）</span>
+      <pre class="log">[ 0.00] loader: map 0x5a00000000 ok
+[ 0.21] ukernel: seccomp trap installed
+[ 1.84] init: starting second stage
+[ 4.10] servicemanager: ready
+[ 9.72] zygote64: preload done</pre>
+      <span class="spec__cap">.log--boot（固定 8 行高）</span>
+      <pre class="log log--boot">[ 9.84] init: init second stage started!
+[10.12] appos-kernel: seccomp trap active
+[10.91] init: starting service 'vold'...
+[11.40] init: starting service 'logd'...
+[12.05] init: starting service 'zygote'...
+[13.77] appos-kernel: binder ctx mgr ready
+[15.20] zygote64: preloading classes
+[17.63] system_server: entered system server</pre>
+    </div>
+  </div></div>
+</section>
+
+<section class="ds" id="list-row">
+  <h2>列表行 .list-row</h2>
+  <p>标题 md/500 + 摘要 xs 灰 + 行尾操作；行高 ≥ 64（带方块）或 ≥ 48（动作行）；行间 1 dp 分隔线，放在 .card--flush 里。</p>
+  <div class="ds__panels"><div class="ds__panel" data-theme="light" data-label="浅色">
+    <div class="spec">
+      <span class="spec__cap">镜像行：可下载 / 已下载 / 下载中 / 不可点 / 按下；说明行 .list-note；动作行 --action</span>
+      <div class="card card--flush">
+        <div class="list-note"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg><span>同一时间只下载一个系统；Android 14 完成后，其他版本的「下载」才可点。</span></div>
+        <div class="list-row"><span class="list-row__lead"><span class="tile tile--sm tile--verified">14</span></span><div class="list-row__body"><div class="list-row__title-line"><span class="list-row__title">Android 14</span><span class="tag tag--verified">已验证</span></div><span class="list-row__summary">API 34 · 672 MB · 推荐</span></div><div class="list-row__trail"><button class="btn btn--compact btn--primary hit">下载</button></div></div>
+        <div class="list-row"><span class="list-row__lead"><span class="tile tile--sm tile--untested">15</span></span><div class="list-row__body"><div class="list-row__title-line"><span class="list-row__title">Android 15</span><span class="tag tag--untested">未验证</span></div><span class="list-row__summary">API 35 · 734 MB</span></div><div class="list-row__trail"><span class="list-row__state">已下载</span></div></div>
+        <div class="list-row"><span class="list-row__lead"><span class="tile tile--sm tile--verified">14</span></span><div class="list-row__body"><div class="list-row__title-line"><span class="list-row__title">Android 14</span><span class="tag tag--verified">已验证</span></div><span class="list-row__summary">API 34 · 672 MB</span></div><div class="list-row__trail"><span class="list-row__state">下载中</span></div></div>
+        <div class="list-row"><span class="list-row__lead"><span class="tile tile--sm tile--untested">12L</span></span><div class="list-row__body"><div class="list-row__title-line"><span class="list-row__title">Android 12L</span><span class="tag tag--untested">未验证</span></div><span class="list-row__summary">API 32 · 614 MB</span></div><div class="list-row__trail"><button class="btn btn--compact btn--secondary" disabled>下载</button></div></div>
+        <div class="list-row is-pressed"><span class="list-row__lead"><span class="tile tile--sm tile--wip">16</span></span><div class="list-row__body"><div class="list-row__title-line"><span class="list-row__title">Android 16</span><span class="tag tag--wip">适配中</span></div><span class="list-row__summary">API 36 · 773 MB</span></div><div class="list-row__trail"><button class="btn btn--compact btn--secondary">下载</button></div></div>
+        <button class="list-row list-row--action"><div class="list-row__body"><span class="list-row__title">更早的版本（Android 5–10，API 21–29）</span></div><span class="list-row__trail"><svg class="icon icon--sm" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span></button>
+      </div>
+    </div>
+    <div class="spec">
+      <span class="spec__cap">管理行 .list-row--plain（图标 + 标题 + 摘要）/ --danger</span>
+      <div class="card card--flush">
+        <button class="list-row list-row--plain"><span class="list-row__lead"><svg class="icon" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></span><div class="list-row__body"><span class="list-row__title">重置系统数据</span><span class="list-row__summary">删掉装的应用和文件，回到刚装好的样子</span></div></button>
+        <button class="list-row list-row--plain"><span class="list-row__lead"><svg class="icon" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></span><div class="list-row__body"><span class="list-row__title">导出诊断信息</span><span class="list-row__summary">只在本机生成，由你决定发给谁</span></div></button>
+        <label class="list-row list-row--plain"><span class="list-row__lead"><svg class="icon" viewBox="0 0 24 24"><path d="M21 8v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8"/><path d="M1.5 4h21v4h-21z"/><path d="M10 12h4"/></svg></span><div class="list-row__body"><span class="list-row__title">保留下载文件</span><span class="list-row__summary">多占 672 MB，重装时不用再下载</span></div><span class="list-row__trail"><span class="switch" role="switch" aria-checked="false"><span class="switch__thumb"></span></span></span></label>
+        <button class="list-row list-row--plain list-row--danger"><span class="list-row__lead"><svg class="icon" viewBox="0 0 24 24"><path d="M3 6h18M8 6V4h8v2M6 6l1 15h10l1-15"/></svg></span><div class="list-row__body"><span class="list-row__title">删除这个系统</span><span class="list-row__summary">删除镜像与数据，共释放 3.6 GB，不能恢复</span></div></button>
+      </div>
+      <span class="spec__cap">带行动提示的行 .list-row__cta（参与方式）</span>
+      <div class="card card--flush">
+        <a class="list-row"><span class="list-row__lead"><svg class="icon" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></span>
+          <div class="list-row__body"><span class="list-row__title">加入讨论</span><span class="list-row__summary">在 GitHub Discussions 交流各机型、各版本的试用结果，帮新人排查问题。</span><span class="list-row__cta">打开讨论区</span></div>
+          <span class="list-row__trail"><svg class="icon icon--sm" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></span></a>
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<section class="ds" id="info-table">
+  <h2>信息行表 .info-table · 指标三格 .metrics</h2>
+  <p>dt 列宽 96（英文也放得下），dt 灰、dd 正文色；--inset 用在弹层与折叠详情里，--lined 用在卡片里。指标三格等分，名 xs 灰、值 sm/500。</p>
+  <div class="ds__panels"><div class="ds__panel" data-theme="light" data-label="浅色">
+    <div class="spec">
+      <span class="spec__cap">.info-table--inset</span>
+      <dl class="info-table info-table--inset"><dt>来源</dt><dd>dl.google.com/…/arm64-v8a-34_r04.zip</dd><dt>下载大小</dt><dd>672 MB（705,115,396 字节）</dd><dt>当前网络</dt><dd>Wi-Fi（非计费）</dd></dl>
+      <span class="spec__cap">.metrics（本机卡 / 系统卡）</span>
+      <div class="metrics"><div class="metric"><span class="metric__label">内存</span><span class="metric__value">7.3 GB</span></div><div class="metric"><span class="metric__label">可用存储</span><span class="metric__value">41.2 GB</span></div><div class="metric"><span class="metric__label">设备自检</span><span class="metric__value">已通过</span></div></div>
+    </div>
+    <div class="spec">
+      <span class="spec__cap">.card--table + .info-table--lined</span>
+      <section class="card card--table"><dl class="info-table info-table--lined">
+        <dt>版本</dt><dd>API 34 · r04 · arm64-v8a</dd><dt>Build</dt><dd>UE1A.230829.036.A1</dd>
+        <dt>sha256</dt><dd class="t-mono">1447958a4c6747c44390ac5f5f4c894be6d1dfce93868a0385a95c5f0ae4c339</dd>
+        <dt>占用</dt><dd>系统 2.2 GB · 数据 1.4 GB</dd></dl></section>
+    </div>
+  </div></div>
+</section>
+
+<section class="ds" id="sheet">
+  <h2>底部弹层 .sheet · 对话框 .dialog · 遮罩 .scrim</h2>
+  <p>弹层：顶部圆角 28、把手 32×4、内边距 20、一级阴影，底部让出手势条 24。对话框：圆角 28、内边距 24、左右距屏 24（上下让出系统栏再留 16）、按钮右对齐（主按钮在最右）；两个同级操作文案长时用 --stack 上下叠放；四个操作 = 主（通栏）→ 次（通栏）→ 两个文字按钮左右两端（--split）。</p>
+  <div class="ds__panels"><div class="ds__panel" data-theme="light" data-label="浅色">
+    <div class="stage-box">
+      <div class="scrim"></div>
+      <section class="sheet">
+        <div class="sheet__handle"></div>
+        <div class="sheet__section"><h3 class="sheet__title">将打开 GitHub 并带上这些信息</h3><p class="sheet__lead">确认后才跳转；诊断 zip 不会自动上传。</p></div>
+        <dl class="info-table info-table--inset"><dt>镜像</dt><dd>aosp35-arm64-r02 · API 35</dd><dt>手机型号</dt><dd>Pixel 7 · Android 17</dd></dl>
+        <p class="footnote footnote--icon"><svg class="icon icon--sm" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg><span>诊断 zip 不会自动上传，请在 issue 里手动附上。</span></p>
+        <div class="btn-row"><button class="btn btn--secondary">取消</button><button class="btn btn--primary">打开 GitHub</button></div>
+      </section>
+    </div>
+    <div class="spec">
+      <span class="spec__cap">.sheet__subhead（小标题 + 元信息）· .sheet__alt（替代路径行）· .footnote--icon</span>
+      <div class="sheet__section"><div class="sheet__subhead"><h3 class="t-sm t-bold">Android SDK License 全文</h3><span class="t-xs t-muted">版本日期 2019-01-16</span></div></div>
+      <div class="btn-row"><button class="btn btn--secondary">不同意</button><button class="btn btn--secondary">同意</button></div>
+      <div class="sheet__alt" style="margin-top:0"><span class="footnote">同意后开始下载；也可以改为</span><button class="btn btn--text btn--compact hit">导入已有的 zip</button></div>
+      <p class="footnote footnote--icon"><svg class="icon icon--sm" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg><span>诊断 zip 不会自动上传，请在 issue 里手动附上。</span></p>
+      <span class="spec__cap">.dialog__actions--stack（两个同级操作，文案长：上下叠放、通栏等宽）</span>
+      <div class="stage-box" style="height:300px"><div class="scrim"></div><div class="dialog-wrap"><section class="dialog">
+        <h3 class="dialog__title">已经 5 分钟没有进展</h3>
+        <div class="dialog__actions dialog__actions--stack"><button class="btn btn--secondary btn--block">继续等待</button><button class="btn btn--secondary btn--block">关机并查看原因</button></div>
+      </section></div></div>
+    </div>
+    <div class="spec">
+      <span class="spec__cap">四个操作：.dialog__head · .dialog__text · .callout · .details · --stack 里套 --split</span>
+      <div class="stage-box stage-box--tall"><div class="scrim"></div><div class="dialog-wrap"><section class="dialog dialog--scroll">
+        <div class="dialog__head"><div class="dialog__icon dialog__icon--wip"><svg class="icon" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/></svg></div><span class="tag tag--untested">Android 15 · 未验证</span></div>
+        <div class="dialog__text"><h3 class="dialog__title">这个版本还在适配中</h3><p class="dialog__body">Android 15 停在「启动系统服务」这一步，300 秒没有进展。这不是你操作的问题。</p></div>
+        <details class="details"><summary class="details__summary"><span>错误详情</span><svg class="icon icon--sm" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></summary></details>
+        <div class="callout"><span class="callout__title">一起把 Android 15 跑起来？</span><span>交一份运行报告，或者直接参与适配。</span></div>
+        <div class="dialog__actions dialog__actions--stack">
+          <button class="btn btn--primary btn--block">参与适配</button>
+          <button class="btn btn--secondary btn--block"><svg class="icon icon--sm" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>导出诊断信息</button>
+          <div class="dialog__actions dialog__actions--split"><button class="btn btn--text hit">重试</button><button class="btn btn--text hit">返回主界面</button></div>
+        </div>
+      </section></div></div>
+    </div>
+    <div class="stage-box">
+      <div class="scrim"></div>
+      <div class="dialog-wrap"><section class="dialog">
+        <div class="dialog__icon dialog__icon--wip"><svg class="icon" viewBox="0 0 24 24"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg></div>
+        <h3 class="dialog__title">Android 15 还没有在 AppOS 上验证过</h3>
+        <label class="check-row"><span class="check-row__box"><svg class="icon" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span><span>不再对 Android 15 提醒</span></label>
+        <div class="dialog__actions"><button class="btn btn--text">取消</button><button class="btn btn--primary">仍然启动</button></div>
+      </section></div>
+    </div>
+  </div></div>
+</section>
+
+<section class="ds" id="check-row">
+  <h2>复选行 .check-row · 可折叠详情 .details · 空状态 .empty</h2>
+  <p>复选行整行可点、高 48，实现用平台 CheckBox 按 accent 着色。详情折叠：摘要行高 48，展开后内嵌 xs 信息表。空状态：1 dp 虚线框、图标 40、标题 md/500、说明 sm 灰。</p>
+  <div class="ds__panels"><div class="ds__panel" data-theme="light" data-label="浅色">
+    <div class="spec">
+      <span class="spec__cap">未选 / .is-checked / .is-pressed / .is-disabled</span>
+      <label class="check-row hit"><span class="check-row__box"><svg class="icon" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span><span>不再对 Android 15 提醒</span></label>
+      <label class="check-row hit is-checked"><span class="check-row__box"><svg class="icon" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span><span>不再对 Android 15 提醒</span></label>
+      <label class="check-row hit is-pressed"><span class="check-row__box"><svg class="icon" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span><span>不再对 Android 15 提醒</span></label>
+      <label class="check-row hit is-disabled"><span class="check-row__box"><svg class="icon" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span><span>不再对 Android 15 提醒</span></label>
+      <span class="spec__cap">.details 收起 / 展开</span>
+      <details class="details"><summary class="details__summary"><span>错误详情</span><svg class="icon icon--sm" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></summary></details>
+      <details class="details" open><summary class="details__summary"><span>错误详情</span><svg class="icon icon--sm" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="details__body"><dl class="info-table"><dt>卡住阶段</dt><dd>启动系统服务（system_server）</dd><dt>等待</dt><dd>180 秒</dd><dt>镜像</dt><dd>aosp35-arm64-r02</dd></dl></div></details>
+    </div>
+    <div class="spec">
+      <span class="spec__cap">.empty</span>
+      <div class="empty"><svg class="icon icon--lg" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg><span class="empty__title">还没有系统</span><span class="empty__body">从下面选一个 Android 版本下载，装好后就能在这里启动。第一次建议选「已验证」的 Android 14。</span></div>
+      <span class="spec__cap">.group__head + .legend + .footnote</span>
+      <div class="group"><div class="group__head"><h3 class="group__title">可下载的官方镜像</h3><span class="group__meta">来自 dl.google.com</span></div>
+        <p class="footnote">镜像由 Google 以 Android SDK License 发布，AppOS 不分发它，只从官方地址下载并校验。</p></div>
+      <span class="spec__cap">.sysbar--status / --nav（24 dp 空占位，不画内容）</span>
+      <div class="stage-box" style="height:96px"><div class="sysbar sysbar--status" style="border-bottom:var(--stroke-hairline) dashed var(--color-border-strong)"></div><div class="sysbar sysbar--nav" style="border-top:var(--stroke-hairline) dashed var(--color-border-strong)"></div></div>
+    </div>
+  </div></div>
+</section>
+
+<section class="ds" id="switch">
+  <h2>开关 .switch</h2>
+  <p>只用在列表行尾（system-detail「保留下载文件」），整行可点；实现是平台 Switch 按 token 着色。轨道 52×32、描边 2；关 = 浅底灰圈灰圆 16，开 = 操作色底、24 圆。状态靠圆的位置和大小区分，不只靠颜色。</p>
+  <div class="ds__panels"><div class="ds__panel" data-theme="light" data-label="浅色">
+    <div class="spec spec--auto">
+      <span class="spec__cap">关 / .is-on / .is-pressed / .is-disabled</span>
+      <div class="row">
+        <span class="switch" role="switch" aria-checked="false"><span class="switch__thumb"></span></span>
+        <span class="switch is-on" role="switch" aria-checked="true"><span class="switch__thumb"></span></span>
+        <span class="switch is-pressed" role="switch" aria-checked="false"><span class="switch__thumb"></span></span>
+        <span class="switch is-on is-pressed" role="switch" aria-checked="true"><span class="switch__thumb"></span></span>
+        <span class="switch is-disabled" role="switch" aria-checked="false"><span class="switch__thumb"></span></span>
+        <span class="switch is-on is-disabled" role="switch" aria-checked="true"><span class="switch__thumb"></span></span>
+      </div>
+    </div>
+    <div class="spec">
+      <span class="spec__cap">行尾开关（.list-row__trail > .switch，右缘距卡边 16）</span>
+      <div class="card card--flush">
+        <label class="list-row list-row--plain hit"><span class="list-row__lead"><svg class="icon" viewBox="0 0 24 24"><path d="M21 8v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8"/><path d="M1.5 4h21v4h-21z"/><path d="M10 12h4"/></svg></span><div class="list-row__body"><span class="list-row__title">保留下载文件</span><span class="list-row__summary">多占 672 MB，重装时不用再下载</span></div><span class="list-row__trail"><span class="switch" role="switch" aria-checked="false"><span class="switch__thumb"></span></span></span></label>
+        <label class="list-row list-row--plain"><span class="list-row__lead"><svg class="icon" viewBox="0 0 24 24"><path d="M21 8v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8"/><path d="M1.5 4h21v4h-21z"/><path d="M10 12h4"/></svg></span><div class="list-row__body"><span class="list-row__title">保留下载文件</span><span class="list-row__summary">多占 672 MB，重装时不用再下载</span></div><span class="list-row__trail"><span class="switch is-on" role="switch" aria-checked="true"><span class="switch__thumb"></span></span></span></label>
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<section class="ds" id="guest">
+  <h2>客户机面板 .panel-btn · .dialog--panel · .tools · 客户机占位 .guest</h2>
+  <p>面板按钮 48 圆、白底描边，浮在客户机画面右上（距状态栏 12、右 12）；展开的面板是对话框外观（内边距 20）贴在按钮下方 8。两个 56 高 tonal 大按钮 + 一句说明 + 四格工具行（图标圆 40 + xs 名字）。.guest 只是稿里的示意背景（--color-guest-*），实现里是客户机自己的画面。</p>
+  <div class="ds__panels"><div class="ds__panel" data-theme="light" data-label="浅色">
+    <div class="stage-box stage-box--guest">
+      <div class="guest" aria-hidden="true">
+        <div class="guest__grid"><span class="guest__app"><span class="guest__icon"></span><span class="guest__label"></span></span><span class="guest__app"><span class="guest__icon"></span><span class="guest__label"></span></span><span class="guest__app"><span class="guest__icon"></span><span class="guest__label"></span></span><span class="guest__app"><span class="guest__icon"></span><span class="guest__label"></span></span></div>
+        <div class="guest__dock"><span class="guest__icon"></span><span class="guest__icon"></span><span class="guest__icon"></span><span class="guest__icon"></span></div>
+        <div class="guest__search"></div>
+      </div>
+      <button class="icon-btn panel-btn hit" aria-label="AppOS 面板"><svg class="icon" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <div class="scrim"></div>
+      <div class="panel-wrap"><section class="dialog dialog--panel">
+        <div class="card__head"><div class="tile tile--verified">14</div><div class="card__titles"><span class="card__title">Android 14 · 运行中</span><span class="card__status">已运行 12 分钟 · 内存 1.4 GB</span></div></div>
+        <div class="btn-row"><button class="btn btn--tonal btn--lg"><svg class="icon icon--sm" viewBox="0 0 24 24"><path d="M4 10.5 12 4l8 6.5V20h-5v-5H9v5H4z"/></svg>回到主界面</button><button class="btn btn--danger-tonal btn--lg"><svg class="icon icon--sm" viewBox="0 0 24 24"><path d="M12 3v9M6.3 6.3a8 8 0 1 0 11.4 0"/></svg>关机</button></div>
+        <p class="footnote">回到主界面后，Android 14 继续在后台运行。</p>
+        <div class="tools">
+          <button class="tool"><span class="tool__icon"><svg class="icon icon--sm" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></span><span>装应用</span></button>
+          <button class="tool is-pressed"><span class="tool__icon"><svg class="icon icon--sm" viewBox="0 0 24 24"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M12 11v6M9 14h6"/></svg></span><span>按下</span></button>
+          <button class="tool" disabled><span class="tool__icon"><svg class="icon icon--sm" viewBox="0 0 24 24"><path d="M9 4h6v3H9z"/><path d="M15 5h3a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h3"/></svg></span><span>不可用</span></button>
+          <button class="tool"><span class="tool__icon"><svg class="icon icon--sm" viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg></span><span>设置</span></button>
+        </div>
+      </section></div>
+    </div>
+    <div class="spec spec--auto">
+      <span class="spec__cap">.panel-btn 默认 / .is-pressed</span>
+      <div class="row" style="padding:var(--space-3);background:var(--color-guest-bg);border-radius:var(--radius-lg)">
+        <button class="icon-btn panel-btn hit" style="position:static" aria-label="AppOS 面板"><svg class="icon" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+        <button class="icon-btn panel-btn hit is-pressed" style="position:static" aria-label="AppOS 面板"><svg class="icon" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<script>
+  // 色板
+  var names = ['bg','surface','surface-muted','border','border-strong','text','text-muted','text-on-accent','accent','accent-strong','accent-container',
+    'verified','verified-container','wip','wip-container','untested','untested-container','danger','danger-container','scrim','code-bg','code-text','guest-bg','guest-tile','guest-tile-label'];
+  var sw = document.getElementById('swatches');
+  names.forEach(function (n) {
+    var d = document.createElement('div'); d.className = 'sw';
+    d.innerHTML = '<div class="sw__chip" style="background:var(--color-' + n + ')"></div><span class="sw__name">--color-' + n + '</span><span class="sw__val" data-var="--color-' + n + '"></span>';
+    sw.appendChild(d);
+  });
+  // 每节复制出深色栏
+  document.querySelectorAll('.ds__panels').forEach(function (p) {
+    var light = p.querySelector('[data-theme="light"]');
+    var dark = light.cloneNode(true);
+    dark.setAttribute('data-theme', 'dark'); dark.setAttribute('data-label', '深色'); dark.removeAttribute('id');
+    p.appendChild(dark);
+  });
+  document.querySelectorAll('[data-var]').forEach(function (el) {
+    el.textContent = getComputedStyle(el).getPropertyValue(el.getAttribute('data-var')).trim().toUpperCase();
+  });
+</script>
+</body>
+</html>

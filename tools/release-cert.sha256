@@ -1,0 +1,3 @@
+# Official AppOS release signing certificate (CN=AppOS, O=jacksonlin-labs), from 0.3.0 on.
+# Every published APK is signed with this certificate; an APK with any other signer is not ours.
+059fb078baa9b126b49f4b5460c34cef233cf1cc6fbb7bf2fd4a3b13fd339d5b

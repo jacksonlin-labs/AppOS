@@ -1,0 +1,21 @@
+# 大体积、可再生的本地材料，不入库
+research/src/
+research/image
+*.log
+.DS_Store
+# 抓取的原始大文件不入库，摘要笔记入库
+research/capture/**/*.strace
+research/capture/**/ftrace-*.txt
+research/capture/**/logcat-*.txt
+research/capture/**/emulator-*.txt
+research/notes/*-web/*.img
+.delegate/
+# Codex 抓取的第三方网页镜像不入库（保留分析与 ledger）
+research/notes/*-web/*.pdf
+research/notes/*-web/*.html
+research/notes/*-web/tethering-apex_payload.img
+/loader/out/
+/ukernel/out/
+/ukernel/target/
+/spike/m7-net/keys/
+/agent/keys/

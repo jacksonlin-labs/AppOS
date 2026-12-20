@@ -1,0 +1,38 @@
+{
+  "release": {
+    "21": "5.0",
+    "22": "5.1",
+    "23": "6.0",
+    "24": "7.0",
+    "25": "7.1",
+    "26": "8.0",
+    "27": "8.1",
+    "28": "9",
+    "29": "10",
+    "30": "11",
+    "31": "12",
+    "32": "12L",
+    "33": "13",
+    "34": "14",
+    "35": "15",
+    "36": "16",
+    "37": "17"
+  },
+  "entries": {
+    "aosp34-arm64-r04": {
+      "status": "verified",
+      "sha256": "1447958a4c6747c44390ac5f5f4c894be6d1dfce93868a0385a95c5f0ae4c339",
+      "buildId": "UE1A.230829.036.A1",
+      "indexes": {
+        "index.jsonl": "b8ebd562b6ccbcaf77b800a359b9d1f743e9b523103188fc034b2c002e3ec5fa",
+        "apex.jsonl": "9f79f1c28cd87d017959ad413bb3ab1d256716c8b5e4c23b16e3f5bfaddb6f0c",
+        "ramdisk.jsonl": "18119a9f708783633d6e09caf6e2d0c77630a330b80463d376a9f9ed38c8d24f",
+        "kernel.jsonl": "cf73710ad864a961ffbe3f59a1f958786d82b9f6bf98a6b2aea0f2399e163f27"
+      },
+      "verifiedOn": [
+        "Pixel 5 · Android 14",
+        "Pixel 7 · Android 17"
+      ]
+    }
+  }
+}

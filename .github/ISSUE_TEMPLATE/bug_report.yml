@@ -1,0 +1,35 @@
+name: Bug report
+description: Something does not work in AppOS (for an unverified Android version, use "Run report" from the app or the adaptation template).
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: AppOS version
+      description: Settings → App → About
+      placeholder: 0.3.0
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Phone model and Android version
+      placeholder: Pixel 7 · Android 17
+    validations:
+      required: true
+  - type: input
+    id: image
+    attributes:
+      label: Guest image
+      placeholder: Android 14 (aosp34-arm64-r04)
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce, expected and actual result
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or diagnostics
+      description: Review an exported diagnostics ZIP before attaching it. Remove anything you do not want to share.

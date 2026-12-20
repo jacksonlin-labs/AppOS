@@ -1,0 +1,212 @@
+# scenario b7
+@main
+@S
+open private -> ok
+mmap size=1040384 prot=1 -> ok
+ioctl BINDER_SET_MAX_THREADS -> 0
+ioctl BINDER_SET_CONTEXT_MGR_EXT -> 0
+bwr w=[BC_ENTER_LOOPER] r=0 -> 0 wc=4 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=72
+  BR_NOOP
+  BR_TRANSACTION target.ptr=0 cookie=0 code=1 flags=10 pid=C euid=0 data_size=32 offsets_size=8 buf=b#1 off=+inline
+    data=1122334455667788________________________________________________
+    obj[0] type=FD flags=7f fd=present cookie=1234
+single getfd=cloexec fstat=0 kind=fifo
+single read -> ok text=hello
+bwr w=[BC_REPLY(h=0 code=0 flags=10 data=8 offsets=0) BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=80 rc=0
+single after free getfd=cloexec fstat=0 kind=fifo
+bwr w=[] r=256 -> 0 wc=0 rc=8
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+bwr w=[] r=256 -> 0 wc=0 rc=72
+  BR_NOOP
+  BR_TRANSACTION target.ptr=0 cookie=0 code=2 flags=10 pid=C euid=0 data_size=56 offsets_size=16 buf=b#1 off=+inline
+    data=1122334455667788________________________________________________________________________________________________
+    obj[0] type=HANDLE flags=100 handle=h#1 cookie=0
+    obj[1] type=FD flags=0 fd=present cookie=35
+mixed getfd=cloexec fstat=0 kind=fifo
+bwr w=[BC_INCREFS(h#1) BC_ACQUIRE(h#1)] r=0 -> 0 wc=16 rc=0
+bwr w=[BC_REPLY(h=0 code=0 flags=10 data=8 offsets=0) BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=80 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=8
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+bwr w=[] r=256 -> -EAGAIN wc=0 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=72
+  BR_NOOP
+  BR_TRANSACTION target.ptr=0 cookie=0 code=4 flags=10 pid=C euid=0 data_size=8 offsets_size=0 buf=b#1 off=+inline
+    data=1122334455667788
+bwr w=[BC_REPLY(h=0 code=0 flags=10 data=32 offsets=8)] r=0 -> 0 wc=68 rc=0
+bwr w=[BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=12 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=48
+  BR_NOOP
+  BR_INCREFS ptr=3000 cookie=4000
+  BR_ACQUIRE ptr=3000 cookie=4000
+  BR_TRANSACTION_COMPLETE
+bwr w=[BC_INCREFS_DONE(ptr=3000 cookie=4000) BC_ACQUIRE_DONE(ptr=3000 cookie=4000)] r=0 -> 0 wc=40 rc=0
+bwr w=[] r=256 -> -EAGAIN wc=0 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=72
+  BR_NOOP
+  BR_TRANSACTION target.ptr=0 cookie=0 code=7 flags=0 pid=C euid=0 data_size=8 offsets_size=0 buf=b#1 off=+inline
+    data=1122334455667788
+bwr w=[BC_REPLY(h=0 code=0 flags=10 data=32 offsets=8)] r=0 -> 0 wc=68 rc=0
+bwr w=[BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=0 rc=0
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#1 command=BR_OK param=0
+bwr w=[] r=256 -> 0 wc=0 rc=8
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=0 command=BR_OK param=0
+refused reply read -> ok text=
+refused reply eof
+bwr w=[] r=256 -> 0 wc=0 rc=72
+  BR_NOOP
+  BR_TRANSACTION target.ptr=0 cookie=0 code=8 flags=10 pid=C euid=0 data_size=8 offsets_size=0 buf=b#2 off=+inline
+    data=1122334455667788
+bwr w=[BC_REPLY(h=0 code=0 flags=10 data=32 offsets=8)] r=0 -> 0 wc=68 rc=0
+bwr w=[BC_FREE_BUFFER(b#2)] r=0 -> 0 wc=12 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=8
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+bwr w=[] r=256 -> 0 wc=0 rc=72
+  BR_NOOP
+  BR_TRANSACTION target.ptr=0 cookie=0 code=9 flags=10 pid=C euid=0 data_size=32 offsets_size=8 buf=b#2 off=+inline
+    data=1122334455667788________________________________________________
+    obj[0] type=FD flags=0 fd=present cookie=3a
+device getfd=cloexec fstat=0 kind=chr
+ioctl BINDER_VERSION -> 0 version=8
+bwr w=[BC_REPLY(h=0 code=0 flags=10 data=8 offsets=0) BC_FREE_BUFFER(b#2)] r=0 -> 0 wc=80 rc=0
+prlimit -> 0
+bwr w=[] r=256 -> 0 wc=0 rc=8
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+receive with no room -> 0 txcmd=no
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#2 command=BR_OK param=0
+bwr w=[] r=256 -> -EAGAIN wc=0 rc=0
+again -> -EAGAIN txcmd=no
+prlimit -> 0
+bwr w=[] r=256 -> -EAGAIN wc=0 rc=0
+receive with no room -> -EAGAIN txcmd=no
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=0 command=BR_OK param=0
+bwr w=[] r=256 -> -EAGAIN wc=0 rc=0
+again -> -EAGAIN txcmd=no
+bwr w=[] r=256 -> 0 wc=0 rc=44
+  BR_NOOP
+  BR_RELEASE ptr=3000 cookie=4000
+  BR_DECREFS ptr=3000 cookie=4000
+bwr w=[] r=256 -> -EAGAIN wc=0 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=72
+  BR_NOOP
+  BR_TRANSACTION target.ptr=0 cookie=0 code=12 flags=10 pid=C euid=0 data_size=8 offsets_size=0 buf=b#2 off=+inline
+    data=1122334455667788
+bwr w=[BC_REPLY(h=0 code=0 flags=10 data=32 offsets=8)] r=0 -> 0 wc=68 rc=0
+bwr w=[BC_FREE_BUFFER(b#2)] r=0 -> 0 wc=12 rc=0
+no room in the caller read -> ok text=
+no room in the caller eof
+bwr w=[] r=256 -> 0 wc=0 rc=8
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+bwr w=[] r=256 -> -EAGAIN wc=0 rc=0
+@C
+open private -> ok
+mmap size=1040384 prot=1 -> ok
+ioctl BINDER_SET_MAX_THREADS -> 0
+bwr w=[BC_ENTER_LOOPER] r=0 -> 0 wc=4 rc=0
+bwr w=[BC_TRANSACTION(h=0 code=1 flags=10 data=32 offsets=8)] r=0 -> 0 wc=68 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=76
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+  BR_REPLY target.ptr=0 cookie=0 code=0 flags=10 pid=0 euid=0 data_size=8 offsets_size=0 buf=b#1 off=+inline
+    data=0100000000000000
+bwr w=[BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=12 rc=0
+sender's copy read -> ok text=!
+bwr w=[BC_TRANSACTION(h=0 code=2 flags=10 data=56 offsets=16)] r=0 -> 0 wc=68 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=116
+  BR_NOOP
+  BR_INCREFS ptr=5000 cookie=6000
+  BR_ACQUIRE ptr=5000 cookie=6000
+  BR_TRANSACTION_COMPLETE
+  BR_REPLY target.ptr=0 cookie=0 code=0 flags=10 pid=0 euid=0 data_size=8 offsets_size=0 buf=b#1 off=+inline
+    data=0200000000000000
+bwr w=[BC_INCREFS_DONE(ptr=5000 cookie=6000) BC_ACQUIRE_DONE(ptr=5000 cookie=6000)] r=0 -> 0 wc=40 rc=0
+bwr w=[BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=12 rc=0
+bwr w=[BC_TRANSACTION(h=0 code=3 flags=10 data=80 offsets=24)] r=0 -> 0 wc=68 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=8
+  BR_NOOP
+  BR_FAILED_REPLY
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#1 command=BR_FAILED_REPLY param=-EBADF
+after rollback read -> ok text=
+after rollback eof
+ioctl BINDER_GET_NODE_DEBUG_INFO -> 0 ptr=5000 cookie=6000 strong=1 weak=1
+ioctl BINDER_GET_NODE_DEBUG_INFO -> 0 ptr=0 cookie=0 strong=0 weak=0
+bwr w=[BC_TRANSACTION(h=0 code=4 flags=10 data=8 offsets=0)] r=0 -> 0 wc=68 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=76
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+  BR_REPLY target.ptr=0 cookie=0 code=0 flags=10 pid=0 euid=0 data_size=32 offsets_size=8 buf=b#1 off=+inline
+    data=1122334455667788________________________________________________
+    obj[0] type=HANDLE flags=0 handle=h#1 cookie=0
+bwr w=[BC_INCREFS(h#1) BC_ACQUIRE(h#1)] r=0 -> 0 wc=16 rc=0
+bwr w=[BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=12 rc=0
+bwr w=[BC_TRANSACTION(h=h#1 code=5 flags=10 data=56 offsets=16)] r=0 -> 0 wc=68 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=8
+  BR_NOOP
+  BR_FAILED_REPLY
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#2 command=BR_FAILED_REPLY param=-EPERM
+bwr w=[BC_TRANSACTION(h=0 code=6 flags=10 data=32 offsets=8)] r=0 -> 0 wc=68 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=8
+  BR_NOOP
+  BR_FAILED_REPLY
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#3 command=BR_FAILED_REPLY param=-EBADF
+bwr w=[BC_TRANSACTION(h=0 code=7 flags=0 data=8 offsets=0)] r=0 -> 0 wc=68 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=12
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+  BR_FAILED_REPLY
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#4 command=BR_FAILED_REPLY param=-EPERM
+bwr w=[] r=256 -> -EAGAIN wc=0 rc=0
+bwr w=[BC_TRANSACTION(h=0 code=8 flags=10 data=8 offsets=0)] r=0 -> 0 wc=68 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=76
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+  BR_REPLY target.ptr=0 cookie=0 code=0 flags=10 pid=0 euid=0 data_size=32 offsets_size=8 buf=b#1 off=+inline
+    data=1122334455667788________________________________________________
+    obj[0] type=FD flags=0 fd=present cookie=24
+from a reply getfd=cloexec fstat=0 kind=fifo
+from a reply read -> ok text=back
+bwr w=[BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=12 rc=0
+open private -> ok
+bwr w=[BC_TRANSACTION(h=0 code=9 flags=10 data=32 offsets=8)] r=0 -> 0 wc=68 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=76
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+  BR_REPLY target.ptr=0 cookie=0 code=0 flags=10 pid=0 euid=0 data_size=8 offsets_size=0 buf=b#1 off=+inline
+    data=0300000000000000
+bwr w=[BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=12 rc=0
+bwr w=[BC_TRANSACTION(h=0 code=10 flags=10 data=32 offsets=8)] r=0 -> 0 wc=68 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=12
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+  BR_FAILED_REPLY
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#5 command=BR_OK param=0
+no room read -> ok text=
+no room eof
+bwr w=[] r=256 -> -EAGAIN wc=0 rc=0
+bwr w=[BC_TRANSACTION(h=0 code=11 flags=11 data=32 offsets=8)] r=0 -> 0 wc=68 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=8
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#6 command=BR_OK param=0
+no room read -> ok text=
+no room eof
+bwr w=[] r=256 -> -EAGAIN wc=0 rc=0
+bwr w=[BC_RELEASE(h#1) BC_DECREFS(h#1)] r=0 -> 0 wc=16 rc=0
+bwr w=[BC_TRANSACTION(h=0 code=12 flags=10 data=8 offsets=0)] r=0 -> 0 wc=68 rc=0
+prlimit -> 0
+bwr w=[] r=256 -> 0 wc=0 rc=12
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+  BR_FAILED_REPLY
+receive with no room -> 0 txcmd=no
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#7 command=BR_OK param=0
+bwr w=[] r=256 -> -EAGAIN wc=0 rc=0
+again -> -EAGAIN txcmd=no
+# end

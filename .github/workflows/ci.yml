@@ -1,0 +1,55 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build-test:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4 # v4
+        with:
+          persist-credentials: false
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4 # v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Install Android SDK packages
+        shell: bash
+        run: |
+          set -euo pipefail
+          ndk=$(sed -n 's/^ndk=//p' tools/toolchain.lock)
+          build_tools=$(sed -n 's/^build-tools=//p' tools/toolchain.lock)
+          test -n "$ndk" && test -n "$build_tools"
+          # Keep discovery independent of newer packages in the runner SDK.
+          sdk="$RUNNER_TEMP/appos-android-sdk"
+          sdkmanager --sdk_root="$sdk" \
+            "ndk;$ndk" "build-tools;$build_tools" \
+            'platforms;android-36.1' 'cmake;3.22.1' < <(yes)
+          printf 'ANDROID_HOME=%s\nANDROID_SDK_ROOT=%s\n' "$sdk" "$sdk" >> "$GITHUB_ENV"
+      - name: Install pinned Rust toolchain and targets
+        working-directory: ukernel
+        shell: bash
+        # With no toolchain argument, rustup reads rust-toolchain.toml, including targets.
+        run: |
+          rustup toolchain install --no-self-update
+          rustup show
+          # licenses.sh checks the entire workspace using offline Cargo metadata.
+          cargo fetch --locked
+      - name: Build, test, and check unsigned release
+        shell: bash
+        run: bash tools/ci-local.sh
+      - name: Upload unsigned release and SHA-256
+        uses: actions/upload-artifact@v4 # v4
+        with:
+          name: appos-unsigned-release
+          if-no-files-found: error
+          path: |
+            loader/out/app/appos-release.apk
+            loader/out/app/appos-release.apk.sha256

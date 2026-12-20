@@ -1,0 +1,13 @@
+{
+  "elements": {
+    "btn--primary": "btn--primary", "btn--secondary": "btn--secondary", "btn--danger": "btn--danger",
+    "btn--text": "btn--text", "btn--text-danger": "btn--text-danger", "btn--compact": "btn--compact", "btn--tonal": "btn--tonal", "btn--danger-tonal": "btn--danger-tonal",
+    "icon-btn": "icon-btn", "topbar": "topbar", "tag": "tag", "tile": "tile", "card": "card",
+    "list-row": "list-row", "progress": "progress", "steps3": "steps3", "stage": "stage", "metrics": "metrics",
+    "callout": "callout", "check-row": "check-row", "details": "details", "info-table": "info-table", "empty": "empty", "switch": "switch",
+    "sheet": "sheet", "dialog": "dialog", "panel-btn": "panel-btn", "tool": "tool"
+  },
+  "size": "411x914",
+  "scale": 1,
+  "tol": 1.0
+}

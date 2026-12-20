@@ -1,0 +1,132 @@
+# scenario lease
+@main
+@S
+open private -> ok
+mmap size=1040384 prot=1 -> ok
+ioctl BINDER_SET_MAX_THREADS -> 0
+ioctl BINDER_SET_CONTEXT_MGR_EXT -> 0
+bwr w=[BC_ENTER_LOOPER] r=0 -> 0 wc=4 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=72
+  BR_NOOP
+  BR_TRANSACTION target.ptr=0 cookie=0 code=1 flags=10 pid=C euid=0 data_size=32 offsets_size=8 buf=b#1 off=+inline
+    data=1122334455667788________________________________________________
+    obj[0] type=HANDLE flags=100 handle=h#1 cookie=0
+bwr w=[BC_REPLY(h=0 code=0 flags=10 data=8 offsets=0)] r=0 -> 0 wc=68 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=8
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+bwr w=[] r=256 -> 0 wc=0 rc=72
+  BR_NOOP
+  BR_TRANSACTION target.ptr=0 cookie=0 code=2 flags=10 pid=C euid=0 data_size=8 offsets_size=0 buf=b#2 off=+inline
+    data=1122334455667788
+bwr w=[BC_REPLY(h=0 code=0 flags=10 data=8 offsets=0)] r=0 -> 0 wc=68 rc=0
+exits with both leases held
+@C
+open private -> ok
+mmap size=1040384 prot=1 -> ok
+ioctl BINDER_SET_MAX_THREADS -> 0
+bwr w=[BC_ENTER_LOOPER] r=0 -> 0 wc=4 rc=0
+bwr w=[BC_TRANSACTION(h=0 code=1 flags=10 data=32 offsets=8)] r=0 -> 0 wc=68 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=116
+  BR_NOOP
+  BR_INCREFS ptr=7000 cookie=8000
+  BR_ACQUIRE ptr=7000 cookie=8000
+  BR_TRANSACTION_COMPLETE
+  BR_REPLY target.ptr=0 cookie=0 code=0 flags=10 pid=0 euid=0 data_size=8 offsets_size=0 buf=b#1 off=+inline
+    data=0100000000000000
+bwr w=[BC_INCREFS_DONE(ptr=7000 cookie=8000) BC_ACQUIRE_DONE(ptr=7000 cookie=8000)] r=0 -> 0 wc=40 rc=0
+reply=0100000000000000
+bwr w=[BC_TRANSACTION(h=0 code=2 flags=10 data=8 offsets=0)] r=0 -> 0 wc=68 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=76
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+  BR_REPLY target.ptr=0 cookie=0 code=0 flags=10 pid=0 euid=0 data_size=8 offsets_size=0 buf=b#2 off=+inline
+    data=0200000000000000
+bwr w=[BC_FREE_BUFFER(b#2)] r=0 -> 0 wc=12 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=44
+  BR_NOOP
+  BR_RELEASE ptr=7000 cookie=8000
+  BR_DECREFS ptr=7000 cookie=8000
+bwr w=[] r=256 -> -EAGAIN wc=0 rc=0
+reply after sender died=0100000000000000
+bwr w=[BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=12 rc=0
+bwr w=[BC_TRANSACTION(h=0 code=3 flags=10 data=8 offsets=0)] r=0 -> 0 wc=68 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=8
+  BR_NOOP
+  BR_DEAD_REPLY
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#1 command=BR_DEAD_REPLY param=-EINVAL
+bwr w=[] r=256 -> -EAGAIN wc=0 rc=0
+bwr w=[BC_TRANSACTION(h=0 code=4 flags=11 data=8 offsets=0)] r=0 -> 0 wc=68 rc=0
+bwr w=[BC_TRANSACTION(h=0 code=5 flags=11 data=8 offsets=0)] r=0 -> 0 wc=68 rc=0
+bwr w=[BC_TRANSACTION(h=0 code=6 flags=11 data=8 offsets=0)] r=0 -> 0 wc=68 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=16
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+  BR_TRANSACTION_COMPLETE
+  BR_TRANSACTION_COMPLETE
+bwr w=[] r=256 -> -EAGAIN wc=0 rc=0
+bwr w=[BC_TRANSACTION(h=0 code=7 flags=10 data=8 offsets=0)] r=0 -> 0 wc=68 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=12
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+  BR_DEAD_REPLY
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#2 command=BR_OK param=0
+bwr w=[] r=256 -> -EAGAIN wc=0 rc=0
+bwr w=[BC_TRANSACTION(h=0 code=8 flags=10 data=8 offsets=0)] r=0 -> 0 wc=68 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=76
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+  BR_REPLY target.ptr=0 cookie=0 code=0 flags=10 pid=0 euid=0 data_size=8 offsets_size=0 buf=b#1 off=+inline
+    data=0400000000000000
+bwr w=[BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=12 rc=0
+@S2
+open private -> ok
+mmap fixed -> ok same=yes
+ioctl BINDER_SET_CONTEXT_MGR_EXT -> 0
+bwr w=[BC_ENTER_LOOPER] r=0 -> 0 wc=4 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=72
+  BR_NOOP
+  BR_TRANSACTION target.ptr=0 cookie=0 code=4 flags=11 pid=0 euid=0 data_size=8 offsets_size=0 buf=b#1 off=+inline
+    data=1122334455667788
+first buffer same-as-old=yes
+bwr w=[] r=256 -> -EAGAIN wc=0 rc=0
+while held, next=no
+bwr w=[BC_FREE_BUFFER(b#2)] r=0 -> 0 wc=12 rc=0
+bwr w=[] r=256 -> -EAGAIN wc=0 rc=0
+old lease freed, next=no
+bwr w=[BC_FREE_BUFFER(b#3)] r=0 -> 0 wc=12 rc=0
+bwr w=[] r=256 -> -EAGAIN wc=0 rc=0
+queued buffer freed, next=no
+bwr w=[BC_FREE_BUFFER(b#4)] r=0 -> 0 wc=12 rc=0
+bwr w=[BC_FREE_BUFFER(OUTSIDE)] r=0 -> 0 wc=12 rc=0
+bwr w=[BC_FREE_BUFFER(OUTSIDE)] r=0 -> 0 wc=12 rc=0
+bwr w=[] r=256 -> -EAGAIN wc=0 rc=0
+stray addresses freed, next=no
+bwr w=[BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=12 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=72
+  BR_NOOP
+  BR_TRANSACTION target.ptr=0 cookie=0 code=5 flags=11 pid=0 euid=0 data_size=8 offsets_size=0 buf=b#3 off=+inline
+    data=1122334455667788
+after true free, next-at+8=yes
+bwr w=[BC_FREE_BUFFER(b#3)] r=0 -> 0 wc=12 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=72
+  BR_NOOP
+  BR_TRANSACTION target.ptr=0 cookie=0 code=6 flags=11 pid=0 euid=0 data_size=8 offsets_size=0 buf=b#5 off=+inline
+    data=1122334455667788
+bwr w=[BC_REPLY(h=0 code=0 flags=10 data=8 offsets=0)] r=0 -> 0 wc=68 rc=0
+open private -> ok
+mmap fixed -> ok same=yes
+ioctl BINDER_SET_CONTEXT_MGR_EXT -> 0
+bwr w=[BC_ENTER_LOOPER] r=0 -> 0 wc=4 rc=0
+bwr w=[BC_FREE_BUFFER(b#5)] r=0 -> 0 wc=12 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=72
+  BR_NOOP
+  BR_TRANSACTION target.ptr=0 cookie=0 code=8 flags=10 pid=C euid=0 data_size=8 offsets_size=0 buf=b#1 off=+inline
+    data=1122334455667788
+reopened, new buffer same-as-held=no
+bwr w=[BC_REPLY(h=0 code=0 flags=10 data=8 offsets=0) BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=80 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=8
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+bwr w=[] r=256 -> -EAGAIN wc=0 rc=0
+# end

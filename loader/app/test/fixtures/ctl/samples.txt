@@ -1,0 +1,82 @@
+# M6-07 control channel frames (docs/12 §6.2): the byte samples both codecs test against,
+# ukernel/proto/src/ctl.rs and loader/app/src/com/jacksonlin/labs/appos/Ctl.java.
+#
+# A frame: u32 little-endian length N, then N bytes: one UTF-8 JSON object and a single
+# trailing LF ("one line"). 2 <= N <= 65536. No other CR or LF in the N bytes (JSON escapes
+# them inside strings). An fd may ride along (SCM_RIGHTS, at most one, with the frame's first
+# byte); the header says so with "fd":true. That pairing is the session's, not these samples'.
+#
+# Lines:
+#   frame <name> <hex of the whole frame> <canonical header>
+#       (fields are split on the first three single spaces; the canonical header is the
+#       rest of the line)
+#       decodes to a header whose canonical encoding is the rest of the line (it may contain
+#       spaces); encoding that header gives back exactly the frame's bytes when the input
+#       already was canonical (no whitespace between tokens, keys in input order).
+#   bad <name> <hex, or - for none> <class>
+#       decoding fails with this error class:
+#         short   fewer bytes than the frame needs (not an error on a stream: wait for more)
+#         length  N < 2 or N > 65536, decided as soon as the 4 length bytes are in
+#         newline the N bytes do not end in LF, or hold another CR or LF
+#         utf8    not UTF-8
+#         (classes are checked in the order listed: length, newline, utf8, json/depth,
+#         object, id, kind, fd)
+#         json    not JSON (syntax, leading zeros, lone surrogate, raw control char in a
+#                 string, trailing bytes after the object other than spaces/tabs, duplicate key)
+#         object  JSON, but the top level is not an object
+#         depth   nesting deeper than 16 (the top object is depth 1)
+#         id      "id" missing, not an integer, negative or above 2^53-1
+#         kind    not exactly one of: request (id >= 1, "op" a non-empty string, no "ok",
+#                 no "event"), reply (id >= 1, "ok" a bool, no "op", no "event"),
+#                 event (id 0, "event" a non-empty string, no "op", no "ok")
+#         fd      "fd" present and not a bool
+#
+# Canonical encoding: no whitespace; keys in insertion order; strings escape " and \ as \" and
+# \\, \b \f \n \r \t as such, any other char below 0x20 as \u00xx (lowercase hex);
+# everything else (DEL, "/", non-ASCII) raw UTF-8; integers in decimal; true/false/null;
+# arrays and objects nested as written. Floats are parsed but never in these samples.
+frame open-local 350000007b226964223a312c226f70223a226f70656e2d6c6f63616c222c2270726f746f223a22746370222c22706f7274223a353535357d0a {"id":1,"op":"open-local","proto":"tcp","port":5555}
+frame open-pipe 2d0000007b226964223a322c226f70223a226f70656e2d70697065222c226e616d65223a22636c6970626f617264227d0a {"id":2,"op":"open-pipe","name":"clipboard"}
+frame reply-fd 1d0000007b226964223a312c226f6b223a747275652c226664223a747275657d0a {"id":1,"ok":true,"fd":true}
+frame reply-err 370000007b226964223a372c226f6b223a66616c73652c226572726e6f223a3131312c226572726f72223a2245434f4e4e52454655534544227d0a {"id":7,"ok":false,"errno":111,"error":"ECONNREFUSED"}
+frame hello 300000007b226964223a302c226576656e74223a2268656c6c6f222c2276657273696f6e223a312c22706964223a343234327d0a {"id":0,"event":"hello","version":1,"pid":4242}
+frame big-id 220000007b226964223a393030373139393235343734303939312c226f6b223a747275657d0a {"id":9007199254740991,"ok":true}
+frame nested 470000007b226964223a302c226576656e74223a2273656e736f72222c2261786573223a5b312c2d322c335d2c226d657461223a7b226b223a6e756c6c2c226f6e223a66616c73657d7d0a {"id":0,"event":"sensor","axes":[1,-2,3],"meta":{"k":null,"on":false}}
+frame escapes 330000007b226964223a332c226f70223a2278222c2273223a22715c22625c5c6e5c6e745c74635c75303030312f5c7530303766227d0a {"id":3,"op":"x","s":"q\"b\\n\nt\tc\u0001/"}
+frame unicode 340000007b226964223a342c226f70223a2278222c2273223a22e5aea2e688b7e69cba5c75303065395c75643833645c7564653030227d0a {"id":4,"op":"x","s":"客户机é😀"}
+frame spaces 340000007b2022696422203a2035202c09226f7022203a20227822202c20226122203a205b205d202c20226222203a207b207d207d20200a {"id":5,"op":"x","a":[],"b":{}}
+frame lower-escape 210000007b226964223a362c226f70223a2278222c2273223a225c75303031465c2f227d0a {"id":6,"op":"x","s":"\u001f/"}
+frame neg-field 2b0000007b226964223a382c226f70223a2278222c226e223a2d393232333337323033363835343737353830387d0a {"id":8,"op":"x","n":-9223372036854775808}
+bad empty - short
+bad partial-len 0500 short
+bad partial-body 130000007b226964223a312c226f6b223a747275657d short
+bad len-0 00000000 length
+bad len-1 010000000a length
+bad len-big 01000100 length
+bad len-huge ffffffff length
+bad no-lf 120000007b226964223a312c226f6b223a747275657d newline
+bad two-lines 140000007b226964223a312c0a226f6b223a747275657d0a newline
+bad cr 140000007b226964223a312c226f6b223a747275657d0d0a newline
+bad latin1 120000007b226964223a312c226f70223a22e9227d0a utf8
+bad trunc 120000007b226964223a312c226f6b223a7472757d0a json
+bad lead-zero 140000007b226964223a30312c226f6b223a747275657d0a json
+bad lone-surrogate 170000007b226964223a312c226f70223a225c7564383030227d0a json
+bad raw-ctl 140000007b226964223a312c226f70223a22610962227d0a json
+bad trailing 140000007b226964223a312c226f6b223a747275657d780a json
+bad dup-key 1e0000007b226964223a312c226f6b223a747275652c226f6b223a66616c73657d0a json
+bad array-top 060000005b312c325d0a object
+bad string-top 040000002278220a object
+bad deep 3a0000007b226964223a302c226576656e74223a2265222c2261223a5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d7d0a depth
+frame depth-16 380000007b226964223a302c226576656e74223a2265222c2261223a5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d7d0a {"id":0,"event":"e","a":[[[[[[[[[[[[[[[]]]]]]]]]]]]]]]}
+bad no-id 0b0000007b226f70223a2278227d0a id
+bad id-neg 130000007b226964223a2d312c226f70223a2278227d0a id
+bad id-float 140000007b226964223a312e302c226f70223a2278227d0a id
+bad id-str 140000007b226964223a2231222c226f70223a2278227d0a id
+bad id-big 220000007b226964223a393030373139393235343734303939322c226f6b223a747275657d0a id
+bad req-id0 120000007b226964223a302c226f70223a2278227d0a kind
+bad event-id1 150000007b226964223a312c226576656e74223a2278227d0a kind
+bad op-and-ok 1c0000007b226964223a312c226f70223a2278222c226f6b223a747275657d0a kind
+bad ok-not-bool 100000007b226964223a312c226f6b223a317d0a kind
+bad op-empty 110000007b226964223a312c226f70223a22227d0a kind
+bad nothing 090000007b226964223a317d0a kind
+bad fd-num 1a0000007b226964223a312c226f6b223a747275652c226664223a317d0a fd

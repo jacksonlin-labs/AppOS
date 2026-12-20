@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- M5-10: ids of the consent and image pages' controls, so tools/release-smoke.sh's
+     download check finds them by resource-id (uiautomator) whatever the system language. -->
+<resources>
+    <item type="id" name="consent_agree" />
+    <item type="id" name="consent_disagree" />
+    <item type="id" name="declined_back" />
+    <item type="id" name="declined_exit" />
+    <item type="id" name="image_download" />
+    <item type="id" name="image_import" />
+    <item type="id" name="image_allow_metered" />
+    <item type="id" name="image_pause" />
+    <item type="id" name="image_cancel" />
+    <item type="id" name="image_boot" />
+    <!-- M5-14: the way to settings and its data actions, for release-smoke's data check. -->
+    <item type="id" name="panel_toggle" />
+    <item type="id" name="panel_settings" />
+    <item type="id" name="setup_settings" />
+    <item type="id" name="data_reset" />
+    <item type="id" name="data_delete_image" />
+    <item type="id" name="data_clear_all" />
+    <item type="id" name="wizard_welcome_start" />
+    <item type="id" name="wizard_continue" />
+    <!-- M5-15: the About page's license texts and 导出诊断, for release-smoke's diag check. -->
+    <item type="id" name="settings_about" />
+    <item type="id" name="about_license" />
+    <item type="id" name="about_notice" />
+    <item type="id" name="about_third_party" />
+    <item type="id" name="about_sdk_license" />
+    <item type="id" name="about_export" />
+    <item type="id" name="license_text" />
+    <!-- M6-09: developer mode, for release-smoke's devmode check. -->
+    <item type="id" name="devmode_switch" />
+    <item type="id" name="devmode_command" />
+    <item type="id" name="devmode_copy" />
+    <item type="id" name="devmode_banner" />
+    <item type="id" name="panel_shutdown" />
+    <!-- M6-10: the install page, for release-smoke's install check. -->
+    <item type="id" name="panel_install" />
+    <item type="id" name="install_pick" />
+    <item type="id" name="install_host" />
+    <item type="id" name="install_status" />
+    <item type="id" name="install_message" />
+    <item type="id" name="install_open" />
+    <!-- M6-11: the clipboard switches, for release-smoke's clipboard check. -->
+    <item type="id" name="clipboard_to_guest" />
+    <item type="id" name="clipboard_to_host" />
+    <!-- M6-12: 后台继续运行, for release-smoke's background check. -->
+    <item type="id" name="run_in_background" />
+    <item type="id" name="probe_address" />
+    <item type="id" name="probe_http" />
+    <item type="id" name="probe_https" />
+    <item type="id" name="run_in_background_summary" />
+    <!-- M8-05: 息屏保持唤醒, for tools/longrun.sh. -->
+    <item type="id" name="keep_awake" />
+    <item type="id" name="keep_awake_summary" />
+    <!-- M7-06: 客户机联网 and the first-networking notice, for release-smoke's netsetting check. -->
+    <item type="id" name="guest_net" />
+    <item type="id" name="guest_net_summary" />
+    <item type="id" name="net_notice_confirm" />
+    <item type="id" name="net_notice_off" />
+    <!-- M7-08: the files pages, for release-smoke's files check. -->
+    <item type="id" name="panel_files" />
+    <item type="id" name="files_import" />
+    <item type="id" name="files_export" />
+    <item type="id" name="files_status" />
+    <item type="id" name="files_message" />
+    <item type="id" name="files_where" />
+    <item type="id" name="files_browse_status" />
+    <!-- M10-01 (docs/design/DESIGN.md §7): ui_test_tag keys a View's test tag (Ui.testTag, read by UiTreeDump);
+         the rest are the new pages' control ids from §7's table, for uiautomator and the flow check. -->
+    <item type="id" name="ui_test_tag" />
+    <item type="id" name="home_topbar" />
+    <item type="id" name="home_contribute" />
+    <item type="id" name="home_settings" />
+    <item type="id" name="home_device_card" />
+    <item type="id" name="home_systems_empty" />
+    <item type="id" name="system_card" />
+    <item type="id" name="system_card_more" />
+    <item type="id" name="system_resume" />
+    <item type="id" name="download_steps" />
+    <item type="id" name="download_progress" />
+    <item type="id" name="image_list" />
+    <item type="id" name="image_row" />
+    <item type="id" name="image_older" />
+    <item type="id" name="home_contribute_card" />
+    <item type="id" name="home_attribution" />
+    <item type="id" name="license_sheet" />
+    <item type="id" name="license_facts" />
+    <item type="id" name="license_declined" />
+    <item type="id" name="declined_home" />
+    <!-- M10-04: system-detail and guest_home entry (DESIGN.md §7). -->
+    <item type="id" name="detail_topbar" />
+    <item type="id" name="detail_status" />
+    <item type="id" name="detail_status_link" />
+    <item type="id" name="detail_facts" />
+    <item type="id" name="detail_manage" />
+    <item type="id" name="detail_reset" />
+    <item type="id" name="detail_export" />
+    <item type="id" name="detail_keep_zip" />
+    <item type="id" name="detail_reunpack" />
+    <item type="id" name="detail_delete" />
+    <item type="id" name="detail_note" />
+    <item type="id" name="detail_delete_dialog" />
+    <item type="id" name="detail_delete_cancel" />
+    <item type="id" name="detail_delete_confirm" />
+    <item type="id" name="detail_reset_dialog" />
+    <item type="id" name="detail_reset_cancel" />
+    <item type="id" name="detail_reset_confirm" />
+    <item type="id" name="guest_home" />
+    <!-- M10-05: unverified-warning, boot-progress, guest-panel, and switch dialog (DESIGN.md §7). -->
+    <item type="id" name="unverified_dialog" />
+    <item type="id" name="unverified_mute" />
+    <item type="id" name="unverified_cancel" />
+    <item type="id" name="unverified_boot" />
+    <item type="id" name="boot_stages" />
+    <item type="id" name="boot_log" />
+    <item type="id" name="boot_log_toggle" />
+    <item type="id" name="boot_cancel" />
+    <item type="id" name="boot_stalled" />
+    <item type="id" name="boot_keep_waiting" />
+    <item type="id" name="boot_stop_and_explain" />
+    <item type="id" name="guest_panel_toggle" />
+    <item type="id" name="guest_panel" />
+    <item type="id" name="guest_shutdown" />
+    <item type="id" name="guest_tool_install" />
+    <item type="id" name="guest_tool_import" />
+    <item type="id" name="guest_tool_clipboard" />
+    <item type="id" name="guest_tool_settings" />
+    <item type="id" name="switch_dialog" />
+    <item type="id" name="switch_cancel" />
+    <item type="id" name="switch_confirm" />
+    <!-- M10-06: run-error dialog and contribute screen (DESIGN.md §7). -->
+    <item type="id" name="run_error_dialog" />
+    <item type="id" name="run_error_details" />
+    <item type="id" name="run_error_invite" />
+    <item type="id" name="run_error_contribute" />
+    <item type="id" name="run_error_report" />
+    <item type="id" name="run_error_export" />
+    <item type="id" name="run_error_retry" />
+    <item type="id" name="run_error_home" />
+    <item type="id" name="contribute_versions" />
+    <item type="id" name="contribute_board" />
+    <item type="id" name="contribute_ways" />
+    <item type="id" name="contribute_report" />
+    <item type="id" name="contribute_claim" />
+    <item type="id" name="contribute_discuss" />
+    <item type="id" name="contribute_privacy" />
+    <item type="id" name="issue_confirm" />
+    <item type="id" name="issue_fields" />
+    <item type="id" name="issue_cancel" />
+    <item type="id" name="issue_open" />
+    <!-- Settings 外观: theme and language rows and their chooser. -->
+    <item type="id" name="settings_topbar" />
+    <item type="id" name="settings_theme" />
+    <item type="id" name="settings_language" />
+    <item type="id" name="settings_chooser" />
+    <item type="id" name="about_releases" />
+    <!-- Settings 权限与系统设置. -->
+    <item type="id" name="settings_ppk" />
+    <item type="id" name="settings_notify" />
+    <item type="id" name="settings_ppk_dialog" />
+</resources>

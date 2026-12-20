@@ -1,0 +1,272 @@
+# scenario sg
+@main
+@S
+open private -> ok
+mmap size=1040384 prot=1 -> ok
+ioctl BINDER_SET_MAX_THREADS -> 0
+ioctl BINDER_SET_CONTEXT_MGR_EXT -> 0
+bwr w=[BC_ENTER_LOOPER] r=0 -> 0 wc=4 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=72
+  BR_NOOP
+  BR_TRANSACTION target.ptr=0 cookie=0 code=0 flags=10 pid=C euid=0 data_size=120 offsets_size=24 buf=b#1 off=+inline
+    data=1122334455667788________________________________________________________________________________________________________________...
+    obj[0] type=PTR flags=0 buffer=in-map length=24 parent=0 parent_offset=0
+    obj[1] type=PTR flags=1 buffer=in-map length=24 parent=0 parent_offset=8
+    obj[2] type=FDA flags=0 num_fds=2 parent=1 parent_offset=8
+root tag=1111 fixed=yes tail=1212
+kid in-map=yes tag=2222 tail=2323 align=0 after-root=24 offsets-to-root=24
+fda[0] getfd=cloexec fstat=0 kind=fifo
+fda[1] getfd=cloexec fstat=0 kind=fifo
+fda[0] read -> ok text=kk
+bwr w=[BC_REPLY(h=0 code=0 flags=10 data=8 offsets=0) BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=80 rc=0
+fda[0] after free getfd=-EBADF fstat=-EBADF kind=?
+fda[1] after free getfd=-EBADF fstat=-EBADF kind=?
+bwr w=[] r=256 -> 0 wc=0 rc=8
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+bwr w=[] r=256 -> 0 wc=0 rc=72
+  BR_NOOP
+  BR_TRANSACTION target.ptr=0 cookie=0 code=5 flags=11 pid=0 euid=0 data_size=120 offsets_size=24 buf=b#1 off=+inline
+    data=1122334455667788________________________________________________________________________________________________________________...
+    obj[0] type=PTR flags=0 buffer=in-map length=24 parent=0 parent_offset=0
+    obj[1] type=PTR flags=1 buffer=in-map length=24 parent=0 parent_offset=4
+    obj[2] type=FDA flags=0 num_fds=2 parent=1 parent_offset=8
+bwr w=[BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=12 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=72
+  BR_NOOP
+  BR_TRANSACTION target.ptr=0 cookie=0 code=10 flags=11 pid=0 euid=0 data_size=120 offsets_size=24 buf=b#2 off=+inline
+    data=1122334455667788________________________________________________________________________________________________________________...
+    obj[0] type=PTR flags=0 buffer=in-map length=24 parent=0 parent_offset=0
+    obj[1] type=PTR flags=1 buffer=in-map length=20 parent=0 parent_offset=8
+    obj[2] type=FDA flags=0 num_fds=2 parent=1 parent_offset=8
+root tag=1111 fixed=yes tail=1212
+kid in-map=yes tag=2222 tail=2323 align=0 after-root=24 offsets-to-root=24
+bwr w=[BC_FREE_BUFFER(b#2)] r=0 -> 0 wc=12 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=72
+  BR_NOOP
+  BR_TRANSACTION target.ptr=0 cookie=0 code=11 flags=11 pid=0 euid=0 data_size=120 offsets_size=24 buf=b#3 off=+inline
+    data=1122334455667788________________________________________________________________________________________________________________...
+    obj[0] type=PTR flags=0 buffer=in-map length=24 parent=0 parent_offset=0
+    obj[1] type=PTR flags=1 buffer=in-map length=24 parent=0 parent_offset=8
+    obj[2] type=FDA flags=0 num_fds=0 parent=1 parent_offset=8
+bwr w=[BC_FREE_BUFFER(b#3)] r=0 -> 0 wc=12 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=72
+  BR_NOOP
+  BR_TRANSACTION target.ptr=0 cookie=0 code=14 flags=11 pid=0 euid=0 data_size=120 offsets_size=24 buf=b#4 off=+inline
+    data=1122334455667788________________________________________________________________________________________________________________...
+    obj[0] type=PTR flags=0 buffer=in-map length=24 parent=0 parent_offset=0
+    obj[1] type=PTR flags=0 buffer=in-map length=24 parent=0 parent_offset=8
+    obj[2] type=FDA flags=0 num_fds=2 parent=1 parent_offset=8
+bwr w=[BC_FREE_BUFFER(b#4)] r=0 -> 0 wc=12 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=72
+  BR_NOOP
+  BR_TRANSACTION target.ptr=0 cookie=0 code=16 flags=11 pid=0 euid=0 data_size=120 offsets_size=16 buf=b#5 off=+inline
+    data=1122334455667788________________________________________________________________________________________________________________...
+    obj[0] type=PTR flags=0 buffer=in-map length=24 parent=0 parent_offset=0
+    obj[1] type=PTR flags=1 buffer=in-map length=24 parent=0 parent_offset=8
+bwr w=[BC_FREE_BUFFER(b#5)] r=0 -> 0 wc=12 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=72
+  BR_NOOP
+  BR_TRANSACTION target.ptr=0 cookie=0 code=41 flags=11 pid=0 euid=0 data_size=128 offsets_size=24 buf=b#6 off=+inline
+    data=1122334455667788________________________________________________________________________________________________________________...
+    obj[0] type=PTR flags=0 buffer=in-map length=32 parent=0 parent_offset=0
+    obj[1] type=PTR flags=1 buffer=in-map length=32 parent=0 parent_offset=8
+    obj[2] type=PTR flags=1 buffer=in-map length=32 parent=0 parent_offset=16
+bwr w=[BC_FREE_BUFFER(b#6)] r=0 -> 0 wc=12 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=72
+  BR_NOOP
+  BR_TRANSACTION target.ptr=0 cookie=0 code=43 flags=11 pid=0 euid=0 data_size=168 offsets_size=32 buf=b#7 off=+inline
+    data=1122334455667788________________________________________________________________________________________________________________...
+    obj[0] type=PTR flags=0 buffer=in-map length=32 parent=0 parent_offset=0
+    obj[1] type=PTR flags=1 buffer=in-map length=32 parent=0 parent_offset=8
+    obj[2] type=PTR flags=1 buffer=in-map length=32 parent=1 parent_offset=0
+    obj[3] type=PTR flags=1 buffer=in-map length=32 parent=0 parent_offset=16
+bwr w=[BC_FREE_BUFFER(b#7)] r=0 -> 0 wc=12 rc=0
+bwr w=[] r=256 -> -EAGAIN wc=0 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=72
+  BR_NOOP
+  BR_TRANSACTION target.ptr=0 cookie=0 code=30 flags=0 pid=C euid=0 data_size=8 offsets_size=0 buf=b#1 off=+inline
+    data=1122334455667788
+sg mode=0
+bwr w=[BC_REPLY_SG(h=0 code=0 flags=10 data=120 offsets=24 buffers=48)] r=256 -> 0 wc=76 rc=8
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#1 command=BR_OK param=0
+bwr w=[BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=12 rc=0
+bwr w=[] r=256 -> -EAGAIN wc=0 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=72
+  BR_NOOP
+  BR_TRANSACTION target.ptr=0 cookie=0 code=31 flags=10 pid=C euid=0 data_size=8 offsets_size=0 buf=b#1 off=+inline
+    data=1122334455667788
+sg mode=0
+bwr w=[BC_REPLY_SG(h=0 code=0 flags=10 data=120 offsets=24 buffers=48)] r=256 -> 0 wc=76 rc=8
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#2 command=BR_OK param=0
+bwr w=[BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=12 rc=0
+@C
+open private -> ok
+mmap size=1040384 prot=1 -> ok
+ioctl BINDER_SET_MAX_THREADS -> 0
+bwr w=[BC_ENTER_LOOPER] r=0 -> 0 wc=4 rc=0
+sg mode=0
+bwr w=[BC_TRANSACTION_SG(h=0 code=0 flags=10 data=120 offsets=24 buffers=48)] r=256 -> -EAGAIN wc=76 rc=0
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#1 command=BR_OK param=0
+bwr w=[] r=256 -> 0 wc=0 rc=76
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+  BR_REPLY target.ptr=0 cookie=0 code=0 flags=10 pid=0 euid=0 data_size=8 offsets_size=0 buf=b#1 off=+inline
+    data=0100000000000000
+bwr w=[BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=12 rc=0
+sg mode=1
+bwr w=[BC_TRANSACTION_SG(h=0 code=1 flags=11 data=120 offsets=24 buffers=40)] r=256 -> 0 wc=76 rc=8
+  BR_NOOP
+  BR_FAILED_REPLY
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#2 command=BR_FAILED_REPLY param=-EINVAL
+sg mode=2
+bwr w=[BC_TRANSACTION_SG(h=0 code=2 flags=11 data=120 offsets=24 buffers=48)] r=256 -> 0 wc=76 rc=8
+  BR_NOOP
+  BR_FAILED_REPLY
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#3 command=BR_FAILED_REPLY param=-EINVAL
+sg mode=3
+bwr w=[BC_TRANSACTION_SG(h=0 code=3 flags=11 data=120 offsets=24 buffers=48)] r=256 -> 0 wc=76 rc=8
+  BR_NOOP
+  BR_FAILED_REPLY
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#4 command=BR_FAILED_REPLY param=-EINVAL
+sg mode=4
+bwr w=[BC_TRANSACTION_SG(h=0 code=4 flags=11 data=120 offsets=24 buffers=48)] r=256 -> 0 wc=76 rc=8
+  BR_NOOP
+  BR_FAILED_REPLY
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#5 command=BR_FAILED_REPLY param=-EINVAL
+sg mode=5
+bwr w=[BC_TRANSACTION_SG(h=0 code=5 flags=11 data=120 offsets=24 buffers=48)] r=256 -> 0 wc=76 rc=8
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#6 command=BR_OK param=0
+sg mode=6
+bwr w=[BC_TRANSACTION_SG(h=0 code=6 flags=11 data=120 offsets=24 buffers=48)] r=256 -> 0 wc=76 rc=8
+  BR_NOOP
+  BR_FAILED_REPLY
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#7 command=BR_FAILED_REPLY param=-EINVAL
+sg mode=7
+bwr w=[BC_TRANSACTION_SG(h=0 code=7 flags=11 data=120 offsets=24 buffers=48)] r=256 -> 0 wc=76 rc=8
+  BR_NOOP
+  BR_FAILED_REPLY
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#8 command=BR_FAILED_REPLY param=-EINVAL
+sg mode=8
+bwr w=[BC_TRANSACTION_SG(h=0 code=8 flags=11 data=120 offsets=24 buffers=48)] r=256 -> 0 wc=76 rc=8
+  BR_NOOP
+  BR_FAILED_REPLY
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#9 command=BR_FAILED_REPLY param=-EBADF
+sg mode=9
+bwr w=[BC_TRANSACTION_SG(h=0 code=9 flags=11 data=120 offsets=24 buffers=48)] r=256 -> 0 wc=76 rc=8
+  BR_NOOP
+  BR_FAILED_REPLY
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#10 command=BR_FAILED_REPLY param=-EINVAL
+sg mode=10
+bwr w=[BC_TRANSACTION_SG(h=0 code=10 flags=11 data=120 offsets=24 buffers=48)] r=256 -> 0 wc=76 rc=8
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#11 command=BR_OK param=0
+sg mode=11
+bwr w=[BC_TRANSACTION_SG(h=0 code=11 flags=11 data=120 offsets=24 buffers=48)] r=256 -> 0 wc=76 rc=8
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#12 command=BR_OK param=0
+sg mode=12
+bwr w=[BC_TRANSACTION_SG(h=0 code=12 flags=11 data=120 offsets=24 buffers=49)] r=256 -> 0 wc=76 rc=8
+  BR_NOOP
+  BR_FAILED_REPLY
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#13 command=BR_FAILED_REPLY param=-EINVAL
+sg mode=13
+bwr w=[BC_TRANSACTION_SG(h=0 code=13 flags=11 data=120 offsets=24 buffers=48)] r=256 -> 0 wc=76 rc=8
+  BR_NOOP
+  BR_FAILED_REPLY
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#14 command=BR_FAILED_REPLY param=-EINVAL
+sg mode=14
+bwr w=[BC_TRANSACTION_SG(h=0 code=14 flags=11 data=120 offsets=24 buffers=48)] r=256 -> 0 wc=76 rc=8
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#15 command=BR_OK param=0
+sg mode=15
+bwr w=[BC_TRANSACTION_SG(h=0 code=15 flags=11 data=120 offsets=24 buffers=48)] r=256 -> 0 wc=76 rc=8
+  BR_NOOP
+  BR_FAILED_REPLY
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#16 command=BR_FAILED_REPLY param=-EINVAL
+sg mode=16
+bwr w=[BC_TRANSACTION_SG(h=0 code=16 flags=11 data=120 offsets=16 buffers=48)] r=256 -> 0 wc=76 rc=8
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#17 command=BR_OK param=0
+sg mode=17
+bwr w=[BC_TRANSACTION_SG(h=0 code=17 flags=11 data=112 offsets=24 buffers=48)] r=256 -> 0 wc=76 rc=8
+  BR_NOOP
+  BR_FAILED_REPLY
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#18 command=BR_FAILED_REPLY param=-EINVAL
+sg mode=18
+bwr w=[BC_TRANSACTION_SG(h=0 code=18 flags=11 data=120 offsets=16 buffers=48)] r=256 -> 0 wc=76 rc=8
+  BR_NOOP
+  BR_FAILED_REPLY
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#19 command=BR_FAILED_REPLY param=-EINVAL
+sg chain=40
+bwr w=[BC_TRANSACTION_SG(h=0 code=40 flags=11 data=128 offsets=24 buffers=96)] r=256 -> 0 wc=76 rc=8
+  BR_NOOP
+  BR_FAILED_REPLY
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#20 command=BR_FAILED_REPLY param=-EINVAL
+sg chain=41
+bwr w=[BC_TRANSACTION_SG(h=0 code=41 flags=11 data=128 offsets=24 buffers=96)] r=256 -> 0 wc=76 rc=8
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#21 command=BR_OK param=0
+sg chain=42
+bwr w=[BC_TRANSACTION_SG(h=0 code=42 flags=11 data=128 offsets=24 buffers=96)] r=256 -> 0 wc=76 rc=8
+  BR_NOOP
+  BR_FAILED_REPLY
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#22 command=BR_FAILED_REPLY param=-EINVAL
+sg chain=43
+bwr w=[BC_TRANSACTION_SG(h=0 code=43 flags=11 data=168 offsets=32 buffers=128)] r=256 -> 0 wc=76 rc=8
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#23 command=BR_OK param=0
+sg chain=44
+bwr w=[BC_TRANSACTION_SG(h=0 code=44 flags=11 data=168 offsets=32 buffers=128)] r=256 -> 0 wc=76 rc=8
+  BR_NOOP
+  BR_FAILED_REPLY
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#24 command=BR_FAILED_REPLY param=-EINVAL
+sg chain=45
+bwr w=[BC_TRANSACTION_SG(h=0 code=45 flags=11 data=168 offsets=32 buffers=128)] r=256 -> 0 wc=76 rc=8
+  BR_NOOP
+  BR_FAILED_REPLY
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#25 command=BR_FAILED_REPLY param=-EINVAL
+sg chain=46
+bwr w=[BC_TRANSACTION_SG(h=0 code=46 flags=11 data=128 offsets=24 buffers=96)] r=256 -> 0 wc=76 rc=8
+  BR_NOOP
+  BR_FAILED_REPLY
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#26 command=BR_FAILED_REPLY param=-EINVAL
+all copies gone read -> ok text=
+all copies gone eof
+bwr w=[] r=256 -> -EAGAIN wc=0 rc=0
+bwr w=[BC_TRANSACTION(h=0 code=30 flags=0 data=8 offsets=0)] r=0 -> 0 wc=68 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=12
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+  BR_FAILED_REPLY
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#27 command=BR_FAILED_REPLY param=-EPERM
+bwr w=[] r=256 -> -EAGAIN wc=0 rc=0
+bwr w=[BC_TRANSACTION(h=0 code=31 flags=10 data=8 offsets=0)] r=0 -> 0 wc=68 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=76
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+  BR_REPLY target.ptr=0 cookie=0 code=0 flags=10 pid=0 euid=0 data_size=120 offsets_size=24 buf=b#1 off=+inline
+    data=1122334455667788________________________________________________________________________________________________________________...
+    obj[0] type=PTR flags=0 buffer=in-map length=24 parent=0 parent_offset=0
+    obj[1] type=PTR flags=1 buffer=in-map length=24 parent=0 parent_offset=8
+    obj[2] type=FDA flags=0 num_fds=2 parent=1 parent_offset=8
+root tag=1111 fixed=yes tail=1212
+kid in-map=yes tag=2222 tail=2323 align=0 after-root=24 offsets-to-root=24
+reply fda[0] getfd=cloexec fstat=0 kind=fifo
+reply fda[0] read -> ok text=rr
+bwr w=[BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=12 rc=0
+reply fda[0] after free getfd=-EBADF fstat=-EBADF kind=?
+reply fda[1] after free getfd=-EBADF fstat=-EBADF kind=?
+# end

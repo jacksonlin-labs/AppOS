@@ -1,0 +1,32 @@
+name: appos-x86
+services:
+  suite:
+    build:
+      context: ../../out/x86_64
+      dockerfile: ../../tests/x86/Dockerfile
+      args:
+        APPOS_IMAGE_ID: "${APPOS_IMAGE_ID:-aosp34-arm64-r04}"
+    image: appos-x86-test
+    environment:
+      APPOS_GUEST_DIR: "systems/${APPOS_IMAGE_ID:-aosp34-arm64-r04}"
+    command: ["/appos/libapposexec.so", "/appos/libapposloader-test.so", "all"]
+    restart: "no"
+    # M6-04: the m6_04 cases' external end, a second container (peer/). `run` starts it.
+    depends_on:
+      peer:
+        condition: service_healthy
+    networks: [net]
+  peer:
+    build:
+      context: peer
+    image: appos-x86-peer
+    restart: "no"
+    networks:
+      net:
+        # The address the m6_04 cases dial when no m6_04_peer file names another.
+        ipv4_address: 172.30.204.10
+networks:
+  net:
+    ipam:
+      config:
+        - subnet: 172.30.204.0/24

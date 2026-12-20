@@ -1,0 +1,10 @@
+serial=emulator-5610
+uname -r=6.1.23-android14-4-00257-g7e35917775b8-ab9964412
+ro.build.fingerprint=google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys
+getenforce=Enforcing
+SELinux change=none by recorder
+binder-control major=508
+features:
+extended_error=1
+oneway_spam_detection=1
+command=bash tools/binder-golden.sh --serial emulator-5610 --runs 5 --only freeze

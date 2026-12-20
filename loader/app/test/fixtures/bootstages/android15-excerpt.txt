@@ -1,0 +1,94 @@
+# M9-01: API 35 AE3A.240806.019 cold boot on Pixel 7 (spike/m9-01 build), console excerpts from m4_04_coldboot notes
+## first 40 lines
+appos-kernel: gfx host @com.jacksonlin.labs.appos.gfx: attached, flags 0x3, display 480x800 density 240
+[    0.271369] init: [libfstab] Using Android DT directory /proc/device-tree/firmware/android/
+[    0.272851] init: Opening SELinux policy
+[    0.275145] init: Loading SELinux policy
+[    0.340979] selinux: SELinux: Loaded file context from:
+[    0.341070] selinux:   /system/etc/selinux/plat_file_contexts
+[    0.341138] selinux:   /system_ext/etc/selinux/system_ext_file_contexts
+[    0.341205] selinux:   /vendor/etc/selinux/vendor_file_contexts
+[    0.355178] init: init second stage started!
+[    0.355361] init: Unable to write -1000 to /proc/1/oom_score_adj: Unable to write file contents: Permission denied
+[    0.360556] selinux: SELinux: Loaded file context from:
+[    0.360644] selinux:   /system/etc/selinux/plat_file_contexts
+[    0.360709] selinux:   /system_ext/etc/selinux/system_ext_file_contexts
+[    0.360775] selinux:   /vendor/etc/selinux/vendor_file_contexts
+[    0.428822] init: [libfstab] Using Android DT directory /proc/device-tree/firmware/android/
+[    0.437255] init: Overriding previous property 'ro.control_privapp_permissions':'disable' with new value 'enforce'
+[    0.439501] init: Overriding previous property 'persist.sys.usb.config':'adb' with new value ''
+[    0.441424] init: Overriding previous property 'ro.config.notification_sound':'OnTheHunt.ogg' with new value 'pixiedust.ogg'
+[    0.442822] init: Setting product property ro.product.brand to 'Android' (from ro.product.product.brand)
+[    0.442920] init: Setting product property ro.product.device to 'emu64a' (from ro.product.product.device)
+[    0.443006] init: Setting product property ro.product.manufacturer to 'unknown' (from ro.product.product.manufacturer)
+[    0.443095] init: Setting product property ro.product.model to 'Android SDK built for arm64' (from ro.product.product.model)
+[    0.443181] init: Setting product property ro.product.name to 'sdk_phone64_arm64' (from ro.product.product.name)
+[    0.443274] init: Setting property 'ro.build.fingerprint' to 'Android/sdk_phone64_arm64/emu64a:15/AE3A.240806.019/12368160:userdebug/test-keys'
+[    0.443368] init: Setting property 'ro.product.cpu.abilist' to 'arm64-v8a'
+[    0.443451] init: Setting property 'ro.product.cpu.abilist32' to ''
+[    0.443537] init: Setting property 'ro.product.cpu.abilist64' to 'arm64-v8a'
+[    0.445410] selinux: SELinux: Loaded file context from:
+[    0.445490] selinux:   /system/etc/selinux/plat_file_contexts
+[    0.445591] selinux:   /system_ext/etc/selinux/system_ext_file_contexts
+[    0.445668] selinux:   /vendor/etc/selinux/vendor_file_contexts
+[    0.445761] init: Running restorecon...
+[    0.448710] selinux: SELinux:  Could not stat /dev/block: No such file or directory.
+[    0.453432] init: Created socket '/dev/socket/property_service_for_system', mode 660, user 0, group 1000
+[    0.454645] init: Created socket '/dev/socket/property_service', mode 666, user 0, group 0
+[    0.454902] init: [libfs_mgr] vendor overlay: vndk version not defined
+[    0.458675] init: SetupMountNamespaces done
+[    0.460253] init: Forked subcontext for 'u:r:vendor_init:s0' with pid 19677
+[    0.460664] init: Added '/init.environ.rc' to import list
+[    0.460738] init: Added '/system/etc/init/hw/init.usb.rc' to import list
+## stage markers (first occurrence each; ctl host line is absent in test-harness boots)
+[    0.355178] init: init second stage started!
+[    5.341585] init: starting service 'zygote'...
+(absent) sys.boot_completed=1
+## zygote starts: 54; netd SIGABRT: 54
+## around the first netd abort (line 1121)
+[    5.612121] init: ... started service 'vendor.power.stats-default' has pid 20112
+[    5.612584] init: starting service 'vendor.vibrator-default'...
+[    5.619362] init: ... started service 'vendor.vibrator-default' has pid 20115
+[    5.619739] init: Service 'netd' (pid 19997) received signal 6
+[    5.619856] init: Sending signal 9 to service 'netd' (pid 19997) process group...
+[    5.623490] servicemanager: Caller(pid=20108,uid=9999,sid=u:r:hal_power_default:s0) Found android.hardware.power.IPower/default in device VINTF manifest.
+[    5.630213] servicemanager: Caller(pid=20103,uid=9999,sid=u:r:hal_identity_default:s0) Found android.hardware.identity.IIdentityCredentialStore/default in device VINTF manifest.
+[    5.636484] servicemanager: Caller(pid=20094,uid=1000,sid=u:r:hal_graphics_composer_default:s0) Found android.hardware.graphics.composer3.IComposer/default in device VINTF manifest.
+[    5.640966] libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_0/pid_19997
+[    5.641361] init: Sending signal 9 to service 'zygote' (pid 19999) process group...
+[    5.649348] servicemanager: Caller(pid=20115,uid=9999,sid=u:r:hal_vibrator_default:s0) Found android.hardware.vibrator.IVibrator/default in device VINTF manifest.
+[    5.650297] servicemanager: Caller(pid=20115,uid=9999,sid=u:r:hal_vibrator_default:s0) Found android.hardware.vibrator.IVibratorManager/default in device VINTF manifest.
+[    5.651980] servicemanager: Caller(pid=20112,uid=1000,sid=u:r:hal_power_stats_default:s0) Found android.hardware.power.stats.IPowerStats/default in device VINTF manifest.
+[    5.659244] libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_0/pid_19999
+[    5.660482] init: Service 'zygote' (pid 19999) received signal 9
+[    5.660623] init: Sending signal 9 to service 'zygote' (pid 19999) process group...
+## updatable-crashing lines
+[   21.536574] init: process with updatable components 'statsd' exited 4 times before boot completed
+[   21.572120] init: process with updatable components 'netd' exited 4 times before boot completed
+[   25.655694] init: process with updatable components 'vendor.wifi_hal_legacy' exited 4 times before boot completed
+## last 25 lines
+[  268.142234] init: ... started service 'exec 317 (/system/bin/flags_health_check UPDATABLE_CRASHING)' has pid 28066
+[  268.142337] init: SVC_EXEC service 'exec 317 (/system/bin/flags_health_check UPDATABLE_CRASHING)' pid 28066 (uid 1000 gid 1000+0 context default) started; waiting...
+[  268.211386] init: Service 'exec 317 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 28066) exited with status 0 waiting took 0.072000 seconds
+[  268.211551] init: Sending signal 9 to service 'exec 317 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 28066) process group...
+[  268.229677] libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_1000/pid_28066
+[  268.230616] init: starting service 'exec 318 (/system/bin/flags_health_check UPDATABLE_CRASHING)'...
+[  268.234613] init: ... started service 'exec 318 (/system/bin/flags_health_check UPDATABLE_CRASHING)' has pid 28069
+[  268.234715] init: SVC_EXEC service 'exec 318 (/system/bin/flags_health_check UPDATABLE_CRASHING)' pid 28069 (uid 1000 gid 1000+0 context default) started; waiting...
+[  268.294286] init: Service 'exec 318 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 28069) exited with status 0 waiting took 0.062000 seconds
+[  268.294399] init: Sending signal 9 to service 'exec 318 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 28069) process group...
+[  268.326275] libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_1000/pid_28069
+[  268.330739] init: starting service 'exec 319 (/system/bin/flags_health_check UPDATABLE_CRASHING)'...
+[  268.337892] init: ... started service 'exec 319 (/system/bin/flags_health_check UPDATABLE_CRASHING)' has pid 28072
+[  268.338085] init: SVC_EXEC service 'exec 319 (/system/bin/flags_health_check UPDATABLE_CRASHING)' pid 28072 (uid 1000 gid 1000+0 context default) started; waiting...
+[  268.384444] init: Service 'exec 319 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 28072) exited with status 0 waiting took 0.051000 seconds
+[  268.384643] init: Sending signal 9 to service 'exec 319 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 28072) process group...
+[  268.423363] libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_1000/pid_28072
+[  271.013663] init: starting service 'vendor.audio-hal'...
+[  271.029593] init: ... started service 'vendor.audio-hal' has pid 28084
+[  271.030519] init: starting service 'vendor.wifi_hal_legacy'...
+[  271.036959] init: failed to set pid 28084 ioprio=1,4: Operation not permitted
+[  271.045244] init: ... started service 'vendor.wifi_hal_legacy' has pid 28086
+[  271.077520] init: Service 'vendor.wifi_hal_legacy' (pid 28086) exited with status 1
+[  271.077823] init: Sending signal 9 to service 'vendor.wifi_hal_legacy' (pid 28086) process group...
+[  271.138294] libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_1010/pid_28086

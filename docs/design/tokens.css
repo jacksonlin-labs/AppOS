@@ -1,0 +1,155 @@
+/* AppOS 设计变量：唯一来源。DESIGN.md §2–§4 逐条写了用在哪。
+   单位：稿里 1px = 1dp（颜色、间距、圆角）；字号 px = sp。
+   Android 落地：颜色 → res/values/colors.xml 与 res/values-night/colors.xml（--color-text-muted → color_text_muted）；
+   其余 → Java 常量类 Tokens（--space-4 → Tokens.SPACE_4，单位 dp；--font-size-md → Tokens.FONT_SIZE_MD，单位 sp）。 */
+:root {
+  /* 颜色：中性 */
+  --color-bg: #F5F6FA;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #F0F2F6;
+  --color-border: #E3E6EE;
+  --color-border-strong: #C4C9D6;
+  --color-text: #1A1C22;
+  --color-text-muted: #4A5060;
+  /* 颜色：操作 */
+  --color-accent: #2B57C9;
+  --color-accent-strong: #1D3F99;
+  --color-accent-container: #E6ECFF;
+  --color-text-on-accent: #FFFFFF;
+  /* 颜色：适配状态三档 */
+  --color-verified: #1C6B3C;
+  --color-verified-container: #DDF2E4;
+  --color-wip: #7A4A00;
+  --color-wip-container: #FFE9C7;
+  --color-untested: #4A5060;
+  --color-untested-container: #E6E8EE;
+  /* 颜色：危险 */
+  --color-danger: #B3261E;
+  --color-danger-container: #FCE8E6;
+  /* 颜色：叠层与日志 */
+  --color-scrim: rgba(16, 18, 24, 0.56);
+  --color-code-bg: #1A1C22;
+  --color-code-text: #C9D1E0;
+  /* 颜色：客户机画面占位（只在 guest-panel 稿里画示意背景；实现里是客户机自己的画面，不进 colors.xml） */
+  --color-guest-bg: #1A1C22;
+  --color-guest-tile: #C4C9D6;
+  --color-guest-tile-label: #8B93A5;
+
+  /* 字体 */
+  --font-family-base: Roboto, "Noto Sans SC", "Noto Sans CJK SC", "PingFang SC", "HarmonyOS Sans", "Microsoft YaHei", sans-serif;
+  --font-family-mono: "Roboto Mono", "Noto Sans Mono", Menlo, Consolas, monospace;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+  /* 字号阶梯（5 级）与行高 */
+  --font-size-xs: 12px;  --line-height-xs: 18px;
+  --font-size-sm: 14px;  --line-height-sm: 22px;
+  --font-size-md: 16px;  --line-height-md: 24px;
+  --font-size-lg: 20px;  --line-height-lg: 28px;
+  --font-size-xl: 24px;  --line-height-xl: 32px;
+
+  /* 间距：4 的倍数 */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* 尺寸 */
+  --size-touch: 48px;          /* 任何可点元素的点击区下限 */
+  --size-control-compact: 36px;/* 行内按钮的可视高度（点击区仍是 48） */
+  --size-control-lg: 56px;     /* 大按钮（客户机面板的两个 tonal 按钮） */
+  --size-icon: 24px;
+  --size-icon-sm: 20px;
+  --size-icon-lg: 40px;        /* 空状态插图位 */
+  --size-tag: 20px;
+  --size-label-col: 96px;      /* 信息表 dt 列宽（英文 1.6 倍也放得下） */
+  --size-tile-sm: 40px;
+  --size-tile-md: 48px;
+  --size-tile-lg: 72px;
+  --size-bar-status: 24px;
+  --size-bar-nav: 24px;
+  --size-progress: 8px;
+  --size-step-bar: 4px;
+  --size-stage-dot: 28px;
+  --stroke-hairline: 1px;
+  --stroke-strong: 2px;
+  --stroke-icon: 1.8;
+
+  /* 圆角 */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 28px;
+  --radius-full: 999px;
+
+  /* 阴影：只给底部弹层与对话框 */
+  --shadow-1: 0 8px 24px rgba(16, 18, 24, 0.18);
+
+  /* 动效 */
+  --duration-fast: 120ms;
+  --duration-base: 220ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+}
+
+/* 深色：跟随系统；稿里用 data-theme 强制（截图可复现） */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --color-bg: #111318;
+    --color-surface: #1B1E24;
+    --color-surface-muted: #252930;
+    --color-border: #2E333C;
+    --color-border-strong: #4C5260;
+    --color-text: #E6E8EE;
+    --color-text-muted: #A9AFBC;
+    --color-accent: #9FB7FF;
+    --color-accent-strong: #C9D6FF;
+    --color-accent-container: #24345C;
+    --color-text-on-accent: #0E2560;
+    --color-verified: #7FD6A0;
+    --color-verified-container: #17382A;
+    --color-wip: #F2C477;
+    --color-wip-container: #45320F;
+    --color-untested: #B4BAC6;
+    --color-untested-container: #2C3039;
+    --color-danger: #FFB4AB;
+    --color-danger-container: #4A1F1C;
+    --color-scrim: rgba(0, 0, 0, 0.64);
+    --color-code-bg: #0B0D11;
+    --color-code-text: #C9D1E0;
+    --color-guest-bg: #0B0D11;
+    --color-guest-tile: #A9AFBC;
+    --color-guest-tile-label: #7A8293;
+    --shadow-1: 0 8px 24px rgba(0, 0, 0, 0.48);
+  }
+}
+[data-theme="dark"] {
+  --color-bg: #111318;
+  --color-surface: #1B1E24;
+  --color-surface-muted: #252930;
+  --color-border: #2E333C;
+  --color-border-strong: #4C5260;
+  --color-text: #E6E8EE;
+  --color-text-muted: #A9AFBC;
+  --color-accent: #9FB7FF;
+  --color-accent-strong: #C9D6FF;
+  --color-accent-container: #24345C;
+  --color-text-on-accent: #0E2560;
+  --color-verified: #7FD6A0;
+  --color-verified-container: #17382A;
+  --color-wip: #F2C477;
+  --color-wip-container: #45320F;
+  --color-untested: #B4BAC6;
+  --color-untested-container: #2C3039;
+  --color-danger: #FFB4AB;
+  --color-danger-container: #4A1F1C;
+  --color-scrim: rgba(0, 0, 0, 0.64);
+  --color-code-bg: #0B0D11;
+  --color-code-text: #C9D1E0;
+  --color-guest-bg: #0B0D11;
+  --color-guest-tile: #A9AFBC;
+  --color-guest-tile-label: #7A8293;
+  --shadow-1: 0 8px 24px rgba(0, 0, 0, 0.48);
+}

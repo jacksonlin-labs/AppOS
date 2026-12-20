@@ -1,0 +1,1733 @@
+file	origin	license	evidence
+lib/clang/19/include/__stdarg___gnuc_va_list.h	ndk:clang	Apache-2.0 WITH LLVM-exception	file header
+lib/clang/19/include/__stdarg___va_copy.h	ndk:clang	Apache-2.0 WITH LLVM-exception	file header
+lib/clang/19/include/__stdarg_va_arg.h	ndk:clang	Apache-2.0 WITH LLVM-exception	file header
+lib/clang/19/include/__stdarg_va_copy.h	ndk:clang	Apache-2.0 WITH LLVM-exception	file header
+lib/clang/19/include/__stdarg_va_list.h	ndk:clang	Apache-2.0 WITH LLVM-exception	file header
+lib/clang/19/include/__stddef_max_align_t.h	ndk:clang	Apache-2.0 WITH LLVM-exception	file header
+lib/clang/19/include/__stddef_null.h	ndk:clang	Apache-2.0 WITH LLVM-exception	file header
+lib/clang/19/include/__stddef_nullptr_t.h	ndk:clang	Apache-2.0 WITH LLVM-exception	file header
+lib/clang/19/include/__stddef_offsetof.h	ndk:clang	Apache-2.0 WITH LLVM-exception	file header
+lib/clang/19/include/__stddef_ptrdiff_t.h	ndk:clang	Apache-2.0 WITH LLVM-exception	file header
+lib/clang/19/include/__stddef_size_t.h	ndk:clang	Apache-2.0 WITH LLVM-exception	file header
+lib/clang/19/include/__stddef_wchar_t.h	ndk:clang	Apache-2.0 WITH LLVM-exception	file header
+lib/clang/19/include/float.h	ndk:clang	Apache-2.0 WITH LLVM-exception	file header
+lib/clang/19/include/inttypes.h	ndk:clang	Apache-2.0 WITH LLVM-exception	file header
+lib/clang/19/include/limits.h	ndk:clang	Apache-2.0 WITH LLVM-exception	file header
+lib/clang/19/include/stdalign.h	ndk:clang	Apache-2.0 WITH LLVM-exception	file header
+lib/clang/19/include/stdarg.h	ndk:clang	Apache-2.0 WITH LLVM-exception	file header
+lib/clang/19/include/stdbool.h	ndk:clang	Apache-2.0 WITH LLVM-exception	file header
+lib/clang/19/include/stddef.h	ndk:clang	Apache-2.0 WITH LLVM-exception	file header
+lib/clang/19/include/stdint.h	ndk:clang	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/aarch64-linux-android/asm/bitsperlong.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/aarch64-linux-android/asm/errno.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/aarch64-linux-android/asm/fcntl.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/aarch64-linux-android/asm/ioctl.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/aarch64-linux-android/asm/ioctls.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/aarch64-linux-android/asm/mman.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/aarch64-linux-android/asm/posix_types.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/aarch64-linux-android/asm/resource.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/aarch64-linux-android/asm/sigcontext.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/aarch64-linux-android/asm/siginfo.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/aarch64-linux-android/asm/signal.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/aarch64-linux-android/asm/socket.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/aarch64-linux-android/asm/sockios.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/aarch64-linux-android/asm/sve_context.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/aarch64-linux-android/asm/termbits.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/aarch64-linux-android/asm/termios.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/aarch64-linux-android/asm/types.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/alloca.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/android/api-level.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/android/data_space.h	ndk:sysroot	Apache-2.0	file header
+sysroot/usr/include/android/hardware_buffer.h	ndk:sysroot	Apache-2.0	file header
+sysroot/usr/include/android/legacy_stdlib_inlines.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/android/legacy_unistd_inlines.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/android/log.h	ndk:sysroot	Apache-2.0	file header
+sysroot/usr/include/android/native_window.h	ndk:sysroot	Apache-2.0	file header
+sysroot/usr/include/android/ndk-version.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/android/rect.h	ndk:sysroot	Apache-2.0	file header
+sysroot/usr/include/android/versioning.h	ndk:sysroot	Apache-2.0	file header
+sysroot/usr/include/asm-generic/bitsperlong.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/asm-generic/errno-base.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/asm-generic/errno.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/asm-generic/fcntl.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/asm-generic/hugetlb_encode.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/asm-generic/int-ll64.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/asm-generic/ioctl.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/asm-generic/ioctls.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/asm-generic/mman-common.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/asm-generic/mman.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/asm-generic/posix_types.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/asm-generic/resource.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/asm-generic/siginfo.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/asm-generic/signal-defs.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/asm-generic/signal.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/asm-generic/socket.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/asm-generic/sockios.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/asm-generic/termbits-common.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/asm-generic/termbits.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/asm-generic/termios.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/asm-generic/types.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/assert.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/bits/bionic_multibyte_result.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/bits/fcntl.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/bits/flock.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/bits/flock64.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/bits/fortify/fcntl.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/bits/fortify/socket.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/bits/fortify/stat.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/bits/fortify/stdio.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/bits/fortify/stdlib.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/bits/fortify/string.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/bits/fortify/strings.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/bits/fortify/unistd.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/bits/getentropy.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/bits/getopt.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/bits/ioctl.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/bits/lockf.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/bits/mbstate_t.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/bits/page_size.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/bits/posix_limits.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/bits/pthread_types.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/bits/sa_family_t.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/bits/seek_constants.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/bits/signal_types.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/bits/sockaddr_storage.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/bits/strcasecmp.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/bits/sysconf.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/bits/timespec.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/bits/wait.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/bits/wchar_limits.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/bits/wctype.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/c++/v1/__algorithm/adjacent_find.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/all_of.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/any_of.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/binary_search.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/clamp.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/comp.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/comp_ref_type.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/copy.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/copy_backward.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/copy_if.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/copy_move_common.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/copy_n.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/count.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/count_if.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/equal.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/equal_range.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/fill.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/fill_n.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/find.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/find_end.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/find_first_of.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/find_if.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/find_if_not.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/find_segment_if.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/fold.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/for_each.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/for_each_n.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/for_each_segment.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/generate.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/generate_n.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/half_positive.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/in_found_result.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/in_fun_result.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/in_in_out_result.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/in_in_result.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/in_out_out_result.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/in_out_result.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/includes.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/inplace_merge.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/is_heap.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/is_heap_until.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/is_partitioned.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/is_permutation.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/is_sorted.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/is_sorted_until.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/iter_swap.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/iterator_operations.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/lexicographical_compare.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/lexicographical_compare_three_way.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/lower_bound.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/make_heap.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/make_projected.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/max.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/max_element.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/merge.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/min.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/min_element.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/min_max_result.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/minmax.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/minmax_element.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/mismatch.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/move.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/move_backward.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/next_permutation.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/none_of.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/nth_element.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/partial_sort.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/partial_sort_copy.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/partition.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/partition_copy.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/partition_point.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/pop_heap.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/prev_permutation.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/pstl_any_all_none_of.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/pstl_backend.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/pstl_backends/cpu_backend.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/pstl_backends/cpu_backends/any_of.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/pstl_backends/cpu_backends/backend.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/pstl_backends/cpu_backends/fill.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/pstl_backends/cpu_backends/find_if.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/pstl_backends/cpu_backends/for_each.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/pstl_backends/cpu_backends/merge.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/pstl_backends/cpu_backends/stable_sort.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/pstl_backends/cpu_backends/thread.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/pstl_backends/cpu_backends/transform.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/pstl_backends/cpu_backends/transform_reduce.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/pstl_copy.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/pstl_count.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/pstl_equal.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/pstl_fill.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/pstl_find.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/pstl_for_each.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/pstl_frontend_dispatch.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/pstl_generate.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/pstl_is_partitioned.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/pstl_merge.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/pstl_move.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/pstl_replace.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/pstl_rotate_copy.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/pstl_sort.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/pstl_stable_sort.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/pstl_transform.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/push_heap.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_adjacent_find.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_all_of.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_any_of.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_binary_search.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_clamp.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_contains.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_contains_subrange.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_copy.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_copy_backward.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_copy_if.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_copy_n.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_count.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_count_if.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_ends_with.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_equal.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_equal_range.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_fill.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_fill_n.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_find.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_find_end.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_find_first_of.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_find_if.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_find_if_not.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_for_each.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_for_each_n.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_generate.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_generate_n.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_includes.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_inplace_merge.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_is_heap.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_is_heap_until.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_is_partitioned.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_is_permutation.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_is_sorted.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_is_sorted_until.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_iterator_concept.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_lexicographical_compare.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_lower_bound.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_make_heap.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_max.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_max_element.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_merge.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_min.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_min_element.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_minmax.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_minmax_element.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_mismatch.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_move.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_move_backward.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_next_permutation.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_none_of.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_nth_element.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_partial_sort.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_partial_sort_copy.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_partition.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_partition_copy.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_partition_point.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_pop_heap.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_prev_permutation.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_push_heap.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_remove.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_remove_copy.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_remove_copy_if.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_remove_if.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_replace.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_replace_copy.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_replace_copy_if.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_replace_if.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_reverse.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_reverse_copy.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_rotate.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_rotate_copy.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_sample.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_search.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_search_n.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_set_difference.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_set_intersection.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_set_symmetric_difference.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_set_union.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_shuffle.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_sort.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_sort_heap.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_stable_partition.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_stable_sort.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_starts_with.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_swap_ranges.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_transform.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_unique.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_unique_copy.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/ranges_upper_bound.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/remove.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/remove_copy.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/remove_copy_if.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/remove_if.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/replace.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/replace_copy.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/replace_copy_if.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/replace_if.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/reverse.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/reverse_copy.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/rotate.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/rotate_copy.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/sample.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/search.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/search_n.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/set_difference.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/set_intersection.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/set_symmetric_difference.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/set_union.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/shift_left.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/shift_right.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/shuffle.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/sift_down.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/sort.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/sort_heap.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/stable_partition.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/stable_sort.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/swap_ranges.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/three_way_comp_ref_type.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/transform.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/uniform_random_bit_generator_adaptor.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/unique.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/unique_copy.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/unwrap_iter.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/unwrap_range.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__algorithm/upper_bound.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__assert	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__assertion_handler	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__atomic/aliases.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__atomic/atomic.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__atomic/atomic_base.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__atomic/atomic_flag.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__atomic/atomic_init.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__atomic/atomic_lock_free.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__atomic/atomic_sync.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__atomic/check_memory_order.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__atomic/contention_t.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__atomic/cxx_atomic_impl.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__atomic/fence.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__atomic/is_always_lock_free.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__atomic/kill_dependency.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__atomic/memory_order.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__availability	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__bit/bit_cast.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__bit/bit_ceil.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__bit/bit_floor.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__bit/bit_log2.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__bit/bit_width.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__bit/blsr.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__bit/byteswap.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__bit/countl.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__bit/countr.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__bit/endian.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__bit/has_single_bit.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__bit/invert_if.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__bit/popcount.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__bit/rotate.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__bit_reference	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__charconv/chars_format.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__charconv/from_chars_integral.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__charconv/from_chars_result.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__charconv/tables.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__charconv/to_chars.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__charconv/to_chars_base_10.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__charconv/to_chars_floating_point.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__charconv/to_chars_integral.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__charconv/to_chars_result.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__charconv/traits.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__chrono/calendar.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__chrono/concepts.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__chrono/convert_to_timespec.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__chrono/convert_to_tm.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__chrono/day.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__chrono/duration.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__chrono/file_clock.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__chrono/hh_mm_ss.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__chrono/high_resolution_clock.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__chrono/literals.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__chrono/month.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__chrono/month_weekday.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__chrono/monthday.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__chrono/statically_widen.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__chrono/steady_clock.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__chrono/system_clock.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__chrono/time_point.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__chrono/weekday.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__chrono/year.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__chrono/year_month.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__chrono/year_month_day.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__chrono/year_month_weekday.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__compare/common_comparison_category.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__compare/compare_partial_order_fallback.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__compare/compare_strong_order_fallback.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__compare/compare_three_way.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__compare/compare_three_way_result.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__compare/compare_weak_order_fallback.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__compare/is_eq.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__compare/ordering.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__compare/partial_order.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__compare/strong_order.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__compare/synth_three_way.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__compare/three_way_comparable.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__compare/weak_order.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__concepts/arithmetic.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__concepts/assignable.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__concepts/boolean_testable.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__concepts/class_or_enum.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__concepts/common_reference_with.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__concepts/common_with.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__concepts/constructible.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__concepts/convertible_to.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__concepts/copyable.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__concepts/derived_from.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__concepts/destructible.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__concepts/different_from.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__concepts/equality_comparable.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__concepts/invocable.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__concepts/movable.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__concepts/predicate.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__concepts/regular.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__concepts/relation.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__concepts/same_as.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__concepts/semiregular.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__concepts/swappable.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__concepts/totally_ordered.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__condition_variable/condition_variable.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__config	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__config_site	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__debug_utils/randomize_range.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__debug_utils/strict_weak_ordering_check.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__exception/exception.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__exception/exception_ptr.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__exception/nested_exception.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__exception/operations.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__exception/terminate.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__filesystem/copy_options.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__filesystem/directory_entry.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__filesystem/directory_iterator.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__filesystem/directory_options.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__filesystem/file_status.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__filesystem/file_time_type.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__filesystem/file_type.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__filesystem/filesystem_error.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__filesystem/operations.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__filesystem/path.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__filesystem/path_iterator.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__filesystem/perm_options.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__filesystem/perms.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__filesystem/recursive_directory_iterator.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__filesystem/space_info.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__filesystem/u8path.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__format/buffer.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__format/concepts.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__format/container_adaptor.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__format/enable_insertable.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__format/escaped_output_table.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__format/extended_grapheme_cluster_table.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__format/format_arg.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__format/format_arg_store.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__format/format_args.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__format/format_context.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__format/format_error.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__format/format_functions.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__format/format_parse_context.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__format/format_string.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__format/format_to_n_result.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__format/formatter.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__format/formatter_bool.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__format/formatter_char.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__format/formatter_floating_point.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__format/formatter_integer.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__format/formatter_integral.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__format/formatter_output.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__format/formatter_pointer.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__format/formatter_string.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__format/formatter_tuple.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__format/parser_std_format_spec.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__format/range_default_formatter.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__format/range_formatter.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__format/unicode.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__format/width_estimation_table.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__format/write_escaped.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__functional/binary_function.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__functional/binary_negate.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__functional/bind.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__functional/bind_back.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__functional/bind_front.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__functional/binder1st.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__functional/binder2nd.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__functional/boyer_moore_searcher.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__functional/compose.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__functional/default_searcher.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__functional/function.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__functional/hash.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__functional/identity.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__functional/invoke.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__functional/is_transparent.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__functional/mem_fn.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__functional/mem_fun_ref.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__functional/not_fn.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__functional/operations.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__functional/perfect_forward.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__functional/pointer_to_binary_function.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__functional/pointer_to_unary_function.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__functional/ranges_operations.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__functional/reference_wrapper.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__functional/unary_function.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__functional/unary_negate.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__functional/weak_result_type.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__fwd/array.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__fwd/bit_reference.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__fwd/complex.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__fwd/format.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__fwd/fstream.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__fwd/functional.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__fwd/ios.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__fwd/istream.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__fwd/memory_resource.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__fwd/ostream.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__fwd/pair.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__fwd/sstream.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__fwd/streambuf.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__fwd/string.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__fwd/string_view.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__fwd/subrange.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__fwd/tuple.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__hash_table	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__ios/fpos.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__iterator/access.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__iterator/advance.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__iterator/back_insert_iterator.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__iterator/bounded_iter.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__iterator/common_iterator.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__iterator/concepts.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__iterator/counted_iterator.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__iterator/cpp17_iterator_concepts.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__iterator/data.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__iterator/default_sentinel.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__iterator/distance.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__iterator/empty.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__iterator/erase_if_container.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__iterator/front_insert_iterator.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__iterator/incrementable_traits.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__iterator/indirectly_comparable.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__iterator/insert_iterator.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__iterator/istream_iterator.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__iterator/istreambuf_iterator.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__iterator/iter_move.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__iterator/iter_swap.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__iterator/iterator.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__iterator/iterator_traits.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__iterator/mergeable.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__iterator/move_iterator.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__iterator/move_sentinel.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__iterator/next.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__iterator/ostream_iterator.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__iterator/ostreambuf_iterator.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__iterator/permutable.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__iterator/prev.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__iterator/projected.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__iterator/ranges_iterator_traits.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__iterator/readable_traits.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__iterator/reverse_access.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__iterator/reverse_iterator.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__iterator/segmented_iterator.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__iterator/size.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__iterator/sortable.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__iterator/unreachable_sentinel.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__iterator/wrap_iter.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__locale	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__locale_dir/locale_base_api.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__locale_dir/locale_base_api/android.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__locale_dir/locale_base_api/bsd_locale_fallbacks.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__locale_dir/locale_base_api/locale_guard.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__math/abs.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__math/copysign.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__math/error_functions.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__math/exponential_functions.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__math/fdim.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__math/fma.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__math/gamma.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__math/hyperbolic_functions.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__math/hypot.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__math/inverse_hyperbolic_functions.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__math/inverse_trigonometric_functions.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__math/logarithms.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__math/min_max.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__math/modulo.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__math/remainder.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__math/roots.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__math/rounding_functions.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__math/traits.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__math/trigonometric_functions.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__mbstate_t.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__memory/addressof.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__memory/align.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__memory/allocate_at_least.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__memory/allocation_guard.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__memory/allocator.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__memory/allocator_arg_t.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__memory/allocator_destructor.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__memory/allocator_traits.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__memory/assume_aligned.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__memory/auto_ptr.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__memory/builtin_new_allocator.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__memory/compressed_pair.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__memory/concepts.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__memory/construct_at.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__memory/destruct_n.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__memory/pointer_traits.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__memory/ranges_construct_at.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__memory/ranges_uninitialized_algorithms.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__memory/raw_storage_iterator.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__memory/shared_ptr.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__memory/swap_allocator.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__memory/temp_value.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__memory/temporary_buffer.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__memory/uninitialized_algorithms.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__memory/unique_ptr.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__memory/uses_allocator.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__memory/uses_allocator_construction.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__memory/voidify.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__memory_resource/memory_resource.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__memory_resource/polymorphic_allocator.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__mutex/lock_guard.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__mutex/mutex.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__mutex/once_flag.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__mutex/tag_types.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__mutex/unique_lock.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__node_handle	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__numeric/accumulate.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__numeric/adjacent_difference.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__numeric/exclusive_scan.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__numeric/gcd_lcm.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__numeric/inclusive_scan.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__numeric/inner_product.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__numeric/iota.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__numeric/midpoint.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__numeric/partial_sum.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__numeric/pstl_reduce.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__numeric/pstl_transform_reduce.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__numeric/reduce.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__numeric/saturation_arithmetic.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__numeric/transform_exclusive_scan.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__numeric/transform_inclusive_scan.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__numeric/transform_reduce.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__random/is_valid.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__random/log2.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__random/uniform_int_distribution.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__random/uniform_random_bit_generator.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__ranges/access.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__ranges/concepts.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__ranges/container_compatible_range.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__ranges/dangling.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__ranges/data.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__ranges/empty.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__ranges/enable_borrowed_range.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__ranges/enable_view.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__ranges/from_range.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__ranges/movable_box.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__ranges/ref_view.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__ranges/size.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__ranges/subrange.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__ranges/view_interface.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__split_buffer	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__std_mbstate_t.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__stop_token/atomic_unique_lock.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__stop_token/intrusive_list_view.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__stop_token/intrusive_shared_ptr.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__stop_token/stop_callback.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__stop_token/stop_source.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__stop_token/stop_state.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__stop_token/stop_token.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__string/char_traits.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__string/constexpr_c_functions.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__string/extern_template_lists.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__system_error/errc.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__system_error/error_category.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__system_error/error_code.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__system_error/error_condition.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__system_error/system_error.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__thread/formatter.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__thread/id.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__thread/jthread.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__thread/poll_with_backoff.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__thread/support.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__thread/support/pthread.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__thread/this_thread.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__thread/thread.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__tree	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__tuple/find_index.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__tuple/make_tuple_types.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__tuple/pair_like.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__tuple/sfinae_helpers.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__tuple/tuple_element.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__tuple/tuple_indices.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__tuple/tuple_like.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__tuple/tuple_like_ext.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__tuple/tuple_size.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__tuple/tuple_types.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/add_const.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/add_cv.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/add_lvalue_reference.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/add_pointer.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/add_rvalue_reference.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/add_volatile.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/aligned_storage.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/aligned_union.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/alignment_of.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/apply_cv.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/can_extract_key.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/common_reference.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/common_type.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/conditional.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/conjunction.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/copy_cv.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/copy_cvref.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/datasizeof.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/decay.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/dependent_type.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/disjunction.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/enable_if.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/extent.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/has_unique_object_representation.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/has_virtual_destructor.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/integral_constant.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/invoke.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_abstract.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_aggregate.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_allocator.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_always_bitcastable.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_arithmetic.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_array.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_assignable.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_base_of.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_bounded_array.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_callable.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_char_like_type.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_class.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_compound.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_const.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_constant_evaluated.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_constructible.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_convertible.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_copy_assignable.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_copy_constructible.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_core_convertible.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_default_constructible.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_destructible.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_empty.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_enum.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_equality_comparable.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_execution_policy.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_final.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_floating_point.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_function.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_fundamental.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_implicitly_default_constructible.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_integral.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_literal_type.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_member_function_pointer.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_member_object_pointer.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_member_pointer.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_move_assignable.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_move_constructible.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_nothrow_assignable.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_nothrow_constructible.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_nothrow_convertible.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_nothrow_copy_assignable.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_nothrow_copy_constructible.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_nothrow_default_constructible.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_nothrow_destructible.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_nothrow_move_assignable.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_nothrow_move_constructible.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_null_pointer.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_object.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_pod.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_pointer.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_polymorphic.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_primary_template.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_reference.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_reference_wrapper.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_referenceable.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_same.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_scalar.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_scoped_enum.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_signed.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_signed_integer.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_specialization.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_standard_layout.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_swappable.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_trivial.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_trivially_assignable.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_trivially_constructible.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_trivially_copy_assignable.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_trivially_copy_constructible.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_trivially_copyable.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_trivially_default_constructible.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_trivially_destructible.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_trivially_lexicographically_comparable.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_trivially_move_assignable.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_trivially_move_constructible.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_trivially_relocatable.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_unbounded_array.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_union.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_unsigned.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_unsigned_integer.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_valid_expansion.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_void.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/is_volatile.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/lazy.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/make_32_64_or_128_bit.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/make_const_lvalue_ref.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/make_signed.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/make_unsigned.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/maybe_const.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/nat.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/negation.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/noexcept_move_assign_container.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/operation_traits.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/promote.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/rank.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/remove_all_extents.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/remove_const.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/remove_const_ref.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/remove_cv.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/remove_cvref.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/remove_extent.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/remove_pointer.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/remove_reference.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/remove_volatile.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/result_of.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/strip_signature.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/type_identity.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/type_list.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/underlying_type.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/unwrap_ref.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__type_traits/void_t.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__undef_macros	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__utility/as_const.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__utility/as_lvalue.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__utility/auto_cast.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__utility/cmp.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__utility/convert_to_integral.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__utility/declval.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__utility/empty.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__utility/exception_guard.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__utility/exchange.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__utility/forward.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__utility/forward_like.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__utility/in_place.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__utility/integer_sequence.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__utility/is_pointer_in_range.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__utility/move.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__utility/no_destroy.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__utility/pair.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__utility/piecewise_construct.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__utility/priority_tag.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__utility/rel_ops.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__utility/swap.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__utility/to_underlying.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__utility/unreachable.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__variant/monostate.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/__verbose_abort	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/algorithm	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/array	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/atomic	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/bit	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/bitset	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/cassert	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/cctype	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/cerrno	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/cfloat	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/charconv	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/chrono	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/cinttypes	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/climits	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/clocale	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/cmath	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/compare	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/concepts	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/condition_variable	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/cstdarg	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/cstddef	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/cstdint	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/cstdio	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/cstdlib	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/cstring	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/ctime	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/ctype.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/cwchar	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/cwctype	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/deque	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/errno.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/exception	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/execution	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/filesystem	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/float.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/format	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/forward_list	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/fstream	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/functional	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/future	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/initializer_list	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/inttypes.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/iomanip	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/ios	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/iosfwd	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/istream	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/iterator	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/limits	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/list	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/locale	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/locale.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/map	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/math.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/memory	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/mutex	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/new	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/numeric	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/optional	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/ostream	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/print	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/queue	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/ratio	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/set	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/sstream	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/stack	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/stdbool.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/stddef.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/stdexcept	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/stdint.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/stdio.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/stdlib.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/streambuf	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/string	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/string.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/string_view	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/system_error	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/thread	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/tuple	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/type_traits	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/typeinfo	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/unordered_map	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/unordered_set	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/utility	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/variant	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/vector	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/version	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/wchar.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/c++/v1/wctype.h	ndk:sysroot	Apache-2.0 WITH LLVM-exception	file header
+sysroot/usr/include/ctype.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/dirent.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/dlfcn.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/errno.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/fcntl.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/features.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/inttypes.h	ndk:sysroot	ISC	file header
+sysroot/usr/include/limits.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/linux/compiler.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/linux/compiler_types.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/linux/errno.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/linux/fadvise.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/linux/falloc.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/linux/fcntl.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/linux/ioctl.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/linux/limits.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/linux/memfd.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/linux/mman.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/linux/openat2.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/linux/posix_types.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/linux/resource.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/linux/sched.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/linux/sched/types.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/linux/signal.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/linux/socket.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/linux/sockios.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/linux/stat.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/linux/stddef.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/linux/termios.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/linux/time.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/linux/time_types.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/linux/tty.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/linux/types.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/linux/udmabuf.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/linux/uio.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/linux/un.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/linux/wait.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/locale.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/malloc.h	ndk:sysroot	Apache-2.0	file header
+sysroot/usr/include/math.h	ndk:sysroot	ISC	file header
+sysroot/usr/include/memory.h	ndk:sysroot	BSD/Apache (bionic NOTICE)	NDK sysroot (directory)
+sysroot/usr/include/pthread.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/sched.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/signal.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/stdint.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/stdio.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/stdlib.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/string.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/strings.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/sys/cdefs.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/sys/ioctl.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/sys/mman.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/sys/resource.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/sys/select.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/sys/socket.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/sys/stat.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/sys/time.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/sys/types.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/sys/ucontext.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/sys/uio.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/sys/un.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/sys/user.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/sys/utsname.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/time.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/unistd.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/wchar.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/wctype.h	ndk:sysroot	BSD	file header
+sysroot/usr/include/xlocale.h	ndk:sysroot	BSD	file header
+gfxstream/common/base/AlignedBuf.cpp	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/CpuTime.cpp	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/FileUtils.cpp	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/MessageChannel.cpp	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/PathUtils.cpp	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/SharedMemory_posix.cpp	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/StringFormat.cpp	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/System.cpp	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/Thread_pthread.cpp	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/Tracing.cpp	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/UdmabufCreator_linux.cpp	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/include/gfxstream/AlignedBuf.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/include/gfxstream/Allocator.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/include/gfxstream/ArraySize.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/include/gfxstream/AsyncResult.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/include/gfxstream/BumpPool.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/include/gfxstream/Compiler.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/include/gfxstream/CpuTime.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/include/gfxstream/EintrWrapper.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/include/gfxstream/EnumFlags.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/include/gfxstream/EventNotificationSupport.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/include/gfxstream/LruCache.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/include/gfxstream/Macros.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/include/gfxstream/ManagedDescriptor.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/include/gfxstream/MruCache.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/include/gfxstream/Optional.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/include/gfxstream/StringFormat.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/include/gfxstream/ThreadAnnotations.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/include/gfxstream/Tracing.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/include/gfxstream/TypeTraits.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/include/gfxstream/c_header.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/include/gfxstream/containers/EntityManager.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/include/gfxstream/containers/HybridComponentManager.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/include/gfxstream/containers/HybridEntityManager.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/include/gfxstream/containers/Lookup.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/include/gfxstream/containers/StaticMap.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/include/gfxstream/export.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/include/gfxstream/files/PathUtils.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/include/gfxstream/memory/SharedMemory.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/include/gfxstream/memory/UdmabufCreator.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/include/gfxstream/misc/FileUtils.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/include/gfxstream/misc/StringUtils.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/include/gfxstream/msvc.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/include/gfxstream/synchronization/ConditionVariable.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/include/gfxstream/synchronization/Lock.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/include/gfxstream/synchronization/MessageChannel.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/include/gfxstream/system/System.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/include/gfxstream/threads/Thread.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/include/gfxstream/threads/ThreadPool.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/include/gfxstream/threads/Types.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/base/include/gfxstream/threads/WorkerThread.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/build_info/build_info.cpp	gfxstream:common	Apache-2.0	file header
+gfxstream/common/build_info/include/gfxstream/common/build_info.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/etc/etc.cpp	gfxstream:common	Apache-2.0	file header
+gfxstream/common/etc/include/gfxstream/etc.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/logging/include/gfxstream/common/logging.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/logging/logging.cpp	gfxstream:common	Apache-2.0	file header
+gfxstream/common/utils/include/gfxstream/CancelableFuture.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/utils/include/gfxstream/strings.h	gfxstream:common	Apache-2.0	file header
+gfxstream/common/utils/strings.cpp	gfxstream:common	Apache-2.0	file header
+gfxstream/host/address_space/address_space_device.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/address_space/address_space_graphics.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/address_space/include/gfxstream/host/address_space.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/address_space/include/gfxstream/host/address_space_device.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/address_space/include/gfxstream/host/address_space_graphics.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/address_space/include/gfxstream/host/address_space_graphics_types.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/address_space/include/gfxstream/host/address_space_service.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/address_space/include/gfxstream/host/ring_buffer.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/address_space/include/gfxstream/host/sub_allocator.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/address_space/ring_buffer.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/address_space/sub_allocator.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/buffer.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/buffer.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/channel_stream.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/channel_stream.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/color_buffer.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/color_buffer.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/address_space_operations.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/display_operations.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/display_surface.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/display_surface_user.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/dma_device.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/external_object_manager.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/file_stream.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/graphics_driver_lock.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/guest_operations.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/hwc2.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/include/gfxstream/host/address_space_operations.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/include/gfxstream/host/buffer_queue.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/include/gfxstream/host/color_buffer_interface.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/include/gfxstream/host/compositor.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/include/gfxstream/host/display.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/include/gfxstream/host/display_operations.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/include/gfxstream/host/display_surface.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/include/gfxstream/host/display_surface_user.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/include/gfxstream/host/dma_device.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/include/gfxstream/host/driver_info.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/include/gfxstream/host/external_object_manager.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/include/gfxstream/host/file_stream.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/include/gfxstream/host/framework_formats.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/include/gfxstream/host/gfxstream_format.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/include/gfxstream/host/gl_enums.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/include/gfxstream/host/global_state.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/include/gfxstream/host/graphics_driver_lock.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/include/gfxstream/host/guest_operations.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/include/gfxstream/host/handle.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/include/gfxstream/host/hwc2.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/include/gfxstream/host/lazy_snapshot_object.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/include/gfxstream/host/mem_stream.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/include/gfxstream/host/post_commands.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/include/gfxstream/host/post_worker.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/include/gfxstream/host/process_resources.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/include/gfxstream/host/readback_worker.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/include/gfxstream/host/renderer_operations.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/include/gfxstream/host/stream_utils.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/include/gfxstream/host/sync_device.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/include/gfxstream/host/vk_enums.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/include/gfxstream/host/vm_operations.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/include/gfxstream/host/window_operations.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/mem_stream.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/post_worker.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/renderer_operations.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/stream_utils.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/sync_device.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/vm_operations.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/common/window_operations.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/compressed_textures/astc_cpu_decompressor_noop.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/compressed_textures/include/gfxstream/host/astc_cpu_decompressor.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/decoder_common/ChecksumCalculator.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/decoder_common/ChecksumCalculatorThreadInfo.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/decoder_common/glUtils.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/decoder_common/include/gfxstream/host/ChecksumCalculator.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/decoder_common/include/gfxstream/host/ChecksumCalculatorThreadInfo.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/decoder_common/include/gfxstream/host/GLDecoderContextData.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/decoder_common/include/gfxstream/host/GfxApiLogger.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/decoder_common/include/gfxstream/host/ProtocolUtils.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/decoder_common/include/gfxstream/host/X11Support.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/decoder_common/include/gfxstream/host/glUtils.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/decoder_common/include/gfxstream/host/gl_base_types.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/features/features.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/features/include/gfxstream/host/features.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/frame_buffer.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/frame_buffer.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/EGLDispatch.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/GLESv1Dispatch.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/GLESv2Dispatch.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/OpenGLDispatchLoader.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/StaticDispatch.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/gles1_stubbed_in_translator_namespace.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/gles2_stubbed_in_translator_namespace.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/include/OpenGLESDispatch/DispatchTables.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/include/OpenGLESDispatch/EGLDispatch.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/include/OpenGLESDispatch/GLESv1Dispatch.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/include/OpenGLESDispatch/GLESv2Dispatch.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/include/OpenGLESDispatch/OpenGLDispatchLoader.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/include/OpenGLESDispatch/RenderEGL_extensions_functions.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/include/OpenGLESDispatch/RenderEGL_extensions_static_translator_namespaced_header.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/include/OpenGLESDispatch/RenderEGL_functions.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/include/OpenGLESDispatch/RenderEGL_snapshot_functions.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/include/OpenGLESDispatch/RenderEGL_snapshot_static_translator_namespaced_header.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/include/OpenGLESDispatch/RenderEGL_static_translator_namespaced_header.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/include/OpenGLESDispatch/StaticDispatch.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/include/OpenGLESDispatch/gldefs.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/include/OpenGLESDispatch/gles12tr.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/include/OpenGLESDispatch/gles1_extensions_functions.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/include/OpenGLESDispatch/gles1_extensions_static_translator_namespaced_header.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/include/OpenGLESDispatch/gles1_only_functions.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/include/OpenGLESDispatch/gles1_only_static_translator_namespaced_header.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/include/OpenGLESDispatch/gles2_extensions_functions.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/include/OpenGLESDispatch/gles2_extensions_static_translator_namespaced_header.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/include/OpenGLESDispatch/gles2_only_functions.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/include/OpenGLESDispatch/gles2_only_static_translator_namespaced_header.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/include/OpenGLESDispatch/gles31_only_functions.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/include/OpenGLESDispatch/gles31_only_static_translator_namespaced_header.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/include/OpenGLESDispatch/gles32_only_functions.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/include/OpenGLESDispatch/gles32_only_static_translator_namespaced_header.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/include/OpenGLESDispatch/gles3_extensions_functions.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/include/OpenGLESDispatch/gles3_extensions_static_translator_namespaced_header.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/include/OpenGLESDispatch/gles3_only_functions.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/include/OpenGLESDispatch/gles3_only_static_translator_namespaced_header.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/include/OpenGLESDispatch/gles_common_for_gles1_static_translator_namespaced_header.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/include/OpenGLESDispatch/gles_common_for_gles2_static_translator_namespaced_header.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/include/OpenGLESDispatch/gles_common_functions.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/include/OpenGLESDispatch/gles_extensions_for_gles1_static_translator_namespaced_header.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/include/OpenGLESDispatch/gles_extensions_for_gles2_static_translator_namespaced_header.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/include/OpenGLESDispatch/gles_extensions_functions.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/OpenGLESDispatch/include/OpenGLESDispatch/gles_functions.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/buffer_gl.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/buffer_gl.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/color_buffer_gl.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/color_buffer_gl.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/compositor_gl.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/compositor_gl.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/context_helper.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/debug_gl.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/debug_gl.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/display_gl.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/display_gl.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/display_surface_gl.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/display_surface_gl.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/emulated_egl_config.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/emulated_egl_config.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/emulated_egl_context.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/emulated_egl_context.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/emulated_egl_fence_sync.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/emulated_egl_fence_sync.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/emulated_egl_image.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/emulated_egl_image.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/emulated_egl_window_surface.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/emulated_egl_window_surface.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/emulation_gl.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/emulation_gl.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/gles1_dec/gles1_dec.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/gles1_dec/gles1_dec.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/gles1_dec/gles1_opcodes.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/gles1_dec/gles1_server_context.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/gles1_dec/gles1_server_context.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/gles1_dec/gles1_server_proc.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/gles1_dec/gles1_types.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/gles1_dec/gles_v1_decoder.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/gles1_dec/gles_v1_decoder.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/gles2_dec/gles2_dec.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/gles2_dec/gles2_dec.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/gles2_dec/gles2_opcodes.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/gles2_dec/gles2_server_context.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/gles2_dec/gles2_server_context.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/gles2_dec/gles2_server_proc.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/gles2_dec/gles2_types.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/gles2_dec/gles_v2_decoder.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/gles2_dec/gles_v2_decoder.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/gles_version_detector.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/gles_version_detector.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/framebuffer_data.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/gl_background_loader.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/gl_dispatch.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/gl_utils.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/gles_buffer.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/gles_context.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/gles_pointer.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/gles_validate.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/include/common/framebuffer_data.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/include/common/gl_background_loader.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/include/common/gl_conversion_macros.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/include/common/gl_dispatch.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/include/common/gl_library.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/include/common/gl_snapshot_serializers.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/include/common/gl_utils.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/include/common/gles_buffer.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/include/common/gles_context.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/include/common/gles_macros.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/include/common/gles_pointer.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/include/common/gles_validate.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/include/common/named_object.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/include/common/object_data.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/include/common/object_name_space.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/include/common/palette_texture.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/include/common/range_manip.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/include/common/rgtc.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/include/common/saveable_texture.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/include/common/scoped_gl_state.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/include/common/share_group.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/include/common/texture_data.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/include/common/texture_utils.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/include/common/translator_ifaces.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/named_object.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/object_data.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/object_name_space.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/palette_texture.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/range_manip.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/rgtc.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/saveable_texture.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/scoped_gl_state.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/share_group.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/texture_data.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/common/texture_utils.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/egl/client_api_exts.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/egl/client_api_exts.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/egl/client_api_exts.in	gfxstream:host	Apache-2.0	inherited from LICENSE
+gfxstream/host/gl/glestranslator/egl/core_profile_configs.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/egl/core_profile_configs_linux.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/egl/egl_config.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/egl/egl_config.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/egl/egl_context.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/egl/egl_context.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/egl/egl_display.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/egl/egl_display.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/egl/egl_global_info.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/egl/egl_global_info.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/egl/egl_imp.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/egl/egl_os_api.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/egl/egl_os_api_egl.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/egl/egl_pbuffer_surface.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/egl/egl_pbuffer_surface.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/egl/egl_surface.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/egl/egl_surface.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/egl/egl_thread_info.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/egl/egl_thread_info.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/egl/egl_validate.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/egl/egl_validate.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/egl/egl_window_surface.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/egl/egl_window_surface.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/egl/shader_cache.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/egl/shader_cache.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/egl/thread_info.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/egl/thread_info.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/egl/x11_error_handler.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/gles_cm/core_profile_engine.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/gles_cm/core_profile_engine.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/gles_cm/core_profile_engine_shaders.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/gles_cm/gles_cm_context.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/gles_cm/gles_cm_context.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/gles_cm/gles_cm_imp.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/gles_cm/gles_cm_utils.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/gles_cm/gles_cm_utils.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/gles_cm/gles_cm_validate.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/gles_cm/gles_cm_validate.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/gles_v2/angle_shader_parser.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/gles_v2/angle_shader_parser.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/gles_v2/gles_v2_context.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/gles_v2/gles_v2_context.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/gles_v2/gles_v2_imp.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/gles_v2/gles_v2_validate.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/gles_v2/gles_v2_validate.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/gles_v2/gles_v30_imp.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/gles_v2/gles_v31_imp.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/gles_v2/gles_v32_imp.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/gles_v2/program_data.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/gles_v2/program_data.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/gles_v2/sampler_data.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/gles_v2/sampler_data.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/gles_v2/shader_parser.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/gles_v2/shader_parser.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/gles_v2/shader_validator.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/gles_v2/shader_validator.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/gles_v2/transform_feedback_data.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glestranslator/gles_v2/transform_feedback_data.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glsnapshot/gl_snapshot.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/glsnapshot/gl_snapshot.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/pixel_read_formats.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/pixel_read_formats.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/post_worker_gl.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/post_worker_gl.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/readback_worker_gl.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/readback_worker_gl.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/render_thread_info_gl.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/render_thread_info_gl.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/stale_ptr_registry.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/texture_draw.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/texture_draw.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/texture_resize.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/texture_resize.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/yuv_converter.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/gl/yuv_converter.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/include/gfxstream/virtio-gpu-gfxstream-renderer-unstable.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/include/gfxstream/virtio-gpu-gfxstream-renderer.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/include/render-utils/MediaNative.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/include/render-utils/RenderChannel.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/include/render-utils/RenderLib.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/include/render-utils/Renderer.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/include/render-utils/address_space_graphics_types.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/include/render-utils/address_space_operations.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/include/render-utils/display_operations.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/include/render-utils/dma_device.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/include/render-utils/gralloc_enums.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/include/render-utils/logging_operations.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/include/render-utils/render_api.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/include/render-utils/render_api_functions.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/include/render-utils/render_api_platform_types.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/include/render-utils/renderer_enums.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/include/render-utils/small_vector.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/include/render-utils/snapshot_operations.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/include/render-utils/stream.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/include/render-utils/sync_device.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/include/render-utils/virtio_gpu_ops.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/include/render-utils/vm_operations.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/include/render-utils/window_operations.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/iostream/include/gfxstream/host/iostream.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/library/include/gfxstream/shared_library.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/library/shared_library.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/native_window/include/gfxstream/host/native_sub_window.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/native_window/native_sub_window_android.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/read_buffer.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/read_buffer.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/renderControl_dec/renderControl_dec.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/renderControl_dec/renderControl_dec.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/renderControl_dec/renderControl_opcodes.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/renderControl_dec/renderControl_server_context.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/renderControl_dec/renderControl_server_context.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/renderControl_dec/renderControl_server_proc.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/renderControl_dec/renderControl_types.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/render_api.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/render_channel_impl.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/render_channel_impl.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/render_control.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/render_control.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/render_lib_impl.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/render_lib_impl.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/render_thread.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/render_thread.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/render_thread_info.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/render_thread_info.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/render_window.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/render_window.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/renderdoc/include/gfxstream/host/RenderDoc.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/renderer_impl.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/renderer_impl.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/ring_stream.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/ring_stream.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/sync_thread.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/sync_thread.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/tracing/include/gfxstream/host/tracing.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/tracing/tracing.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/virtgpu_gfxstream_protocol.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/virtio_gpu.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/virtio_gpu_context.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/virtio_gpu_context.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/virtio_gpu_format_utils.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/virtio_gpu_frontend.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/virtio_gpu_frontend.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/virtio_gpu_gfxstream_renderer.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/virtio_gpu_pipe.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/virtio_gpu_pipe.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/virtio_gpu_resource.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/virtio_gpu_resource.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/virtio_gpu_ring_blob.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/virtio_gpu_ring_blob.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/virtio_gpu_timelines.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/virtio_gpu_timelines.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vsync_thread.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vsync_thread.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/buffer_vk.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/buffer_vk.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/cereal/common/goldfish_vk_deepcopy.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/cereal/common/goldfish_vk_deepcopy.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/cereal/common/goldfish_vk_dispatch.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/cereal/common/goldfish_vk_dispatch.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/cereal/common/goldfish_vk_extension_structs.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/cereal/common/goldfish_vk_extension_structs.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/cereal/common/goldfish_vk_marshaling.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/cereal/common/goldfish_vk_marshaling.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/cereal/common/goldfish_vk_private_defs.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/cereal/common/goldfish_vk_reserved_marshaling.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/cereal/common/goldfish_vk_reserved_marshaling.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/cereal/common/goldfish_vk_supported_extensions.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/cereal/common/goldfish_vk_supported_extensions.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/cereal/common/goldfish_vk_transform.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/cereal/common/goldfish_vk_transform.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/cereal/common/vk_struct_id.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/color_buffer_vk.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/color_buffer_vk.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/compositor_fragment_shader.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/compositor_vertex_shader.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/compositor_vk.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/compositor_vk.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/debug_utils_helper.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/debug_utils_helper.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/dependency_graph.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/dependency_graph.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/device_lost_helper.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/device_lost_helper.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/device_op_tracker.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/device_op_tracker.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/display_surface_vk.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/display_surface_vk.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/display_vk.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/display_vk.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/emulated_textures/astc_texture.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/emulated_textures/astc_texture.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/emulated_textures/compressed_image_info.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/emulated_textures/compressed_image_info.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/emulated_textures/gpu_decompression_pipeline.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/emulated_textures/gpu_decompression_pipeline.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/emulated_textures/shaders/compiled/AstcToBc3_1D.inl	gfxstream:host	Apache-2.0	inherited from LICENSE
+gfxstream/host/vulkan/emulated_textures/shaders/compiled/AstcToBc3_2D.inl	gfxstream:host	Apache-2.0	inherited from LICENSE
+gfxstream/host/vulkan/emulated_textures/shaders/compiled/AstcToBc3_3D.inl	gfxstream:host	Apache-2.0	inherited from LICENSE
+gfxstream/host/vulkan/emulated_textures/shaders/compiled/AstcToRgb_1D.inl	gfxstream:host	Apache-2.0	inherited from LICENSE
+gfxstream/host/vulkan/emulated_textures/shaders/compiled/AstcToRgb_2D.inl	gfxstream:host	Apache-2.0	inherited from LICENSE
+gfxstream/host/vulkan/emulated_textures/shaders/compiled/AstcToRgb_3D.inl	gfxstream:host	Apache-2.0	inherited from LICENSE
+gfxstream/host/vulkan/emulated_textures/shaders/compiled/Astc_1D.inl	gfxstream:host	Apache-2.0	inherited from LICENSE
+gfxstream/host/vulkan/emulated_textures/shaders/compiled/Astc_2D.inl	gfxstream:host	Apache-2.0	inherited from LICENSE
+gfxstream/host/vulkan/emulated_textures/shaders/compiled/Astc_3D.inl	gfxstream:host	Apache-2.0	inherited from LICENSE
+gfxstream/host/vulkan/emulated_textures/shaders/compiled/EacR11Snorm_1D.inl	gfxstream:host	Apache-2.0	inherited from LICENSE
+gfxstream/host/vulkan/emulated_textures/shaders/compiled/EacR11Snorm_2D.inl	gfxstream:host	Apache-2.0	inherited from LICENSE
+gfxstream/host/vulkan/emulated_textures/shaders/compiled/EacR11Snorm_3D.inl	gfxstream:host	Apache-2.0	inherited from LICENSE
+gfxstream/host/vulkan/emulated_textures/shaders/compiled/EacR11Unorm_1D.inl	gfxstream:host	Apache-2.0	inherited from LICENSE
+gfxstream/host/vulkan/emulated_textures/shaders/compiled/EacR11Unorm_2D.inl	gfxstream:host	Apache-2.0	inherited from LICENSE
+gfxstream/host/vulkan/emulated_textures/shaders/compiled/EacR11Unorm_3D.inl	gfxstream:host	Apache-2.0	inherited from LICENSE
+gfxstream/host/vulkan/emulated_textures/shaders/compiled/EacRG11Snorm_1D.inl	gfxstream:host	Apache-2.0	inherited from LICENSE
+gfxstream/host/vulkan/emulated_textures/shaders/compiled/EacRG11Snorm_2D.inl	gfxstream:host	Apache-2.0	inherited from LICENSE
+gfxstream/host/vulkan/emulated_textures/shaders/compiled/EacRG11Snorm_3D.inl	gfxstream:host	Apache-2.0	inherited from LICENSE
+gfxstream/host/vulkan/emulated_textures/shaders/compiled/EacRG11Unorm_1D.inl	gfxstream:host	Apache-2.0	inherited from LICENSE
+gfxstream/host/vulkan/emulated_textures/shaders/compiled/EacRG11Unorm_2D.inl	gfxstream:host	Apache-2.0	inherited from LICENSE
+gfxstream/host/vulkan/emulated_textures/shaders/compiled/EacRG11Unorm_3D.inl	gfxstream:host	Apache-2.0	inherited from LICENSE
+gfxstream/host/vulkan/emulated_textures/shaders/compiled/Etc2RGB8_1D.inl	gfxstream:host	Apache-2.0	inherited from LICENSE
+gfxstream/host/vulkan/emulated_textures/shaders/compiled/Etc2RGB8_2D.inl	gfxstream:host	Apache-2.0	inherited from LICENSE
+gfxstream/host/vulkan/emulated_textures/shaders/compiled/Etc2RGB8_3D.inl	gfxstream:host	Apache-2.0	inherited from LICENSE
+gfxstream/host/vulkan/emulated_textures/shaders/compiled/Etc2RGBA8_1D.inl	gfxstream:host	Apache-2.0	inherited from LICENSE
+gfxstream/host/vulkan/emulated_textures/shaders/compiled/Etc2RGBA8_2D.inl	gfxstream:host	Apache-2.0	inherited from LICENSE
+gfxstream/host/vulkan/emulated_textures/shaders/compiled/Etc2RGBA8_3D.inl	gfxstream:host	Apache-2.0	inherited from LICENSE
+gfxstream/host/vulkan/emulated_textures/shaders/decompression_shaders.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/external_memory.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/external_memory.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/gralloc_defs.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/post_worker_vk.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/post_worker_vk.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/render_thread_info_vk.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/render_thread_info_vk.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/swap_chain_state_vk.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/swap_chain_state_vk.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/trivial_stream.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/vk_android_native_buffer_gfxstream.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/vk_android_native_buffer_operations.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/vk_android_native_buffer_operations.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/vk_common_operations.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/vk_common_operations.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/vk_decoder.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/vk_decoder.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/vk_decoder_context.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/vk_decoder_global_state.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/vk_decoder_global_state.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/vk_decoder_internal_structs.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/vk_decoder_snapshot.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/vk_decoder_snapshot.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/vk_decoder_snapshot_utils.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/vk_decoder_snapshot_utils.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/vk_emulated_physical_device_memory.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/vk_emulated_physical_device_memory.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/vk_emulated_physical_device_queue.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/vk_emulated_physical_device_queue.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/vk_fn_info.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/vk_format_support.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/vk_format_support.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/vk_format_utils.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/vk_format_utils.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/vk_qsri_timeline.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/vk_reconstruction.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/vk_reconstruction.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/vk_snapshot_handles.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/vk_sub_decoder.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/vk_utils.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/vk_utils.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/vk_vvl_configuration.cpp	gfxstream:host	Apache-2.0	inherited from LICENSE
+gfxstream/host/vulkan/vk_vvl_configuration.h	gfxstream:host	Apache-2.0	inherited from LICENSE
+gfxstream/host/vulkan/vulkan_boxed_handles.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/vulkan_boxed_handles.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/vulkan_dispatch.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/vulkan_dispatch.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/vulkan_gfxstream.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/vulkan_gfxstream_structure_type.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/vulkan_handle_mapping.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/vulkan_handle_mapping.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/vulkan_handles.h	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/vulkan_stream.cpp	gfxstream:host	Apache-2.0	file header
+gfxstream/host/vulkan/vulkan_stream.h	gfxstream:host	Apache-2.0	file header
+gfxstream/third_party/android/include/cutils/native_handle.h	gfxstream:third_party/android	Apache-2.0	file header
+gfxstream/third_party/android/include/vndk/hardware_buffer.h	gfxstream:third_party/android	Apache-2.0	file header
+gfxstream/third_party/drm/include/drm/drm_fourcc.h	gfxstream:third_party/drm	MIT	file header
+gfxstream/third_party/glm/include/glm/common.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/_fixes.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/_vectorize.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/func_common.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/func_common.inl	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/func_common_simd.inl	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/func_exponential.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/func_exponential.inl	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/func_exponential_simd.inl	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/func_geometric.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/func_geometric.inl	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/func_geometric_simd.inl	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/func_integer.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/func_integer.inl	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/func_integer_simd.inl	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/func_matrix.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/func_matrix.inl	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/func_matrix_simd.inl	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/func_packing.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/func_packing.inl	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/func_packing_simd.inl	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/func_trigonometric.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/func_trigonometric.inl	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/func_trigonometric_simd.inl	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/func_vector_relational.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/func_vector_relational.inl	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/func_vector_relational_simd.inl	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/precision.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/setup.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/type_float.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/type_half.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/type_half.inl	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/type_int.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/type_mat.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/type_mat2x2.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/type_mat2x2.inl	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/type_mat2x3.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/type_mat2x3.inl	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/type_mat2x4.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/type_mat2x4.inl	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/type_mat3x2.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/type_mat3x2.inl	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/type_mat3x3.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/type_mat3x3.inl	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/type_mat3x4.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/type_mat3x4.inl	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/type_mat4x2.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/type_mat4x2.inl	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/type_mat4x3.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/type_mat4x3.inl	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/type_mat4x4.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/type_mat4x4.inl	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/type_mat4x4_simd.inl	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/type_vec.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/type_vec1.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/type_vec1.inl	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/type_vec2.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/type_vec2.inl	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/type_vec3.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/type_vec3.inl	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/type_vec4.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/type_vec4.inl	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/detail/type_vec4_simd.inl	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/exponential.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/fwd.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/geometric.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/glm.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/gtc/constants.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/gtc/constants.inl	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/gtc/matrix_inverse.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/gtc/matrix_inverse.inl	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/gtc/matrix_transform.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/gtc/matrix_transform.inl	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/gtc/quaternion.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/gtc/quaternion.inl	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/gtc/quaternion_simd.inl	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/gtc/type_ptr.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/gtc/type_ptr.inl	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/integer.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/mat2x2.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/mat2x3.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/mat2x4.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/mat3x2.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/mat3x3.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/mat3x4.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/mat4x2.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/mat4x3.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/mat4x4.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/matrix.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/packing.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/simd/common.h	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/simd/exponential.h	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/simd/geometric.h	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/simd/integer.h	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/simd/platform.h	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/trigonometric.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/vec2.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/vec3.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/vec4.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/glm/include/glm/vector_relational.hpp	gfxstream:third_party/glm	MIT	inherited from third_party/glm/include/glm/LICENSE
+gfxstream/third_party/opengl/include/EGL/egl.h	gfxstream:third_party/opengl	Apache-2.0	file header
+gfxstream/third_party/opengl/include/EGL/eglext.h	gfxstream:third_party/opengl	Apache-2.0	file header
+gfxstream/third_party/opengl/include/EGL/eglext_angle.h	gfxstream:third_party/opengl	Apache-2.0	inherited from third_party/opengl/LICENSE
+gfxstream/third_party/opengl/include/EGL/eglplatform.h	gfxstream:third_party/opengl	Apache-2.0	file header
+gfxstream/third_party/opengl/include/GL/GLcorearb.h	gfxstream:third_party/opengl	MIT	file header
+gfxstream/third_party/opengl/include/GL/gl.h	gfxstream:third_party/opengl	MIT	file header
+gfxstream/third_party/opengl/include/GL/glext.h	gfxstream:third_party/opengl	MIT	file header
+gfxstream/third_party/opengl/include/GL/glx.h	gfxstream:third_party/opengl	MIT	file header
+gfxstream/third_party/opengl/include/GL/glxext.h	gfxstream:third_party/opengl	MIT	file header
+gfxstream/third_party/opengl/include/GLES/gl.h	gfxstream:third_party/opengl	Apache-2.0	inherited from third_party/opengl/LICENSE
+gfxstream/third_party/opengl/include/GLES/glext.h	gfxstream:third_party/opengl	Apache-2.0	inherited from third_party/opengl/LICENSE
+gfxstream/third_party/opengl/include/GLES/glplatform.h	gfxstream:third_party/opengl	Apache-2.0	inherited from third_party/opengl/LICENSE
+gfxstream/third_party/opengl/include/GLES2/gl2.h	gfxstream:third_party/opengl	MIT	file header
+gfxstream/third_party/opengl/include/GLES2/gl2ext.h	gfxstream:third_party/opengl	MIT	file header
+gfxstream/third_party/opengl/include/GLES2/gl2platform.h	gfxstream:third_party/opengl	Apache-2.0	file header
+gfxstream/third_party/opengl/include/GLES3/gl3.h	gfxstream:third_party/opengl	MIT	file header
+gfxstream/third_party/opengl/include/GLES3/gl31.h	gfxstream:third_party/opengl	MIT	file header
+gfxstream/third_party/opengl/include/GLES3/gl32.h	gfxstream:third_party/opengl	MIT	file header
+gfxstream/third_party/opengl/include/GLES3/gl3platform.h	gfxstream:third_party/opengl	Apache-2.0	inherited from third_party/opengl/LICENSE
+gfxstream/third_party/opengl/include/KHR/khrplatform.h	gfxstream:third_party/opengl	MIT	file header
+gfxstream/third_party/renderdoc/include/renderdoc_app.h	gfxstream:third_party/renderdoc	MIT	file header
+gfxstream/third_party/vulkan/include/vk_video/vulkan_video_codec_av1std.h	gfxstream:third_party/vulkan	Apache-2.0 OR MIT	file header
+gfxstream/third_party/vulkan/include/vk_video/vulkan_video_codec_av1std_decode.h	gfxstream:third_party/vulkan	Apache-2.0 OR MIT	file header
+gfxstream/third_party/vulkan/include/vk_video/vulkan_video_codec_av1std_encode.h	gfxstream:third_party/vulkan	Apache-2.0 OR MIT	file header
+gfxstream/third_party/vulkan/include/vk_video/vulkan_video_codec_h264std.h	gfxstream:third_party/vulkan	Apache-2.0 OR MIT	file header
+gfxstream/third_party/vulkan/include/vk_video/vulkan_video_codec_h264std_decode.h	gfxstream:third_party/vulkan	Apache-2.0 OR MIT	file header
+gfxstream/third_party/vulkan/include/vk_video/vulkan_video_codec_h264std_encode.h	gfxstream:third_party/vulkan	Apache-2.0 OR MIT	file header
+gfxstream/third_party/vulkan/include/vk_video/vulkan_video_codec_h265std.h	gfxstream:third_party/vulkan	Apache-2.0 OR MIT	file header
+gfxstream/third_party/vulkan/include/vk_video/vulkan_video_codec_h265std_decode.h	gfxstream:third_party/vulkan	Apache-2.0 OR MIT	file header
+gfxstream/third_party/vulkan/include/vk_video/vulkan_video_codec_h265std_encode.h	gfxstream:third_party/vulkan	Apache-2.0 OR MIT	file header
+gfxstream/third_party/vulkan/include/vk_video/vulkan_video_codec_vp9std.h	gfxstream:third_party/vulkan	Apache-2.0 OR MIT	file header
+gfxstream/third_party/vulkan/include/vk_video/vulkan_video_codec_vp9std_decode.h	gfxstream:third_party/vulkan	Apache-2.0 OR MIT	file header
+gfxstream/third_party/vulkan/include/vk_video/vulkan_video_codecs_common.h	gfxstream:third_party/vulkan	Apache-2.0 OR MIT	file header
+gfxstream/third_party/vulkan/include/vulkan/vk_enum_string_helper.h	gfxstream:third_party/vulkan	Apache-2.0	file header
+gfxstream/third_party/vulkan/include/vulkan/vk_platform.h	gfxstream:third_party/vulkan	Apache-2.0 OR MIT	file header
+gfxstream/third_party/vulkan/include/vulkan/vulkan.h	gfxstream:third_party/vulkan	Apache-2.0 OR MIT	file header
+gfxstream/third_party/vulkan/include/vulkan/vulkan_android.h	gfxstream:third_party/vulkan	Apache-2.0 OR MIT	file header
+gfxstream/third_party/vulkan/include/vulkan/vulkan_core.h	gfxstream:third_party/vulkan	Apache-2.0 OR MIT	file header
+gfxstream/third_party/x11/include/X11/X.h	gfxstream:third_party/x11	ISC	file header
+gfxstream/third_party/x11/include/X11/Xfuncproto.h	gfxstream:third_party/x11	MIT	inherited from third_party/x11/LICENSE
+gfxstream/third_party/x11/include/X11/Xlib.h	gfxstream:third_party/x11	MIT	inherited from third_party/x11/LICENSE
+gfxstream/third_party/x11/include/X11/Xosdefs.h	gfxstream:third_party/x11	MIT	inherited from third_party/x11/LICENSE
+gfxstream/third_party/x11/include/X11/Xutil.h	gfxstream:third_party/x11	ISC	file header
+gfxstream/third_party/x11/include/X11/keysym.h	gfxstream:third_party/x11	ISC	file header
+gfxstream/third_party/x11/include/X11/keysymdef.h	gfxstream:third_party/x11	ISC	file header
+entry/appos_compose_scan.h	appos:entry	Apache-2.0	file header
+entry/appos_gfx.cpp	appos:entry	Apache-2.0	file header
+entry/appos_gfx_wire.h	appos:entry	Apache-2.0	file header
+libc++_static.a	ndk:static	Apache-2.0 WITH LLVM-exception	NDK NOTICE
+libc++abi.a	ndk:static	Apache-2.0 WITH LLVM-exception	NDK NOTICE
+libunwind.a	ndk:static	Apache-2.0 WITH LLVM-exception	NDK NOTICE
+libclang_rt.builtins-aarch64-android.a	ndk:static	Apache-2.0 WITH LLVM-exception	NDK NOTICE
+crtbegin_so.o / crtend_so.o	ndk:static	Apache-2.0 / BSD (bionic NOTICE)	NDK NOTICE

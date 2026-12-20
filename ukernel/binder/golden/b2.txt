@@ -1,0 +1,114 @@
+# scenario b2
+@main
+@CM
+open private -> ok
+mmap size=1040384 prot=1 -> ok
+ioctl BINDER_SET_MAX_THREADS -> 0
+ioctl BINDER_SET_CONTEXT_MGR_EXT -> 0
+bwr w=[BC_ENTER_LOOPER] r=0 -> 0 wc=4 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=72
+  BR_NOOP
+  BR_TRANSACTION target.ptr=0 cookie=0 code=1 flags=10 pid=A euid=0 data_size=32 offsets_size=8 buf=b#1 off=+inline
+    data=1122334455667788________________________________________________
+    obj[0] type=HANDLE flags=100 handle=h#1 cookie=0
+bwr w=[BC_INCREFS(h#1) BC_ACQUIRE(h#1)] r=0 -> 0 wc=16 rc=0
+bwr w=[BC_REPLY(h=0 code=0 flags=10 data=8 offsets=0) BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=80 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=8
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+bwr w=[] r=256 -> 0 wc=0 rc=72
+  BR_NOOP
+  BR_TRANSACTION target.ptr=0 cookie=0 code=2 flags=10 pid=B euid=2000 data_size=8 offsets_size=0 buf=b#1 off=+inline
+    data=1122334455667788
+bwr w=[BC_REPLY(h=0 code=0 flags=10 data=32 offsets=8)] r=0 -> 0 wc=68 rc=0
+bwr w=[BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=12 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=8
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+bwr w=[] r=256 -> -EAGAIN wc=0 rc=0
+@A
+open private -> ok
+mmap size=1040384 prot=1 -> ok
+ioctl BINDER_SET_MAX_THREADS -> 0
+bwr w=[BC_ENTER_LOOPER] r=0 -> 0 wc=4 rc=0
+bwr w=[BC_TRANSACTION(h=0 code=1 flags=10 data=32 offsets=8)] r=0 -> 0 wc=68 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=116
+  BR_NOOP
+  BR_INCREFS ptr=1000 cookie=2000
+  BR_ACQUIRE ptr=1000 cookie=2000
+  BR_TRANSACTION_COMPLETE
+  BR_REPLY target.ptr=0 cookie=0 code=0 flags=10 pid=0 euid=0 data_size=8 offsets_size=0 buf=b#1 off=+inline
+    data=0100000000000000
+bwr w=[BC_INCREFS_DONE(ptr=1000 cookie=2000) BC_ACQUIRE_DONE(ptr=1000 cookie=2000)] r=0 -> 0 wc=40 rc=0
+bwr w=[BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=12 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=72
+  BR_NOOP
+  BR_TRANSACTION target.ptr=1000 cookie=2000 code=3 flags=10 pid=B euid=2000 data_size=32 offsets_size=8 buf=b#1 off=+inline
+    data=1122334455667788________________________________________________
+    obj[0] type=HANDLE flags=100 handle=h#1 cookie=0
+bwr w=[BC_INCREFS(h#1) BC_ACQUIRE(h#1)] r=0 -> 0 wc=16 rc=0
+bwr w=[BC_REPLY(h=0 code=0 flags=10 data=8 offsets=0) BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=80 rc=0
+A.t1 before call returned=0
+bwr w=[BC_TRANSACTION(h=h#1 code=10 flags=10 data=8 offsets=0)] r=0 -> 0 wc=68 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=80
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+  BR_TRANSACTION_COMPLETE
+  BR_TRANSACTION target.ptr=1000 cookie=2000 code=11 flags=10 pid=B euid=2000 data_size=8 offsets_size=0 buf=b#1 off=+inline
+    data=1122334455667788
+nested receiver=A.t0
+bwr w=[BC_REPLY(h=0 code=0 flags=10 data=8 offsets=0) BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=80 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=76
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+  BR_REPLY target.ptr=0 cookie=0 code=0 flags=10 pid=0 euid=2000 data_size=8 offsets_size=0 buf=b#1 off=+inline
+    data=0b00000000000000
+bwr w=[BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=12 rc=0
+A.t1 after nested returned=0
+@B
+setresuid -> 0
+open private -> ok
+mmap size=1040384 prot=1 -> ok
+ioctl BINDER_SET_MAX_THREADS -> 0
+bwr w=[BC_ENTER_LOOPER] r=0 -> 0 wc=4 rc=0
+bwr w=[BC_TRANSACTION(h=0 code=2 flags=10 data=8 offsets=0)] r=0 -> 0 wc=68 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=76
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+  BR_REPLY target.ptr=0 cookie=0 code=0 flags=10 pid=0 euid=0 data_size=32 offsets_size=8 buf=b#1 off=+inline
+    data=1122334455667788________________________________________________
+    obj[0] type=HANDLE flags=0 handle=h#1 cookie=0
+bwr w=[BC_INCREFS(h#1) BC_ACQUIRE(h#1)] r=0 -> 0 wc=16 rc=0
+bwr w=[BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=12 rc=0
+bwr w=[BC_TRANSACTION(h=h#1 code=3 flags=10 data=32 offsets=8)] r=0 -> 0 wc=68 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=116
+  BR_NOOP
+  BR_INCREFS ptr=3000 cookie=4000
+  BR_ACQUIRE ptr=3000 cookie=4000
+  BR_TRANSACTION_COMPLETE
+  BR_REPLY target.ptr=0 cookie=0 code=0 flags=10 pid=0 euid=0 data_size=8 offsets_size=0 buf=b#1 off=+inline
+    data=0200000000000000
+bwr w=[BC_INCREFS_DONE(ptr=3000 cookie=4000) BC_ACQUIRE_DONE(ptr=3000 cookie=4000)] r=0 -> 0 wc=40 rc=0
+bwr w=[BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=12 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=72
+  BR_NOOP
+  BR_TRANSACTION target.ptr=3000 cookie=4000 code=10 flags=10 pid=A euid=0 data_size=8 offsets_size=0 buf=b#1 off=+inline
+    data=1122334455667788
+bwr w=[BC_TRANSACTION(h=h#1 code=11 flags=10 data=8 offsets=0)] r=0 -> 0 wc=68 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=76
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+  BR_REPLY target.ptr=0 cookie=0 code=0 flags=10 pid=0 euid=0 data_size=8 offsets_size=0 buf=b#2 off=+inline
+    data=0a00000000000000
+bwr w=[BC_FREE_BUFFER(b#2)] r=0 -> 0 wc=12 rc=0
+bwr w=[BC_REPLY(h=0 code=0 flags=10 data=8 offsets=0) BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=80 rc=0
+bwr w=[BC_TRANSACTION(h=h#1 code=12 flags=11 data=8 offsets=0)] r=0 -> 0 wc=68 rc=0
+@A.t1
+bwr w=[BC_ENTER_LOOPER] r=0 -> 0 wc=4 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=72
+  BR_NOOP
+  BR_TRANSACTION target.ptr=1000 cookie=2000 code=12 flags=11 pid=0 euid=2000 data_size=8 offsets_size=0 buf=b#1 off=+inline
+    data=1122334455667788
+A.t1 received code=12
+bwr w=[BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=12 rc=0
+# end

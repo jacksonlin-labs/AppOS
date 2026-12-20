@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.jacksonlin.labs.appos">
+    <!-- versionCode / versionName: loader/app/VERSION, passed by build.sh (docs/12 §7.5). -->
+    <uses-sdk android:minSdkVersion="34" android:targetSdkVersion="36" />
+    <!-- M5-06: the App's own downloads (docs/12 §13.3). The guest shares the uid but never
+         holds a host inet socket: the shim's inet gate (loader/shim/net.c, docs/12 §4.0). -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- M5-10 (docs/12 §7.3, §13.3): the download and the unpack after it run in a dataSync
+         foreground service; its notification shows the progress (POST_NOTIFICATIONS is asked
+         for before a download, a "no" only loses the notification). -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- M6-12 (docs/12 §9.2, §13.3; docs/10 T7): the instance runs under a specialUse foreground
+         service while 后台继续运行 is on (InstanceService). -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+    <!-- M8-05 (docs/11 F-RUN-06; docs/12 §13.3): 息屏保持唤醒, a partial wake lock while the
+         instance's foreground service runs (Power.holdAwake); off by default. -->
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <!-- M6-10 (docs/12 §6.4): 从本机已装应用导入 lists the apps with a launcher icon (Android 11+
+         package visibility: this query, not QUERY_ALL_PACKAGES). -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent>
+    </queries>
+    <application android:icon="@mipmap/ic_launcher" android:roundIcon="@mipmap/ic_launcher" android:label="@string/app_name" android:debuggable="true"
+        android:allowBackup="false" android:extractNativeLibs="true"
+        android:localeConfig="@xml/locales_config"
+        android:theme="@android:style/Theme.Material.Light.NoActionBar">
+        <activity android:name=".Main" android:exported="true" android:launchMode="singleTask"
+            android:configChanges="orientation|screenSize|keyboardHidden|locale|layoutDirection|uiMode">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <!-- M5-08: host pages over the platform theme (light or dark as the system is);
+             opened only with explicit intents, never as a LAUNCHER (docs/12 §13.1). -->
+        <activity android:name=".SettingsActivity" android:exported="false"
+            android:label="@string/settings_title"
+            android:theme="@android:style/Theme.DeviceDefault.DayNight" />
+        <!-- M5-12: the first-run wizard's own screens (docs/11 §5.1 screens 1-3, F-IMG-09);
+             opened by .Main with an explicit intent, never a LAUNCHER (docs/12 §13.1). -->
+        <activity android:name=".WizardActivity" android:exported="false"
+            android:label="@string/wizard_title"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+            android:theme="@android:style/Theme.DeviceDefault.DayNight" />
+        <!-- M5-09: docs/11 screen 6, the unpack's progress; the job outlives the page. -->
+        <activity android:name=".UnpackActivity" android:exported="false"
+            android:label="@string/unpack_title"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|uiMode|locale|layoutDirection"
+            android:theme="@android:style/Theme.DeviceDefault.DayNight" />
+        <!-- M5-10 / M10-03: docs/design/screens/license-sheet.html, bottom sheet before first download or import. -->
+        <activity android:name=".ConsentActivity" android:exported="false"
+            android:label="@string/consent_title"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+            android:theme="@style/Theme.AppOS.Sheet" />
+        <!-- M10-02: the home screen (the image library); .Main opens it when no instance runs
+             (01-方案 D7), never a LAUNCHER itself (docs/12 §13.1). -->
+        <activity android:name=".HomeActivity" android:exported="false" android:launchMode="singleTop"
+            android:theme="@android:style/Theme.DeviceDefault.DayNight" />
+        <!-- M10-04: per-version details and data management (docs/design/screens/system-detail.html). -->
+        <activity android:name=".SystemDetailActivity" android:exported="false"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+            android:theme="@android:style/Theme.DeviceDefault.DayNight" />
+        <!-- M10-06: adaptation guide and GitHub issue confirmation sheet (docs/design/screens/contribute.html). -->
+        <activity android:name=".ContributeActivity" android:exported="false"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+            android:theme="@android:style/Theme.DeviceDefault.DayNight" />
+        <activity android:name=".ImageActivity" android:exported="false"
+            android:label="@string/image_title" android:launchMode="singleTop"
+            android:theme="@android:style/Theme.DeviceDefault.DayNight" />
+        <service android:name=".ImageService" android:exported="false"
+            android:foregroundServiceType="dataSync" />
+        <!-- M6-12: the running instance's foreground service and its notification (回到客户机, 关机). -->
+        <service android:name=".InstanceService" android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Runs a user-mode Android guest system that must keep running while the app is in the background" />
+        </service>
+        <activity android:name=".AboutActivity" android:exported="false"
+            android:label="@string/about_title"
+            android:theme="@android:style/Theme.DeviceDefault.DayNight" />
+        <!-- M5-15: one license text in full (LICENSE, NOTICE, third-party list, SDK License). -->
+        <activity android:name=".LicenseTextActivity" android:exported="false"
+            android:theme="@android:style/Theme.DeviceDefault.DayNight" />
+        <!-- M5-15 (docs/12 §14.7): a shared diagnostics zip, read only through the share
+             intent's grant; not exported, read-only, files/diag/appos-diag-*.zip only. -->
+        <provider android:name=".DiagProvider" android:authorities="com.jacksonlin.labs.appos.diag"
+            android:exported="false" android:grantUriPermissions="true" />
+        <!-- M6-10: the panel's 装应用 page (docs/11 F-APP-01..04); explicit intents only. -->
+        <activity android:name=".InstallActivity" android:exported="false"
+            android:label="@string/install_title"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+            android:theme="@android:style/Theme.DeviceDefault.DayNight" />
+        <!-- M7-08: the panel's 文件 page and its export browser (docs/11 F-FILE-02, F-FILE-03). -->
+        <activity android:name=".FilesActivity" android:exported="false"
+            android:label="@string/files_title"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+            android:theme="@android:style/Theme.DeviceDefault.DayNight" />
+        <activity android:name=".FilesBrowseActivity" android:exported="false"
+            android:label="@string/files_browse_title"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+            android:theme="@android:style/Theme.DeviceDefault.DayNight" />
+        <!-- M10-01: debug builds' component preview and direct way into any new page / state
+             (adb am start; DesignPreviewActivity's comment). A release finishes it at once, and
+             every release variant of build.sh removes this element. -->
+        <activity android:name=".DesignPreviewActivity" android:exported="true"
+            android:theme="@android:style/Theme.DeviceDefault.DayNight" />
+    </application>
+</manifest>

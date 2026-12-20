@@ -1,0 +1,60 @@
+[disks]
+vda 253:0 3168256
+vda1 253:1 2048
+vda2 253:2 3162112
+vdb 253:16 135168
+vdd 253:48 36864
+vdd1 253:49 32768
+vde 253:64 188416
+vde1 253:65 184320
+
+[links]
+/dev/block/by-name/super -> /dev/block/vda2
+/dev/block/by-name/vbmeta -> /dev/block/vda1
+/dev/block/by-name/vda -> /dev/block/vda
+/dev/block/platform/a003600.virtio_mmio/vda -> /dev/block/vda
+/dev/block/platform/a003600.virtio_mmio/vda1 -> /dev/block/vda1
+/dev/block/platform/a003600.virtio_mmio/vda2 -> /dev/block/vda2
+/dev/block/platform/a003600.virtio_mmio/by-name/super -> /dev/block/vda2
+/dev/block/platform/a003600.virtio_mmio/by-name/vbmeta -> /dev/block/vda1
+/dev/block/platform/a003800.virtio_mmio/vdb -> /dev/block/vdb
+/dev/block/platform/a003a00.virtio_mmio/vdc -> /dev/block/vdc
+/dev/block/platform/a003c00.virtio_mmio/vdd -> /dev/block/vdd
+/dev/block/platform/a003c00.virtio_mmio/vdd1 -> /dev/block/vdd1
+/dev/block/platform/a003c00.virtio_mmio/by-name/metadata -> /dev/block/vdd1
+/dev/block/platform/a003e00.virtio_mmio/vde -> /dev/block/vde
+/dev/block/platform/a003e00.virtio_mmio/vde1 -> /dev/block/vde1
+/dev/block/platform/a003e00.virtio_mmio/by-name/vendor -> /dev/block/vde1
+
+[link_dirs]
+/dev/block/by-name
+/dev/block/platform
+/dev/block/platform/a003600.virtio_mmio
+/dev/block/platform/a003600.virtio_mmio/by-name
+/dev/block/platform/a003800.virtio_mmio
+/dev/block/platform/a003a00.virtio_mmio
+/dev/block/platform/a003c00.virtio_mmio
+/dev/block/platform/a003c00.virtio_mmio/by-name
+/dev/block/platform/a003e00.virtio_mmio
+/dev/block/platform/a003e00.virtio_mmio/by-name
+
+[logical]
+0 system 2048 1667712 / ext4 ro,relatime bbc5e661-e106-c6dc-d8dc-6dd186454c2f
+1 system_dlkm 1671168 8536 /system_dlkm erofs ro,relatime,user_xattr,acl,cache_strategy=readaround f3d9a8d3-5234-bee4-e96c-88b58ef4258c
+2 system_ext 1681408 292056 /system_ext ext4 ro,relatime 5ecb1535-434f-acc0-3d80-1c8bfd4b9eee
+3 product 1974272 597592 /product ext4 ro,relatime a8792157-cb4f-27fb-949c-035f45518c61
+4 vendor 2572288 182696 /vendor ext4 ro,relatime 630ba094-48af-5221-54f3-8ef7685ef1f4
+
+[dm_tables]
+system 254:0 ro active linear 0 1667712 253:2 2048
+system_dlkm 254:1 ro active linear 0 8536 253:2 1671168
+system_ext 254:2 ro active linear 0 292056 253:2 1681408
+product 254:3 ro active linear 0 597592 253:2 1974272
+vendor 254:4 ro active linear 0 182696 253:2 2572288
+
+[mount_rows]
+/dev/block/platform/a003c00.virtio_mmio/by-name/metadata /metadata ext4 rw,nosuid,nodev,noatime
+/dev/block/dm-4 /vendor ext4 ro,relatime
+/dev/block/dm-3 /product ext4 ro,relatime
+/dev/block/dm-1 /system_dlkm erofs ro,relatime,user_xattr,acl,cache_strategy=readaround
+/dev/block/dm-2 /system_ext ext4 ro,relatime

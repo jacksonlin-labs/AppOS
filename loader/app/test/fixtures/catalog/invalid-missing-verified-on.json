@@ -1,0 +1,23 @@
+[
+  {
+    "id": "aosp34-arm64-r04",
+    "api": 34,
+    "release": "14",
+    "abi": "arm64-v8a",
+    "url": "https://dl.google.com/android/repository/sys-img/android/arm64-v8a-34_r04.zip",
+    "size": 705115396,
+    "sha1": "d9f2011131919abe952814e041f16f317242c3fa",
+    "license": "android-sdk-license",
+    "manifest": "https://dl.google.com/android/repository/sys-img/android/sys-img2-5.xml",
+    "status": "verified",
+    "storeFormat": 3,
+    "sha256": "1447958a4c6747c44390ac5f5f4c894be6d1dfce93868a0385a95c5f0ae4c339",
+    "buildId": "UE1A.230829.036.A1",
+    "indexes": {
+      "index.jsonl": "75202d1d8df5d0258b480fb57a3487fe37ef1489c47c89fe553aa52fc32ac6d1",
+      "apex.jsonl": "1e4f7615ad50720ed3f4001d836b6135b74d2c55dcf10030d8cf113acf062679",
+      "ramdisk.jsonl": "52d903a6421f7eaaf4f82026017acc3e28805820379bee8841c8bf61c17cac86",
+      "kernel.jsonl": "0eebcb6c91c5e499dc6d076f6a54dda0ac2c4e12988ac12d9a13bd23fb67f7da"
+    }
+  }
+]

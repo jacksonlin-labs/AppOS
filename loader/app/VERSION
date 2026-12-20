@@ -1,0 +1,7 @@
+# M5-11 (docs/12 §7.5): the shell App's version, the one place it is set; build.sh passes
+# it to aapt2 link. versionCode only goes up: a release build (--release,
+# --release-debuggable) fails unless it is greater than the code of every release tag
+# (x.y.z) that HEAD descends from, or equal to it on that tag's own commit
+# (loader/app/version.sh). 0.1.0 (M0–M4) shipped versionCode 1.
+versionCode=3
+versionName=0.3.0

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- M6-10: needs API 35; the guest is API 34, so the App's check refuses it. No code. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="dev.appos.testminsdk"
+    android:versionCode="1" android:versionName="1.0">
+    <uses-sdk android:minSdkVersion="35" android:targetSdkVersion="35" />
+    <application android:label="AppOS API 35 test" android:hasCode="false" />
+</manifest>

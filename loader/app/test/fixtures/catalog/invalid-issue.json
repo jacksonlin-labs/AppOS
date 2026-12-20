@@ -1,0 +1,16 @@
+[
+  {
+    "id": "aosp22-arm64-r02",
+    "api": 22,
+    "release": "5.1",
+    "abi": "arm64-v8a",
+    "url": "https://dl.google.com/android/repository/sys-img/android/arm64-v8a-22_r02.zip",
+    "size": 219124634,
+    "sha1": "703e27a9a4fb7a6e763cb7d713b89e5249a8fc99",
+    "license": "android-sdk-license",
+    "manifest": "https://dl.google.com/android/repository/sys-img/android/sys-img2-5.xml",
+    "status": "adapting",
+    "storeFormat": 3,
+    "issue": "http://example.org/issues/22"
+  }
+]

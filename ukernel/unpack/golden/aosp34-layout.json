@@ -1,0 +1,87 @@
+{
+  "format": 1,
+  "buildId": "UE1A.230829.036.A1",
+  "api": 34,
+  "disks": {
+    "system": {
+      "sectors": 3168256,
+      "gpt": [
+        {"name": "vbmeta", "start": 2048, "sectors": 2048},
+        {"name": "super", "start": 4096, "sectors": 3162112}
+      ]
+    },
+    "vendor": {
+      "sectors": 188416,
+      "gpt": [
+        {"name": "vendor", "start": 2048, "sectors": 184320}
+      ]
+    },
+    "metadata": {
+      "sectors": 36864,
+      "gpt": [
+        {"name": "metadata", "start": 2048, "sectors": 32768}
+      ]
+    }
+  },
+  "partitions": [
+    {"name": "system", "start": 2048, "sectors": 1667712, "fstype": "ext4"},
+    {"name": "system_dlkm", "start": 1671168, "sectors": 8536, "fstype": "erofs"},
+    {"name": "system_ext", "start": 1681408, "sectors": 292056, "fstype": "ext4"},
+    {"name": "product", "start": 1974272, "sectors": 597592, "fstype": "ext4"},
+    {"name": "vendor", "start": 2572288, "sectors": 182696, "fstype": "ext4"}
+  ],
+  "mounts": [
+    "vendor",
+    "product",
+    "system_dlkm",
+    "system_ext"
+  ],
+  "apex": [
+    {"file": "/system/apex/com.android.adbd.capex", "name": "com.android.adbd", "version": 342090000},
+    {"file": "/system/apex/com.android.adservices.capex", "name": "com.android.adservices", "version": 342090000},
+    {"file": "/system/apex/com.android.apex.cts.shim.apex", "name": "com.android.apex.cts.shim", "version": 1},
+    {"file": "/system/apex/com.android.appsearch.capex", "name": "com.android.appsearch", "version": 342090000},
+    {"file": "/system/apex/com.android.art.capex", "name": "com.android.art", "version": 342090000},
+    {"file": "/system/apex/com.android.btservices.apex", "name": "com.android.btservices", "version": 342090000},
+    {"file": "/system/apex/com.android.cellbroadcast.capex", "name": "com.android.cellbroadcast", "version": 342090000},
+    {"file": "/system/apex/com.android.configinfrastructure.capex", "name": "com.android.configinfrastructure", "version": 342090000},
+    {"file": "/system/apex/com.android.conscrypt.capex", "name": "com.android.conscrypt", "version": 342090000},
+    {"file": "/system/apex/com.android.devicelock.apex", "name": "com.android.devicelock", "version": 1},
+    {"file": "/system/apex/com.android.extservices.capex", "name": "com.android.extservices", "version": 342090000},
+    {"file": "/system/apex/com.android.healthfitness.apex", "name": "com.android.healthfitness", "version": 342090000},
+    {"file": "/system/apex/com.android.i18n.apex", "name": "com.android.i18n", "version": 1},
+    {"file": "/system/apex/com.android.ipsec.capex", "name": "com.android.ipsec", "version": 342090000},
+    {"file": "/system/apex/com.android.media.capex", "name": "com.android.media", "version": 342090000},
+    {"file": "/system/apex/com.android.media.swcodec.capex", "name": "com.android.media.swcodec", "version": 342090000},
+    {"file": "/system/apex/com.android.mediaprovider.capex", "name": "com.android.mediaprovider", "version": 342090000},
+    {"file": "/system/apex/com.android.neuralnetworks.capex", "name": "com.android.neuralnetworks", "version": 342090000},
+    {"file": "/system/apex/com.android.ondevicepersonalization.capex", "name": "com.android.ondevicepersonalization", "version": 342090000},
+    {"file": "/system/apex/com.android.os.statsd.apex", "name": "com.android.os.statsd", "version": 342090000},
+    {"file": "/system/apex/com.android.permission.capex", "name": "com.android.permission", "version": 342090000},
+    {"file": "/system/apex/com.android.resolv.capex", "name": "com.android.resolv", "version": 342090000},
+    {"file": "/system/apex/com.android.rkpd.apex", "name": "com.android.rkpd", "version": 1},
+    {"file": "/system/apex/com.android.runtime.apex", "name": "com.android.runtime", "version": 1},
+    {"file": "/system/apex/com.android.scheduling.capex", "name": "com.android.scheduling", "version": 342090000},
+    {"file": "/system/apex/com.android.sdkext.apex", "name": "com.android.sdkext", "version": 342090000},
+    {"file": "/system/apex/com.android.tethering.capex", "name": "com.android.tethering", "version": 342090000},
+    {"file": "/system/apex/com.android.tzdata.apex", "name": "com.android.tzdata", "version": 342090000},
+    {"file": "/system/apex/com.android.uwb.capex", "name": "com.android.uwb", "version": 342090000},
+    {"file": "/system/apex/com.android.virt.apex", "name": "com.android.virt", "version": 2},
+    {"file": "/system/apex/com.android.vndk.current.apex", "name": "com.android.vndk.v34", "version": 1},
+    {"file": "/system/apex/com.android.wifi.capex", "name": "com.android.wifi", "version": 342090000}
+  ],
+  "extraApex": [],
+  "vbmeta": {
+    "digest": "253e1a8d74ff31dd7324224f982d55a240cf2b89826fb32d7a43e607345f98e3",
+    "size": 6656,
+    "hashAlg": "sha256"
+  },
+  "kernelRelease": "6.1.23-android14-4-00257-g7e35917775b8-ab9964412",
+  "kernelBanner": "Linux version 6.1.23-android14-4-00257-g7e35917775b8-ab9964412 (build-user@build-host) (Android (9796371, based on r487747) clang version 17.0.0 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362), LLD 17.0.0) #1 SMP PREEMPT Mon Apr 17 20:50:58 UTC 2023",
+  "kernelConfigRelease": "6.1.23",
+  "kernelCmdline": null,
+  "ramdisk": {
+    "format": "lz4-legacy",
+    "entries": 33
+  }
+}

@@ -1,0 +1,2 @@
+<!DOCTYPE sdk-sys-img [<!ENTITY untrusted "entity content">]>
+<sdk-sys-img><license id="test">&untrusted;</license></sdk-sys-img>

@@ -1,0 +1,170 @@
+# scenario area
+@main
+open private -> ok
+mmap len=0 -> -EINVAL
+open private -> ok
+mmap rw -> -EPERM
+open private -> ok
+mmap w -> -EPERM
+open private -> ok
+mmap none -> ok
+open private -> ok
+mmap shared -> ok
+open private -> ok
+mmap shared rw -> -EPERM
+open private -> ok
+mmap offset=page -> ok
+open private -> ok
+mmap offset=odd -> -EINVAL
+open private -> ok
+mmap fixed over a mapping -> ok same=yes
+@S
+open private -> ok
+mmap size=262144 prot=1 -> ok
+ioctl BINDER_SET_CONTEXT_MGR_EXT -> 0
+bwr w=[BC_ENTER_LOOPER] r=0 -> 0 wc=4 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=72
+  BR_NOOP
+  BR_TRANSACTION target.ptr=0 cookie=0 code=1 flags=10 pid=C euid=0 data_size=8 offsets_size=0 buf=b#1 off=+inline
+    data=1122334455667788
+load -> ok
+store -> SIGSEGV code=2
+store untouched page -> SIGSEGV code=2
+mprotect page prot=3 -> -EACCES
+mprotect area prot=3 -> -EACCES
+mprotect tail prot=2 -> -EACCES
+mprotect read prot=1 -> 0
+pkey_mprotect -> -EACCES
+mprotect none prot=0 -> 0
+load none -> SIGSEGV code=2
+mprotect back prot=1 -> 0
+load back -> ok
+read into area -> -EFAULT
+bwr w=[] r=256 -> -EFAULT wc=0 rc=0
+bwr w=[BC_REPLY(h=0 code=0 flags=10 data=8 offsets=0) BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=80 rc=0
+munmap -> 0
+anon where it was -> ok
+mprotect anon prot=3 -> 0
+anon store -> ok
+@C
+open private -> ok
+mmap size=1040384 prot=1 -> ok
+ioctl BINDER_SET_MAX_THREADS -> 0
+bwr w=[BC_ENTER_LOOPER] r=0 -> 0 wc=4 rc=0
+bwr w=[BC_TRANSACTION(h=0 code=1 flags=10 data=8 offsets=0)] r=0 -> 0 wc=68 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=76
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+  BR_REPLY target.ptr=0 cookie=0 code=0 flags=10 pid=0 euid=0 data_size=8 offsets_size=0 buf=b#1 off=+inline
+    data=1122334455667788
+bwr w=[BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=12 rc=0
+@S.child
+child load -> SIGSEGV code=1
+child store -> SIGSEGV code=1
+@S.thread
+thread load -> ok
+thread store -> SIGSEGV code=2
+@S1
+open private -> ok
+mmap size=8388608 prot=1 -> ok
+ioctl BINDER_SET_CONTEXT_MGR_EXT -> 0
+bwr w=[BC_ENTER_LOOPER] r=0 -> 0 wc=4 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=72
+  BR_NOOP
+  BR_TRANSACTION target.ptr=0 cookie=0 code=1 flags=10 pid=C1 euid=0 data_size=4194304 offsets_size=0 buf=b#1 off=+inline
+    data=00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000...
+last byte -> ok
+past 4 MiB -> SIGBUS code=2
+bwr w=[BC_REPLY(h=0 code=0 flags=10 data=8 offsets=0) BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=80 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=8
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+bwr w=[] r=256 -> -EAGAIN wc=0 rc=0
+bwr w=[] r=256 -> -EAGAIN wc=0 rc=0
+@C1
+open private -> ok
+mmap size=1040384 prot=1 -> ok
+ioctl BINDER_SET_MAX_THREADS -> 0
+bwr w=[BC_ENTER_LOOPER] r=0 -> 0 wc=4 rc=0
+bwr w=[BC_TRANSACTION(h=0 code=1 flags=10 data=4194304 offsets=0)] r=256 -> -EAGAIN wc=68 rc=0
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#1 command=BR_OK param=0
+bwr w=[] r=256 -> 0 wc=0 rc=76
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+  BR_REPLY target.ptr=0 cookie=0 code=0 flags=10 pid=0 euid=0 data_size=8 offsets_size=0 buf=b#1 off=+inline
+    data=0100000000000000
+bwr w=[BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=12 rc=0
+bwr w=[BC_TRANSACTION(h=0 code=2 flags=10 data=4194312 offsets=0)] r=256 -> 0 wc=68 rc=8
+  BR_NOOP
+  BR_FAILED_REPLY
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#2 command=BR_FAILED_REPLY param=-ENOSPC
+bwr w=[] r=256 -> -EAGAIN wc=0 rc=0
+@S2
+open private -> ok
+mmap size=1 prot=1 -> ok
+ioctl BINDER_SET_CONTEXT_MGR_EXT -> 0
+bwr w=[BC_ENTER_LOOPER] r=0 -> 0 wc=4 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=72
+  BR_NOOP
+  BR_TRANSACTION target.ptr=0 cookie=0 code=1 flags=10 pid=C2 euid=0 data_size=4096 offsets_size=0 buf=b#1 off=+inline
+    data=OUTSIDE
+last byte -> ok
+bwr w=[BC_REPLY(h=0 code=0 flags=10 data=8 offsets=0) BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=80 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=8
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+bwr w=[] r=256 -> -EAGAIN wc=0 rc=0
+bwr w=[] r=256 -> -EAGAIN wc=0 rc=0
+@C2
+open private -> ok
+mmap size=1040384 prot=1 -> ok
+ioctl BINDER_SET_MAX_THREADS -> 0
+bwr w=[BC_ENTER_LOOPER] r=0 -> 0 wc=4 rc=0
+bwr w=[BC_TRANSACTION(h=0 code=1 flags=10 data=4096 offsets=0)] r=256 -> -EAGAIN wc=68 rc=0
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#1 command=BR_OK param=0
+bwr w=[] r=256 -> 0 wc=0 rc=76
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+  BR_REPLY target.ptr=0 cookie=0 code=0 flags=10 pid=0 euid=0 data_size=8 offsets_size=0 buf=b#1 off=+inline
+    data=0100000000000000
+bwr w=[BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=12 rc=0
+bwr w=[BC_TRANSACTION(h=0 code=2 flags=10 data=4104 offsets=0)] r=256 -> 0 wc=68 rc=8
+  BR_NOOP
+  BR_FAILED_REPLY
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#2 command=BR_FAILED_REPLY param=-ENOSPC
+bwr w=[] r=256 -> -EAGAIN wc=0 rc=0
+@S3
+open private -> ok
+mmap size=4097 prot=1 -> ok
+ioctl BINDER_SET_CONTEXT_MGR_EXT -> 0
+bwr w=[BC_ENTER_LOOPER] r=0 -> 0 wc=4 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=72
+  BR_NOOP
+  BR_TRANSACTION target.ptr=0 cookie=0 code=1 flags=10 pid=C3 euid=0 data_size=8192 offsets_size=0 buf=b#1 off=+inline
+    data=OUTSIDE
+last byte -> ok
+bwr w=[BC_REPLY(h=0 code=0 flags=10 data=8 offsets=0) BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=80 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=8
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+bwr w=[] r=256 -> -EAGAIN wc=0 rc=0
+bwr w=[] r=256 -> -EAGAIN wc=0 rc=0
+@C3
+open private -> ok
+mmap size=1040384 prot=1 -> ok
+ioctl BINDER_SET_MAX_THREADS -> 0
+bwr w=[BC_ENTER_LOOPER] r=0 -> 0 wc=4 rc=0
+bwr w=[BC_TRANSACTION(h=0 code=1 flags=10 data=8192 offsets=0)] r=256 -> -EAGAIN wc=68 rc=0
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#1 command=BR_OK param=0
+bwr w=[] r=256 -> 0 wc=0 rc=76
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+  BR_REPLY target.ptr=0 cookie=0 code=0 flags=10 pid=0 euid=0 data_size=8 offsets_size=0 buf=b#1 off=+inline
+    data=0100000000000000
+bwr w=[BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=12 rc=0
+bwr w=[BC_TRANSACTION(h=0 code=2 flags=10 data=8200 offsets=0)] r=256 -> 0 wc=68 rc=8
+  BR_NOOP
+  BR_FAILED_REPLY
+ioctl BINDER_GET_EXTENDED_ERROR -> 0 id=e#2 command=BR_FAILED_REPLY param=-ENOSPC
+bwr w=[] r=256 -> -EAGAIN wc=0 rc=0
+# end

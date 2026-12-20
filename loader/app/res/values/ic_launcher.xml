@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The launcher icon's background: the design accent color (tokens.css color-accent), the same in both themes. -->
+    <color name="ic_launcher_background">#2B57C9</color>
+</resources>

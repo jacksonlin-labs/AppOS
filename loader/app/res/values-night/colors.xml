@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- M10-01：docs/design/tokens.css 的 深色（[data-theme="dark"]）颜色 token，名字照 DESIGN.md §7 机械推（color-text-muted 变量 → color_text_muted）；
+     color-guest-* 三个不进（实现里是客户机自己的画面）。只改 tokens.css 再同步这里，tools/design-tokens.sh（check 模式）核漂移。 -->
+<resources>
+    <color name="color_bg">#111318</color>
+    <color name="color_surface">#1B1E24</color>
+    <color name="color_surface_muted">#252930</color>
+    <color name="color_border">#2E333C</color>
+    <color name="color_border_strong">#4C5260</color>
+    <color name="color_text">#E6E8EE</color>
+    <color name="color_text_muted">#A9AFBC</color>
+    <color name="color_accent">#9FB7FF</color>
+    <color name="color_accent_strong">#C9D6FF</color>
+    <color name="color_accent_container">#24345C</color>
+    <color name="color_text_on_accent">#0E2560</color>
+    <color name="color_verified">#7FD6A0</color>
+    <color name="color_verified_container">#17382A</color>
+    <color name="color_wip">#F2C477</color>
+    <color name="color_wip_container">#45320F</color>
+    <color name="color_untested">#B4BAC6</color>
+    <color name="color_untested_container">#2C3039</color>
+    <color name="color_danger">#FFB4AB</color>
+    <color name="color_danger_container">#4A1F1C</color>
+    <color name="color_scrim">#A3000000</color>
+    <color name="color_code_bg">#0B0D11</color>
+    <color name="color_code_text">#C9D1E0</color>
+</resources>

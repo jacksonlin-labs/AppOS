@@ -1,0 +1,76 @@
+# scenario b4
+@main
+@S
+open private -> ok
+mmap size=1040384 prot=1 -> ok
+ioctl BINDER_SET_MAX_THREADS -> 0
+ioctl BINDER_SET_CONTEXT_MGR_EXT -> 0
+bwr w=[BC_ENTER_LOOPER] r=0 -> 0 wc=4 rc=0
+bwr w=[] r=256 -> -EAGAIN wc=0 rc=0
+empty-read returned=0
+restart returned=1
+bwr w=[] r=256 -> 0 wc=0 rc=72
+  BR_NOOP
+  BR_TRANSACTION target.ptr=0 cookie=0 code=2 flags=11 pid=0 euid=0 data_size=8 offsets_size=0 buf=b#1 off=+inline
+    data=1122334455667788
+epoll_ctl -> 0
+epoll_wait empty -> 0
+epoll_wait ready -> 1 EPOLLIN=yes
+bwr w=[] r=256 -> 0 wc=0 rc=72
+  BR_NOOP
+  BR_TRANSACTION target.ptr=0 cookie=0 code=4 flags=11 pid=0 euid=0 data_size=8 offsets_size=0 buf=b#1 off=+inline
+    data=1122334455667788
+bwr w=[BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=12 rc=0
+epoll_wait drained -> 0
+before close returned=0
+close -> 0
+bwr w=[] r=256 -> -EBADF wc=0 rc=0
+@C
+open private -> ok
+mmap size=1040384 prot=1 -> ok
+ioctl BINDER_SET_MAX_THREADS -> 0
+bwr w=[BC_ENTER_LOOPER] r=0 -> 0 wc=4 rc=0
+bwr w=[BC_TRANSACTION(h=0 code=1 flags=11 data=8 offsets=0)] r=0 -> 0 wc=68 rc=0
+bwr w=[BC_TRANSACTION(h=0 code=2 flags=11 data=8 offsets=0)] r=0 -> 0 wc=68 rc=0
+bwr w=[BC_TRANSACTION(h=0 code=3 flags=11 data=8 offsets=0)] r=0 -> 0 wc=68 rc=0
+bwr w=[BC_TRANSACTION(h=0 code=4 flags=11 data=8 offsets=0)] r=0 -> 0 wc=68 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=20
+  BR_NOOP
+  BR_TRANSACTION_COMPLETE
+  BR_TRANSACTION_COMPLETE
+  BR_TRANSACTION_COMPLETE
+  BR_TRANSACTION_COMPLETE
+bwr w=[] r=256 -> -EAGAIN wc=0 rc=0
+@S.wake
+bwr w=[BC_ENTER_LOOPER] r=0 -> 0 wc=4 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=72
+  BR_NOOP
+  BR_TRANSACTION target.ptr=0 cookie=0 code=1 flags=11 pid=0 euid=0 data_size=8 offsets_size=0 buf=b#1 off=+inline
+    data=1122334455667788
+signal-flag=0
+bwr w=[BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=12 rc=0
+@S.signal
+bwr w=[BC_ENTER_LOOPER] r=0 -> 0 wc=4 rc=0
+bwr w=[] r=256 -> -EINTR wc=0 rc=0
+signal-flag=1
+@S.restart
+bwr w=[BC_ENTER_LOOPER] r=0 -> 0 wc=4 rc=0
+bwr w=[] r=256 -> -EINTR wc=0 rc=0
+signal-flag=1
+@S.consumed
+bwr w=[BC_ENTER_LOOPER] r=0 -> 0 wc=4 rc=0
+bwr w=[BC_FREE_BUFFER(b#1)] r=256 -> -EINTR wc=12 rc=0
+signal-flag=1
+bwr w=[BC_FREE_BUFFER(b#1)] r=256 -> 0 wc=12 rc=72
+  BR_NOOP
+  BR_TRANSACTION target.ptr=0 cookie=0 code=3 flags=11 pid=0 euid=0 data_size=8 offsets_size=0 buf=b#1 off=+inline
+    data=1122334455667788
+retry signal-flag=1
+bwr w=[BC_FREE_BUFFER(b#1)] r=0 -> 0 wc=12 rc=0
+@S.close
+bwr w=[BC_ENTER_LOOPER] r=0 -> 0 wc=4 rc=0
+bwr w=[] r=256 -> 0 wc=0 rc=4
+  BR_NOOP
+bwr w=[] r=256 -> -EBADF wc=0 rc=0
+signal-flag=0
+# end

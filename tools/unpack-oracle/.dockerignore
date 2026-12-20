@@ -1,0 +1,4 @@
+*
+!Dockerfile
+!compare.py
+!apex-expected.tsv
